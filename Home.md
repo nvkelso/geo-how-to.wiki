@@ -1,15 +1,26 @@
 # Git aka Github
 
+
 **To check a project out:**
+
 git clone git@github.com:Citytracking/toner.git toner
 
+
 **To check a branch of a project out:**
+
 git clone git@github.com:Citytracking/toner.git toner
+
+
 ### then make sure you’re in the right branch (if a project has been forked somehow):
 git checkout -b highroad-rework remotes/origin/highroad-rework
+
+
 ### then to confirm:
 git branch -v
+
+
 ### should print out:
+
 _* highroad-rework 76e0e3d comment1111_
   _master          490a0a5 Fixed broken merge in Makefile_
 _with the * being the active branch_
