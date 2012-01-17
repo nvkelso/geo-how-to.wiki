@@ -1,7 +1,9 @@
 # GeoJSON
 
-From migurski’s github:
+**From migurski’s github:**
+
 `https://github.com/migurski/LilJSON`
 
-Usage:
+**Usage:**
+
 `python liljson.py --precision 3 z4-labels.json > usa.json`
