@@ -3,7 +3,8 @@
 
 **To check a project out:**
 
-git clone git@github.com:Citytracking/toner.git toner
+`git clone git@github.com:Citytracking/toner.git toner`
+
 
 
 **To check a branch of a project out:**
