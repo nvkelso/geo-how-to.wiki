@@ -2,61 +2,84 @@
 
 
 **To check a project out:**
+
 `git clone git@github.com:Citytracking/toner.git toner`
 
 
 **To check a branch of a project out:**
+
 `git clone git@github.com:Citytracking/toner.git toner`
 
 
 **then make sure you’re in the right branch**
 
 (if a project has been forked somehow):
+
 `git checkout -b highroad-rework remotes/origin/highroad-rework`
 
 
 **then to confirm:**
+
 `git branch -v`
 
 
 **should print out:**
 
 _* highroad-rework 76e0e3d comment1111_
+
   _master          490a0a5 Fixed broken merge in Makefile_
+
 _with the * being the active branch_
 
 **To track along different forks of the same project**
+
 `git remote -v`
 
 **To add another origin:**
+
 `git remote add upstream git@github.com:migurski/Dymo.git`
+
 _where “upstream” is the name of the origin that I specify, the git@* is the thing copied from github’s project page_
 
 **To get the changes from the other fork/branch:**
+
 `git pull upstream master`
 
 **To see what Git thinks changed:**
+
 `git status`
 
 **To commit everything:**
+
 `git commit -m "meaningful message" -a`
 
 **To commit just specific file (multiple okay):**
+
 `git commit -m "meaningful message" file1 file2 file3`
 
 **Then to really push it up to github.com (I’m in the highroad-rework branch):**
+
 `git push origin highroad-rework`
 
 **To get more specific with your last commit message, after the fact:**
+
 `git commit --amend`
 
 **To update your files compared to the server files:**
+
 `git status`
+
 _to make sure you’ve checked in_
+
 _then_
+
 `git pull origin forkname`
 
+
 **Github is odd about rsa security keys:**
+
 _Use the same one as on your main drive:_
+
 `scp .ssh/id_rsa* brillo.stamen:.ssh/`
+
 _which means: secure copy SPLAT to OTHERPLACE _
