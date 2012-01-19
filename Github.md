@@ -33,7 +33,7 @@ _* highroad-rework 76e0e3d comment1111_
 
 _with the * being the active branch_
 
-**To track along different forks of the same project**
+**To list different origins (forks) of the same project**
 
 `git remote -v`
 
