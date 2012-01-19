@@ -1,5 +1,7 @@
 # Git aka Github
 
+Prefer pretty pictures slides? Check out [Roger Dudler's Git Guide](http://rogerdudler.github.com/git-guide/)
+
 
 **To check a project out:**
 
