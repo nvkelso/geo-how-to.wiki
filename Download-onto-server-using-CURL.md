@@ -1,6 +1,6 @@
 **Download a ZIP, expand it, rename it, move it into position:**
 
-`cd vpro/basemap/`
+`cd project_name/basemap/`
 
 `curl -OL https://github.com/migurski/HighRoad/tarball/v1.0.0`
 
