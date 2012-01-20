@@ -1,18 +1,18 @@
 For LL to Merc Meters
 
+Download:
+
 `svn co svn+ssh://studio.stamen.com/var/svn/lib/trunk/python/whereami`
 
 Usage:
 
 `cd /Users/nvkelso/whereami`
 
-then
-
-What Merc meters at this LL
+What Merc meters at this LL?
 
 `python whereami.py 37 -122`
 
-What M meter in this BBox
+What M meter in this BBox?
 
 `python whereami.py 37 -122 36 -124`
 
