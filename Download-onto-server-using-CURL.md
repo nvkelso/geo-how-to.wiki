@@ -1,6 +1,7 @@
 **Download a ZIP, expand it, rename it, move it into position:**
 
 `cd vpro/basemap/`
+
 `curl -OL https://github.com/migurski/HighRoad/tarball/v1.0.0`
 
   % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
