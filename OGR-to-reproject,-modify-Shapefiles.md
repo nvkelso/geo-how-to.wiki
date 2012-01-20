@@ -1,0 +1,28 @@
+**VPRO reprojection:**
+
+_to geographic_
+
+ ogr2ogr -s_srs "+proj=sterea +lat_0=52.15616055555555 +lon_0=5.38763888888889 +k=0.9999079 +x_0=155000 +y_0=463000 +ellps=bessel +towgs84=565.237,50.0087,465.658,-0.406857,0.350733,-1.87035,4.0812 +units=m +no_defs" -t_srs EPSG:4326 /Users/nvkelso/Documents/Stamen/vpro/data/2011_07_15/BASEMAP_00_provinces.zip\ Folder/NL_provinces_geo.shp /Users/nvkelso/Documents/Stamen/vpro/data/2011_07_15/BASEMAP_00_provinces.zip\ Folder/NL_provinces.shp 
+
+_to mercator:_
+
+ogr2ogr -s_srs "+proj=sterea +lat_0=52.15616055555555 +lon_0=5.38763888888889 +k=0.9999079 +x_0=155000 +y_0=463000 +ellps=bessel +towgs84=565.237,50.0087,465.658,-0.406857,0.350733,-1.87035,4.0812 +units=m +no_defs" -t_srs "+proj=merc +a=6378137 +b=6378137 +lat_ts=0.0 +lon_0=0.0 +x_0=0.0 +y_0=0 +k=1.0 +units=m +nadgrids=@null +wktext +no_defs" /Users/nvkelso/Documents/Stamen/vpro/data/2011_07_15/BASEMAP_00_provinces.zip\ Folder/NL_provinces_merc.shp /Users/nvkelso/Documents/Stamen/vpro/data/2011_07_15/BASEMAP_00_provinces.zip\ Folder/NL_provinces.shp 
+
+
+
+**Rename SHP columns:**
+
+`ogrinfo -so z7-labels.shp  z7-labels`
+
+`ogr2ogr -select 'name, admin1 cod as admin1_cod, point size as point_size , type_rank, name, geonameid, font file as font_file, zoom as zoom_dymo, country co as country_co, font size as font_size, capital, asciiname, type, population’`
+
+**Sort the OGR columns:**
+
+_Important for drawing features in the right order (especially town labels, also important for how roads stack)._
+
+`ogr2ogr -sql "SELECT FEATURECLA, NAME, AGGLOMERA2, BILINGUAL, POP_MAX, POPRANK, LABELRANK, SCALERANK, ADM0_A3, GEONAMEID FROM pop12_ru_merc3 ORDER BY POP_MAX DESC" shp/pop12_ru_merc3{-sorted,}.shp`
+
+
+`ogr2ogr -sql "SELECT * FROM dma_cities_a_b_c_d_join ORDER BY POP_MAX DESC" dma_cities_a_b_c_d_join{_sorted,}.shp`
+
+`ogr2ogr -sql "SELECT * FROM airports_merc ORDER BY natlScale DESC" airports_merc{_sorted,}.shp`
