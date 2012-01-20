@@ -6,4 +6,4 @@
 
 `./tilemill.js`
 
-Note: adjust path as neck.
+Note: adjust path as appropriate.
