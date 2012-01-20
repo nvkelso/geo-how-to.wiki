@@ -4,6 +4,10 @@
 
 Note: 4326 instead?
 
+**Exporting PostGIS geometries out to SHP shapefile format**
+
+`pgsql2shp -u esquire -f ~/public_html/esquire/counties/county_routes.shp esquire routes`
+
 
 **Rename the columns:**
 
@@ -78,3 +82,83 @@ A lot of update statements whirl by.
  Elsewhere   |   41961
  Netherlands |    6152
 (3 rows)
+
+
+
+
+
+
+
+
+To setup a new PostGIS database:
+
+$ sudo -u postgres createuser friendfinder
+Shall the new role be a superuser? (y/n) n
+Shall the new role be allowed to create databases? (y/n) n
+Shall the new role be allowed to create more new roles? (y/n) n
+$ sudo -u postgres createdb -O !$ !$
+sudo -u postgres createdb -O friendfinder friendfinder
+# let’s see if everything worked...
+$ psql -U friendfinder
+Welcome to psql 8.3.10, the PostgreSQL interactive terminal.
+friendfinder=> \d
+No relations found.
+friendfinder=> \q
+$ sudo -u postgres createlang plpgsql friendfinder
+$ cd /usr/share/po
+po-debconf/             polkit-1/               popularity-contest/     postgresql/             postgresql-8.3-postgis/ postgresql-common/      
+$ cd /usr/share/postgresql-8.3-postgis/utils/
+$ ls
+create_undef.pl  postgis_proc_upgrade.pl  postgis_restore.pl  profile_intersects.pl  README  test_estimation.pl  test_joinestimation.pl
+$ cd ../
+$ ls -l
+total 2980
+-rw-r--r-- 1 root root  216017 2009-12-23 06:14 lwpostgis.sql
+-rw-r--r-- 1 root root  159629 2009-12-23 06:14 lwpostgis_upgrade.sql
+-rw-r--r-- 1 root root 2656271 2009-12-23 06:14 spatial_ref_sys.sql
+drwxr-xr-x 2 root root    4096 2010-04-30 17:17 utils
+$ psql -U postgres friendfinder
+Welcome to psql 8.3.10, the PostgreSQL interactive terminal.
+friendfinder=# \q
+$ psql -U postgres friendfinder < lwpostgis.sql
+# Lots of stuff streams by, ending in:
+CREATE FUNCTION
+COMMIT
+# we need to run this as -User postgres so the permissions are right
+nate@geo:/usr/share/postgresql-8.3-postgis$ psql -U postgres friendfinder < spatial_ref_sys.sql 
+# Lots of stuff streams by, ending in:
+INSERT 0 1
+COMMIT
+VACUUM
+$ psql -U postgres friendfinder
+Welcome to psql 8.3.10, the PostgreSQL interactive terminal.
+friendfinder=# \d
+              List of relations
+ Schema |       Name       | Type  |  Owner   
+--------+------------------+-------+----------
+ public | geometry_columns | table | postgres
+ public | spatial_ref_sys  | table | postgres
+(2 rows)
+# we need to set this back to friendfinder from -User postgres so the permissions are right going forward.
+friendfinder=# alter table geometry_columns owner to friendfinder;
+ALTER TABLE
+friendfinder=# alter table spatial_ref_sys owner to friendfinder 
+friendfinder-# ;
+ALTER TABLE
+# did we do it right?
+friendfinder=# \d
+                List of relations
+ Schema |       Name       | Type  |    Owner     
+--------+------------------+-------+--------------
+ public | geometry_columns | table | friendfinder
+ public | spatial_ref_sys  | table | friendfinder
+(2 rows)
+friendfinder=# \q
+$ cd ../map_data/
+$ ls -l
+total 161224
+-rw-rw-r-- 1 nate nate 70356630 2011-12-09 16:42 amsterdam.osm.bz2
+-rw-rw-r-- 1 nate nate 78284593 2011-12-09 16:57 merged.osm.bz2
+-rw-rw-r-- 1 nate nate 16270258 2011-12-09 16:43 san-francisco.osm.bz2
+# now import that...
+# where did the rest of the notes go?
