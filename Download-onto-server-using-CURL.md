@@ -11,7 +11,9 @@
 
 `ls`
 
-migurski-HighRoad-32fb74f  v1.0.0`
+Prints out:
+
+migurski-HighRoad-32fb74f  v1.0.0
 
 `rm v1.0.0 `
 
