@@ -19,19 +19,11 @@ Your identification has been saved in /home/nate/.ssh/id_rsa.
 Your public key has been saved in /home/nate/.ssh/id_rsa.pub.
 
 The key fingerprint is:
-7f:db:8f:c6:a1:0a:a4:13:c5:bc:00:80:44:0d:9c:a5 nvkelso@gmail.com
+gibersih nvkelso@gmail.com
 
 The key's randomart image is:
 +--[ RSA 2048]----+
-|+=*o.            |
-|.o.. . o         |
-| E    . +        |
-|       o .       |
-|      . S        |
-|       + .    .  |
-|      o . . .o . |
-|       . . ..oo. |
-|          ....o..|
+| giberish        |
 +-----------------+
 
 `ls`
