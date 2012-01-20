@@ -1,6 +1,7 @@
 [View sample Makefile »](https://github.com/migurski/HighRoad/blob/master/Makefile)
 
 [Tutorial for Makefile syntax »](http://www.opussoftware.com/tutorial/TutMakefile.htm)
+
 [Advanced make syntax »](http://www.gnu.org/software/make/manual/make.html)
 
 **Render all the images using the stylesheets:**
