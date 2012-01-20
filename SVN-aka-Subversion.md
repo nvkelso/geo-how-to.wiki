@@ -57,3 +57,19 @@ Remove all the missing junk:
 `svn rm `svn st | egrep '^\!' | cut -d ' ' -f 8``
 
 `svn rm --force renders/mid-zoom-world-*pdf`
+
+Removing files:
+
+`svn rm mid-zoom-world-*.png`
+
+`svn propedit svn:ignore .`
+
+you’re in pico then:
+
+paste in the things your removed
+
+`svn rm mid-zoom-world-*.png`
+
+close and save.
+
+Also (and more importantly), add the style.xml file to the list of ignored files.
