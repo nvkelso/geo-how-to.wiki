@@ -1,28 +1,27 @@
 svn checkout svn+ssh://sub.domain.com/var/svn/projectname/trunk localprojectname
 
-`ssh geo.stamen`
-`cd public_html/yandex/`
+`ssh sub.domain`
+`cd public_html/projectname/`
 
 To pull the latest stylsheets:
 
 `svn up`
 
-`cd public_html/tripadvisor/stylesheets/road-classes/`
-
 Move to target dir
 
-`cd stylesheets/road-classes/`
+`cd public_html/projectname/stylesheets/`
 
 Render all the images using the stylesheets
 
 `make`
-`make -j4`
 
 Note: use the -j4 flag to use four processes (geo only has 4 cores)
 
+`make -j4`
+
 View the results:
 
-`http://geo.stamen/~nate/yandex/stylesheets/road-classes/high-zoom-cities.html`
+`http://localhost/~me/projectname/stylesheets/road-classes/high-zoom-cities.html`
 
 Check the status of which files have changed
 
