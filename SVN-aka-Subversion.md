@@ -1,29 +1,22 @@
-svn checkout svn+ssh://sub.domain.com/var/svn/projectname/trunk localprojectname
+**To checkout a new project:**
 
 `ssh sub.domain`
-`cd public_html/projectname/`
 
-To pull the latest stylsheets:
+`cd public_html/`
+
+`svn checkout svn+ssh://sub.domain.com/var/svn/projectname/trunk localprojectname`
+
+`cd projectname`
+
+**To pull the latest stylsheets:**
 
 `svn up`
 
-Move to target dir
+Move to target dir:
 
 `cd public_html/projectname/stylesheets/`
 
-Render all the images using the stylesheets
-
-`make`
-
-Note: use the -j4 flag to use four processes (geo only has 4 cores)
-
-`make -j4`
-
-View the results:
-
-`http://localhost/~me/projectname/stylesheets/road-classes/high-zoom-cities.html`
-
-Check the status of which files have changed
+**Check the status of which files have changed**
 
 `svn st`
 
@@ -32,15 +25,15 @@ eg:
 M       views.pgsql
 M       high-zoom-cities.html
 
-Add the one that is new (?) using (where :
+**Add the one that is new (?) using (where :**
 
 `svn add road-labels-original.mss`
 
-Now let’s push the changed ones back to the server repository with a “message”
+**Now let’s push the changed ones back to the server repository with a “message”**
 
 `svn commit -m "added color"`
 
-DEBUG:
+**DEBUG:**
 
 `find . -name .svn -exec rm -rfv {} \;`
 
@@ -48,17 +41,17 @@ DEBUG:
 
 `svn rm style`
 
-Add all the new stuff:
+**Add all the new stuff:**
 
 `svn add `svn st | egrep '^\?' | cut -d ' ' -f 8``
 
-Remove all the missing junk:
+**Remove all the missing junk:**
 
 `svn rm `svn st | egrep '^\!' | cut -d ' ' -f 8``
 
 `svn rm --force renders/mid-zoom-world-*pdf`
 
-Removing files:
+**Removing files:**
 
 `svn rm mid-zoom-world-*.png`
 
