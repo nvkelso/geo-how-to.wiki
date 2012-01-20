@@ -18,4 +18,7 @@ migurski-HighRoad-32fb74f  v1.0.0`
 `mv migurski-HighRoad-32fb74f/* ./`
 
 `rmdir migurski-HighRoad-32fb74f/`
-$ ls
+
+Confirm that everything is as expected by listing the directory:
+
+`ls`
