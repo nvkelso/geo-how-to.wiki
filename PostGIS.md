@@ -6,7 +6,7 @@ Note: 4326 is geographic. 900913 is web mercator. This the the input (existing) 
 
 **Exporting PostGIS geometries out to SHP shapefile format**
 
-`pgsql2shp -u esquire -f ~/public_html/esquire/counties/county_routes.shp esquire routes`
+`pgsql2shp -u user_name -f path_to_shapefile_to_import.shp db_name destination_table`
 
 
 **Rename the columns:**
@@ -25,7 +25,7 @@ Then upload that file to Geo
 
 Get into that database
 
-`psql -U vpro`
+`psql -U user_name`
 
 _Describe the schema of that DB_
 
@@ -62,7 +62,7 @@ _Target a table?_
 
 _Test a couple_
 
-`vpro=> UPDATE planet_osm_point SET country='Elsewhere' WHERE osm_id=1133916606;`
+`db_name=> UPDATE planet_osm_point SET country='Elsewhere' WHERE osm_id=1133916606;`
 
 UPDATE 1
 
@@ -89,7 +89,7 @@ A lot of update statements whirl by.
 
 # To setup a new PostGIS database:
 
-`sudo -u postgres createuser friendfinder`
+`sudo -u postgres createuser user_name`
 
 Shall the new role be a superuser? (y/n) n
 
@@ -107,13 +107,13 @@ Shall the new role be allowed to create more new roles? (y/n) n
 
 Welcome to psql 8.3.10, the PostgreSQL interactive terminal.
 
-`friendfinder=> \d`
+`db_name=> \d`
 
 No relations found.
 
-`friendfinder=> \q`
+`db_name=> \q`
 
-`sudo -u postgres createlang plpgsql friendfinder`
+`sudo -u postgres createlang plpgsql db_name`
 
 `cd /usr/share/po`
 
@@ -139,9 +139,9 @@ drwxr-xr-x 2 root root    4096 2010-04-30 17:17 utils
 
 Welcome to psql 8.3.10, the PostgreSQL interactive terminal.
 
-`friendfinder=# \q`
+`db_name=# \q`
 
-`psql -U postgres friendfinder < lwpostgis.sql`
+`psql -U postgres db_name < lwpostgis.sql`
 
 # Lots of stuff streams by, ending in:
 
@@ -151,7 +151,7 @@ COMMIT
 
 # we need to run this as -User postgres so the permissions are right
 
-`nate@geo:/usr/share/postgresql-8.3-postgis$ psql -U postgres friendfinder < spatial_ref_sys.sql`
+`nate@geo:/usr/share/postgresql-8.3-postgis$ psql -U postgres db_name < spatial_ref_sys.sql`
 
 # Lots of stuff streams by, ending in:
 
@@ -161,11 +161,11 @@ COMMIT
 
 VACUUM
 
-`psql -U postgres friendfinder`
+`psql -U postgres db_name`
 
 Welcome to psql 8.3.10, the PostgreSQL interactive terminal.
 
-`friendfinder=# \d`
+`db_name=# \d`
 
               List of relations
  Schema |       Name       | Type  |  Owner   
@@ -175,30 +175,30 @@ Welcome to psql 8.3.10, the PostgreSQL interactive terminal.
 (2 rows)
 
 
-**# we need to set this back to friendfinder from -User postgres so the permissions are right going forward.**
+** we need to set this back to friendfinder from -User postgres so the permissions are right going forward.**
 
-`friendfinder=# alter table geometry_columns owner to friend finder;`
+`db_name=# alter table geometry_columns owner to user_name;`
 
 ALTER TABLE
 
-`friendfinder=# alter table spatial_ref_sys owner to friend finder;`
+`db_name=# alter table spatial_ref_sys owner to user_name;`
 
 ALTER TABLE
 
 **# did we do it right?**
 
-`friendfinder=# \d`
+`db_name=# \d`
 
                 List of relations
  Schema |       Name       | Type  |    Owner     
 --------+------------------+-------+--------------
- public | geometry_columns | table | friendfinder
- public | spatial_ref_sys  | table | friendfinder
+ public | geometry_columns | table | user_name
+ public | spatial_ref_sys  | table | user_name
 (2 rows)
 
 We're done!
 
-`friendfinder=# \q`
+`db_name=# \q`
 
 `cd ../map_data/`
 
