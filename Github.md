@@ -2,6 +2,8 @@
 
 Prefer pretty pictures slides? Check out [Roger Dudler's Git Guide](http://rogerdudler.github.com/git-guide/)
 
+Alternative guide: [Install git, add it to the path](http://superuser.com/questions/121887/git-not-work-on-my-mac-os-x)
+
 
 **To check a project out:**
 
