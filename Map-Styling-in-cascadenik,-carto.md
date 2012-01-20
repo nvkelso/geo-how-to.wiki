@@ -2,7 +2,7 @@
 
 `cd /Applications/mapbox-tilemill/`
 
-`./bin/carto /Applications/mapbox-tilemill/files/project/yandex/yandex.mml`
+`./bin/carto /path/to/project/style.mml`
 
 `./tilemill.js`
 
