@@ -1,8 +1,12 @@
+There's a invisible directory in your home directory for storing SSH keys. Let's go there and list the contents.
+
 `cd ~/.ssh`
 
 `ls`
 
 authorized_keys  known_hosts
+
+**Looks like we don't have one defined yet. Let's make one using our email address as the key.**
 
 `ssh-keygen -t rsa -C "name@domain.com"`
 
