@@ -1,9 +1,10 @@
-cd ~/.ssh
-ls
+`cd ~/.ssh`
+
+`ls`
 
 authorized_keys  known_hosts
 
-ssh-keygen -t rsa -C "nvkelso@gmail.com"
+`ssh-keygen -t rsa -C "nvkelso@gmail.com"`
 
 Generating public/private rsa key pair.
 
@@ -33,8 +34,8 @@ The key's randomart image is:
 |          ....o..|
 +-----------------+
 
-ls
+`ls`
 
 authorized_keys  id_rsa  id_rsa.pub  known_hosts
 
-pico id_rsa.pub
+`pico id_rsa.pub`
