@@ -1,3 +1,5 @@
+When showing maps at the USA national or even state views, we only need coordinate pairs like ##.ddd but the default GeoJSON latitude and longitude values are more like ##.ddddddddddddddddddd. By removing the extra precision, we can more than 1/2 the file size and make snappier web maps.
+
 # GeoJSON
 
 **From migurski’s github:**
