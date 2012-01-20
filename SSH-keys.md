@@ -4,22 +4,22 @@
 
 authorized_keys  known_hosts
 
-`ssh-keygen -t rsa -C "nvkelso@gmail.com"`
+`ssh-keygen -t rsa -C "name@domain.com"`
 
 Generating public/private rsa key pair.
 
-Enter file in which to save the key (/home/nate/.ssh/id_rsa):       
+Enter file in which to save the key (/home/user_name/.ssh/id_rsa):       
 
 Enter passphrase (empty for no passphrase): 
 
 Enter same passphrase again: 
 
-Your identification has been saved in /home/nate/.ssh/id_rsa.
+Your identification has been saved in /home/user_name/.ssh/id_rsa.
 
-Your public key has been saved in /home/nate/.ssh/id_rsa.pub.
+Your public key has been saved in /home/user_name/.ssh/id_rsa.pub.
 
 The key fingerprint is:
-gibersih nvkelso@gmail.com
+gibersih name@domain.com
 
 The key's randomart image is:
 +--[ RSA 2048]----+
