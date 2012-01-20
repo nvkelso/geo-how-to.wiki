@@ -73,3 +73,13 @@ paste in the things your removed
 close and save.
 
 Also (and more importantly), add the style.xml file to the list of ignored files.
+
+**Deleting files on the filesystem and in SVN:**
+
+`sudo rm -rf tiles/*`
+
+`sudo rm -rf tilestache/tiles/*`
+
+`sudo rm -rf ../shp/labels/*`
+
+`find . -name .svn -exec rm -rfv {} \;`
