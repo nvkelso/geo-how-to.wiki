@@ -9,3 +9,5 @@ When showing maps at the USA national or even state views, we only need coordina
 **Usage:**
 
 `python liljson.py --precision 3 z4-labels.json > usa.json`
+
+Note: this pipes (the ">" symbol) the output of the liljson.py script into a new file (usa.json).
