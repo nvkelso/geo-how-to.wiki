@@ -86,4 +86,6 @@ _Use the same one as on your main drive:_
 
 `scp .ssh/id_rsa* brillo.stamen:.ssh/`
 
+[More about SSH / RSA keys »](https://github.com/nvkelso/geo-how-to/wiki/SSH-keys)
+
 _which means: secure copy SPLAT to OTHERPLACE _
