@@ -10,8 +10,8 @@ Better zip on server
 
 (where -r is recursive, actually getting the files and dirs in that dir)
 
-See how much filesize you saved
+3. See how much filesize you saved
 
 `du -h out.zip`
 
-then use Transmit to copy ZIP to local machine
+After, use Transmit to copy ZIP to local machine
