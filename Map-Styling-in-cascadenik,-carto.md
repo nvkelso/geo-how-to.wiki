@@ -1,4 +1,4 @@
-**to convert TileMill “carto” stylesheets to cascadenik / mapnik happyness**
+**to convert TileMill “carto” stylesheets to cascadenik / mapnik happiness**
 
 `cd /Applications/mapbox-tilemill/`
 
