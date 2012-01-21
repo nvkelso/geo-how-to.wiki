@@ -1,18 +1,18 @@
 ## Mapping
 
-* [PostGIS](https://github.com/nvkelso/geo-how-to/wiki/PostGIS) Store your geography in a spatial database (kinda the open source version of an Esri GeoDB). Faster than raw SHP files when speed matters. Storage default for OSM data.
+* [PostGIS](https://github.com/nvkelso/geo-how-to/wiki/PostGIS) - Store your geography in a spatial database (kinda the open source version of an Esri GeoDB). Faster than raw SHP files when speed matters. Storage default for OSM data.
 
-* [OGR](https://github.com/nvkelso/geo-how-to/wiki/OGR-to-reproject,-modify-Shapefiles) Reproject, sort, filter and otherwise modify Shapefiles and other vector map data formats.
+* [OGR](https://github.com/nvkelso/geo-how-to/wiki/OGR-to-reproject,-modify-Shapefiles) - Reproject, sort, filter and otherwise modify Shapefiles and other vector map data formats.
 
-* [Map Styling](https://github.com/nvkelso/geo-how-to/wiki/Map-Styling-in-cascadenik,-carto) Cascadenik, carto since raw Mapnik XML is hellish.
+* [Map Styling](https://github.com/nvkelso/geo-how-to/wiki/Map-Styling-in-cascadenik,-carto) - Cascadenik, carto since raw Mapnik XML is hellish.
 
-* [TileStache](https://github.com/nvkelso/geo-how-to/wiki/TileStache) Cache web map tiles
+* [TileStache](https://github.com/nvkelso/geo-how-to/wiki/TileStache) - Cache web map tiles
 
-* [Dymo](https://github.com/nvkelso/geo-how-to/wiki/Dymo) Create beautiful map labels
+* [Dymo](https://github.com/nvkelso/geo-how-to/wiki/Dymo) - Create beautiful map labels
 
-* [Where Am I](https://github.com/nvkelso/geo-how-to/wiki/WhereAmI) Convert between lat/long and TMS coords.
+* [Where Am I](https://github.com/nvkelso/geo-how-to/wiki/WhereAmI) - Convert between lat/long and TMS coords.
 
-* [GeoJSON](https://github.com/nvkelso/geo-how-to/wiki/GeoJSON) Make it smaller.
+* [GeoJSON](https://github.com/nvkelso/geo-how-to/wiki/GeoJSON) - Make it smaller.
 
 ## Unix command line
 
