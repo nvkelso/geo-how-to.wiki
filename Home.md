@@ -1,8 +1,8 @@
 ## Mapping
 
-* [PostGIS](https://github.com/nvkelso/geo-how-to/wiki/PostGIS)
+* [PostGIS](https://github.com/nvkelso/geo-how-to/wiki/PostGIS) Store your geography in a spatial database (kinda the open source version of an Esri GeoDB). Faster than raw SHP files when speed matters. Storage default for OSM data.
 
-* [OGR to reproject, modify Shapefiles](https://github.com/nvkelso/geo-how-to/wiki/OGR-to-reproject,-modify-Shapefiles)
+* [OGR to reproject, modify Shapefiles](https://github.com/nvkelso/geo-how-to/wiki/OGR-to-reproject,-modify-Shapefiles) 
 
 * [Map Styling in cascadenik, carto](https://github.com/nvkelso/geo-how-to/wiki/Map-Styling-in-cascadenik,-carto)
 
