@@ -16,17 +16,17 @@
 
 ## Unix command line
 
+* [Makefiles](https://github.com/nvkelso/geo-how-to/wiki/Make-files) - Key to organizing your workflow and making it repeatable.
+
+* [General Unix commands](https://github.com/nvkelso/geo-how-to/wiki/Unix-commands)
+
 * [Download onto server using CURL](https://github.com/nvkelso/geo-how-to/wiki/Download-onto-server-using-CURL)
 
 * [File permissions](https://github.com/nvkelso/geo-how-to/wiki/File-permissions)
 
-* [GREP](https://github.com/nvkelso/geo-how-to/wiki/GREP)
-
-* [Makefiles](https://github.com/nvkelso/geo-how-to/wiki/Make-files)
+* [GREP](https://github.com/nvkelso/geo-how-to/wiki/GREP) - Data formatting problems? Advanced text find-replace to the rescue.
 
 * [SSH keys](https://github.com/nvkelso/geo-how-to/wiki/SSH-keys)
-
-* [Unix commands](https://github.com/nvkelso/geo-how-to/wiki/Unix-commands)
 
 * [ZIP on the server](https://github.com/nvkelso/geo-how-to/wiki/ZIP-on-the-server)
 
