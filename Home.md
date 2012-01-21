@@ -1,5 +1,7 @@
 Topics:
 
+* [Markdown is evil](https://github.com/nvkelso/geo-how-to/wiki/Markdown-is-evil)
+
 * [Download onto server using CURL](https://github.com/nvkelso/geo-how-to/wiki/Download-onto-server-using-CURL)
 
 * [Dymo](https://github.com/nvkelso/geo-how-to/wiki/Dymo)
