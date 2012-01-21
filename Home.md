@@ -2,9 +2,9 @@
 
 * [PostGIS](https://github.com/nvkelso/geo-how-to/wiki/PostGIS) Store your geography in a spatial database (kinda the open source version of an Esri GeoDB). Faster than raw SHP files when speed matters. Storage default for OSM data.
 
-* [OGR to reproject, modify Shapefiles](https://github.com/nvkelso/geo-how-to/wiki/OGR-to-reproject,-modify-Shapefiles) 
+* [OGR](https://github.com/nvkelso/geo-how-to/wiki/OGR-to-reproject,-modify-Shapefiles) Reproject, sort, filter and otherwise modify Shapefiles and other vector map data formats.
 
-* [Map Styling in cascadenik, carto](https://github.com/nvkelso/geo-how-to/wiki/Map-Styling-in-cascadenik,-carto)
+* [Map Styling](https://github.com/nvkelso/geo-how-to/wiki/Map-Styling-in-cascadenik,-carto) Cascadenik, carto since raw Mapnik XML is hellish.
 
 * [TileStache](https://github.com/nvkelso/geo-how-to/wiki/TileStache) Cache web map tiles
 
