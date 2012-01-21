@@ -1,3 +1,5 @@
+[See Aaron's tips here »](https://github.com/straup/postgis-tools)
+
 **Get SHPs into PosGIS**
 
 `shp2pgsql -dID -s 900913 countyp020.shp county_geometries | psql -U esquire`
