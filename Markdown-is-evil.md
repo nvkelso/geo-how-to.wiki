@@ -1,1 +1,1 @@
-(Get the syntax from DaringFireball »)[http://daringfireball.net/projects/markdown/syntax]
+[Get the syntax from DaringFireball »](http://daringfireball.net/projects/markdown/syntax)
