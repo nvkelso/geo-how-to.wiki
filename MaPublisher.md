@@ -22,11 +22,11 @@
 
 **To make a custom projection:**
 
-	Search for your base projection (eg Albers) in their big projection index dialog, and then select result in upper right pane, and then right click and “copy object” (otherwise known as duplicate). In the resulting dialogue box, rename to [base-map-projection_project-name] in the identification tab and enter the parameters in the second tab called “definition”. The parameters will come from Azimuth/VectorWorks document. Click “ok” when you’re done.
+*	Search for your base projection (eg Albers) in their big projection index dialog, and then select result in upper right pane, and then right click and “copy object” (otherwise known as duplicate). In the resulting dialogue box, rename to [base-map-projection_project-name] in the identification tab and enter the parameters in the second tab called “definition”. The parameters will come from Azimuth/VectorWorks document. Click “ok” when you’re done.
 
-	Now you need to activate that projection. To find it click on “recent” in the top left pane, and select your custom proj [base-map-projection_project-name]. click “ok” and accept adding it to the illustrator document.
+*	Now you need to activate that projection. To find it click on “recent” in the top left pane, and select your custom proj [base-map-projection_project-name]. click “ok” and accept adding it to the illustrator document.
 
-	TIP: If you’re Illustrator artboard document is sized near the size of your map, you’ll get better results.
+*	TIP: If you’re Illustrator artboard document is sized near the size of your map, you’ll get better results.
 
 **Giving the features a Unique ID variable name to use in Flash:**
 
@@ -44,11 +44,11 @@
 
 **For exporting back to SHP:**
 
-	In the VIEW panel, highlight the layer you want to export. Then use the flyout menu to “Export Layer X”. You’ll want to use ESRI SHP with “Windows 1252” encoding. Browse to set the export path. If you want to export all layers, highlight the entire view instead of just one layer. 
+*	In the VIEW panel, highlight the layer you want to export. Then use the flyout menu to “Export Layer X”. You’ll want to use ESRI SHP with “Windows 1252” encoding. Browse to set the export path. If you want to export all layers, highlight the entire view instead of just one layer. 
 
 ## To setup the MaPublisher license server
 
-	NOTE: When the machine is restarted, the IP address might change, and the license server might not have been relaunched. To check the IP address, go to Apple menu > System Preferences > Network. Read off the IP address from that window (the .25.47 part might change, but not the 10.140. part). To relaunch the server app, Open Terminal.app and type the following commands (read more about this in the manual, MP81_FloatingLicenseGuide_MacLinux.pdf). You might also need to update the license file with the new IP address, edit it in TextEdit.app. 
+*	NOTE: When the machine is restarted, the IP address might change, and the license server might not have been relaunched. To check the IP address, go to Apple menu > System Preferences > Network. Read off the IP address from that window (the .25.47 part might change, but not the 10.140. part). To relaunch the server app, Open Terminal.app and type the following commands (read more about this in the manual, MP81_FloatingLicenseGuide_MacLinux.pdf). You might also need to update the license file with the new IP address, edit it in TextEdit.app. 
 
 * 	Filename: 	
 * 	 	`/-MyGTprojects/MapPublisher_floating/MP81_FloatingLicense_RLM/Mac/launch_MP_license_server.command`
