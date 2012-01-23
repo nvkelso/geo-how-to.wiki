@@ -16,6 +16,14 @@ Alternative guide: [Install git, add it to the path](http://superuser.com/questi
 `git clone git@github.com:Citytracking/toner.git toner`
 
 
+** WARNING: if you have changes that aren't yet committed, and you want to save them for use later:**
+
+`git stash save`
+
+then to get them back later:
+
+`git stash pop`
+
 **then make sure you’re in the right branch**
 
 (if a project has been forked somehow):
