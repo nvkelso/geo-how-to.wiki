@@ -3,8 +3,8 @@
 * Python 2.6+ (might need to upgrade the default version that ships with Mac OS X)
 * PostGIS (a nasty install process, required to give TileStache a shapefile after “importing” it into PostGIS).
 * TileStache (has some dependencies)
-* 	sudo easy_install modestmaps
-* 	sudo easy_install werkzeug
+* 		sudo easy_install modestmaps
+* 		sudo easy_install werkzeug
 * Mapnik	 (easy Mac installer)
 * TileMill (generate MBTiles, needs TileStream node.js server to serve them to a normal Z/X/Y.ext image end point, works with SHP files as long as they are in a ZIP archive).
 
