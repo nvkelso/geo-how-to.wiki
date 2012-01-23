@@ -1,6 +1,6 @@
 **Import SHP file with MaPublisher**
 
-	* Have a SHP file from GIS
+*	Have a SHP file from GIS
 * 	In Illustrator, size new doc to approx size of Flash stage.
 * 	Ideally you’d be doing the import into a map you’ve already designed. To help this process along, import both your thematic data and a coastline or administrative boundary layer at the same time to help with registration and scaling the new data onto the existing map.
 * 	NOTE: I’ve found it easier to project the new data in ArcMap before adding it to MaPublisher. That way you’re only doing an import and not also a reproject in their weird system.
