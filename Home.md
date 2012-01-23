@@ -20,6 +20,9 @@
 
 * [MaPublisher](https://github.com/nvkelso/geo-how-to/wiki/MaPublisher) - Make maps in Adobe Illustrator.
 
+* [Map scales/zooms](https://github.com/nvkelso/geo-how-to/wiki/Map-scales-(zooms)) - Web maps have 20 preset scales, learn these “zoom” levels and their natural scale equivelents.
+
+
 ## Unix command line
 
 * [Makefiles](https://github.com/nvkelso/geo-how-to/wiki/Make-files) - Key to organizing your workflow and making it repeatable.
