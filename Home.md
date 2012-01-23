@@ -1,8 +1,8 @@
 ## Mapping
 
-* [Getting started, software](https://github.com/nvkelso/geo-how-to/wiki/Getting-started-software) - Install critical software and links to tutorials and rough workflow.
+* [Getting started: SOFTWARE](https://github.com/nvkelso/geo-how-to/wiki/Getting-started:-SOFTWARE) - Install critical software and links to tutorials and rough workflow.
 
-* [Getting started, data](https://github.com/nvkelso/geo-how-to/wiki/Getting-started-data) - Download OSM and Natural Earth data.
+* [Getting started: DATA](https://github.com/nvkelso/geo-how-to/wiki/Getting-started:-DATA) - Download OSM and Natural Earth data.
 
 * [PostGIS](https://github.com/nvkelso/geo-how-to/wiki/PostGIS) - Store your geography in a spatial database (kinda the open source version of an Esri GeoDB). Faster than raw SHP files when speed matters. Storage default for OSM data.
 
