@@ -1,4 +1,4 @@
-To generate a full set of GeoJSON from a shapefile we'd use OGR2OGR with a command like this (where $ is your shell prompt, dont' copy that part; doesn’t need to be imported into PostGIS):
+To generate a full set of GeoJSON from a shapefile we'd use OGR2OGR with a command:
 
 `ogr2ogr -f "GeoJSON" /tmp/world.geojson /tmp/world_borders.shp world_borders`
 
