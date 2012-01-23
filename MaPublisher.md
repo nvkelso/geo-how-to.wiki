@@ -1,15 +1,13 @@
 **Import SHP file with MaPublisher**
 
-		Have a SHP file from GIS
-		In Illustrator, size new doc to approx size of Flash stage.
-		Ideally you’d be doing the import into a map you’ve already designed. To help this process along, import both your thematic data and a coastline or administrative boundary layer at the same time to help with registration and scaling the new data onto the existing map.
-		NOTE: I’ve found it easier to project the new data in ArcMap before adding it to MaPublisher. That way you’re only doing an import and not also a reproject in their weird system.
-		Use File > Import Map Data > Advanced (so you can import more than 1 SHP at a time: eg your new thematic data and a reference layer to help register and scale it into place).
-		Browse and select the thematic SHP file and the reference SHP file. Use default coordinate system (it’ll use what the SHP is so, make sure it’s projected, best to do that in ArcGIS), format, and other settings. 
-
-		Make sure your character encoding is set to “1252 western Europe”
-
-		NOTE: If you later add another SHP, a second dialog will pop up after you click OK in the basic import dialog. It’ll say something like “Matching MAP View Found” and ask if you want to add it to the same one. Say yes to adding to existing view. With the major caveat that if you moved or resized you map after importing, you might have to start over. It’s often easier to just import everything at once at the very beginning.\
+	* Have a SHP file from GIS
+* 	In Illustrator, size new doc to approx size of Flash stage.
+* 	Ideally you’d be doing the import into a map you’ve already designed. To help this process along, import both your thematic data and a coastline or administrative boundary layer at the same time to help with registration and scaling the new data onto the existing map.
+* 	NOTE: I’ve found it easier to project the new data in ArcMap before adding it to MaPublisher. That way you’re only doing an import and not also a reproject in their weird system.
+* 	Use File > Import Map Data > Advanced (so you can import more than 1 SHP at a time: eg your new thematic data and a reference layer to help register and scale it into place).
+* 	Browse and select the thematic SHP file and the reference SHP file. Use default coordinate system (it’ll use what the SHP is so, make sure it’s projected, best to do that in ArcGIS), format, and other settings. 
+* 	Make sure your character encoding is set to “1252 western Europe”
+* 	NOTE: If you later add another SHP, a second dialog will pop up after you click OK in the basic import dialog. It’ll say something like “Matching MAP View Found” and ask if you want to add it to the same one. Say yes to adding to existing view. With the major caveat that if you moved or resized you map after importing, you might have to start over. It’s often easier to just import everything at once at the very beginning.
 
 **Reprojection:**
 
