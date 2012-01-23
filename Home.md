@@ -4,6 +4,8 @@
 
 * [Data](https://github.com/nvkelso/geo-how-to/wiki/Getting-started:-DATA) - Download OSM and Natural Earth data.
 
+* [Example workflow](https://github.com/nvkelso/geo-how-to/wiki/Getting-started:-WORKFLOW) - Start a project, import data, export data, create tiles.
+
 ## Mapping
 
 * [PostGIS](https://github.com/nvkelso/geo-how-to/wiki/PostGIS) - Store your geography in a spatial database (kinda the open source version of an Esri GeoDB). Faster than raw SHP files when speed matters. Storage default for OSM data.
