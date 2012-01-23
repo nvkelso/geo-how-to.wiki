@@ -1,3 +1,5 @@
 Web maps have 20 preset scales, learn these “zoom” levels and their natural scale equivelents.
 
 * [Where Am I](https://github.com/nvkelso/geo-how-to/wiki/WhereAmI) - Convert between lat/long and TMS coords.
+* Scale Master
+* Esri Mapping Center table
