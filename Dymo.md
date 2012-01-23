@@ -1,3 +1,5 @@
+Dymo resolves positions for densely-packed point labels, and results in layouts make your maps look like they’ve been touched by a cartographer. “Maplex quality labeling for point features” via simulated annealing.
+
 **Download:**
 
 `https://github.com/migurski/Dymo/`
