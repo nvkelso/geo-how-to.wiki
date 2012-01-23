@@ -1,4 +1,4 @@
-For pre-caching map tiles. For acting as a live TMS server.
+A stylish alternative for caching your map tiles. TileStache is a Python-based server application that can serve up map tiles based on rendered geographic data.  It’s an open source WMS server that is simple and suited to the needs of designers and cartographers.
 
 [tilestache.org](http://tilestache.org/)
 
