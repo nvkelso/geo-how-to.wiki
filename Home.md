@@ -47,4 +47,4 @@
 
 ## Other
 
-* [Markdown is the devil](https://github.com/nvkelso/geo-how-to/wiki/Markdown-is-evil)
+* [Markdown is the devil](https://github.com/nvkelso/geo-how-to/wiki/Markdown-is-evil) - Yet another random raw text formatting style without a GUI.
