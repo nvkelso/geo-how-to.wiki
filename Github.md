@@ -22,6 +22,9 @@ Alternative guide: [Install git, add it to the path](http://superuser.com/questi
 
 `git checkout -b highroad-rework remotes/origin/highroad-rework`
 
+If I want to switch to another branch (like the master):
+
+`git checkout master`
 
 **then to confirm:**
 
