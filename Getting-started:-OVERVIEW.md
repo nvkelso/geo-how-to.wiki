@@ -1,9 +1,7 @@
 Slippy maps on the web have two parts. 
 
-* The small image tiles that form the map. 
-* The API framework that tiles those together into a slippy map and adds interactivity.
-
-The bulk of this wiki is devoted to making your own tiles.
+* **small image tiles** that form the map. The bulk of this wiki is devoted to making your own tiles.
+* **API framework** that tiles those together into a slippy map and adds interactivity.
 
 This page provides guidance on alternatives to the Google Maps API:
 
