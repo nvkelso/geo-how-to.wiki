@@ -91,6 +91,11 @@ _then_
 
 `git pull origin forkname`
 
+**Make a mistake (oops!) and need to revert files back to the latest commit?**
+
+_Make sure you're in the right branch first!_
+
+`git checkout *`
 
 **Github is odd about rsa security keys:**
 
