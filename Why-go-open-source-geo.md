@@ -2,8 +2,8 @@ Building your own maps is complicated but can be rewarding.
 
 **Why**
 
-* Control the look of your maps, leverage your existing brand identity.
 * Show only what you want to show. Customize the features shown on the map so your thematic data shines.
+* Control the look of your maps, leverage your existing brand identity.
 * Host your own tiles, don't pay someone else usage fees.
 * Add new cutting edge features.
 
