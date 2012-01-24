@@ -1,4 +1,10 @@
+> Setting up PostGIS always makes me want to hurt someone. -- Aaron
+
 [See Aaron's tips here »](https://github.com/straup/postgis-tools)
+
+Schuyler say - Do it once, then:
+
+`createdb -Ttemplate_postgis my_postgis_db`
 
 Tips for [importing Natural Earth](https://github.com/straup/naturalearth-tools) data into PostGIS.
 
