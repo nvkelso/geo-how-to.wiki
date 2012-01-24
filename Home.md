@@ -24,10 +24,6 @@
 
 * [Style Hub](https://github.com/nvkelso/geo-how-to/wiki/Style-Hub) - Pre-baked stylesheets for drawing OSM and Natural Earth data.
 
-* [TileMill](http://mapbox.com/tilemill/) - 2nd generation of open source cartography tools from Development Seed. Uses carto css like language to style maps, can host on MapBox.com.
-
-* [CartoDB](http://cartodb.com/) - 2nd generation of open source cartography tools from Vizzuality. Like Google Fusion Tables.
-
 * [TileStache](https://github.com/nvkelso/geo-how-to/wiki/TileStache) - Cache web map tiles, from Stamen.
 
 * [Dymo](https://github.com/nvkelso/geo-how-to/wiki/Dymo) - Create beautiful map labels, from Stamen.
