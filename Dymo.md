@@ -9,7 +9,7 @@
 
 Dependencies first. **Build PIL from source** as easy_install version didn't have the right flag for the font metric.
 
-Download from `[http://www.pythonware.com/products/pil/](http://www.pythonware.com/products/pil/)` the newest version of "(all platforms)"
+Download from [http://www.pythonware.com/products/pil/](http://www.pythonware.com/products/pil/) the newest version of "(all platforms)"
 
 `python setup.py install`
 
