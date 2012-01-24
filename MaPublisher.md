@@ -1,4 +1,4 @@
-You're right, this software isn't open source or a full GIS, but that means it can conjure up some magic.
+_You're right, this software isn't open source or a full GIS, but that means it can conjure up some magic._
 
 **Import SHP file with MaPublisher**
 
