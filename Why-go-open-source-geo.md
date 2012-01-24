@@ -24,6 +24,7 @@ Building your own maps is complicated but can be rewarding.
 
 * [Wired background piece](http://www.wired.com/wiredenterprise/2012/01/openstreetmap-google/#more-7397)
 
+* [Original List Apart article](http://www.alistapart.com/articles/takecontrolofyourmaps)
 * [Nestoria: Why (and how) we’ve switched away from Google Maps](http://blog.nestoria.co.uk/why-and-how-weve-switched-away-from-google-ma)
 
 * [Good bye, Google Maps… thanks for all the fish](https://plus.google.com/u/0/118383351194421484817/posts/foj5A1fURGt#118383351194421484817/posts/foj5A1fURGt) from Sebastian Delmont
