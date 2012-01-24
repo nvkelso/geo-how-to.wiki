@@ -15,6 +15,8 @@
 
 * [CartoDB](http://cartodb.com/) - 2nd generation of open source cartography tools from Vizzuality. Like Google Fusion Tables.
 
+* [QGIS](http://qgis.org/) - 2nd generation of open source cartography tools. Like ArcMap.
+
 
 NOTE: All of the instructions below assume you’ve generalized your map data to work at less detailed zoom levels (the lines aren’t too detailed, your file size goes down > super fast download) like: [MapShaper.org](http://mapshaper.org)
 
