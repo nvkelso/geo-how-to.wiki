@@ -28,9 +28,9 @@
 
 * [CartoDB](http://cartodb.com/) - 2nd generation of open source cartography tools from Vizzuality. Like Google Fusion Tables.
 
-* [TileStache](https://github.com/nvkelso/geo-how-to/wiki/TileStache) - Cache web map tiles
+* [TileStache](https://github.com/nvkelso/geo-how-to/wiki/TileStache) - Cache web map tiles, from Stamen.
 
-* [Dymo](https://github.com/nvkelso/geo-how-to/wiki/Dymo) - Create beautiful map labels
+* [Dymo](https://github.com/nvkelso/geo-how-to/wiki/Dymo) - Create beautiful map labels, from Stamen.
 
 * [Geocoding](https://github.com/nvkelso/geo-how-to/wiki/Geocoding) - This is the one hard part about going open source geo.
 
