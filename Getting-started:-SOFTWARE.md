@@ -1,13 +1,15 @@
 **Install software**
 
+### Command line tools:
+
 * Python 2.6+ (might need to upgrade the default version that ships with Mac OS X)
 * PostGIS (a nasty install process, required to give TileStache a shapefile after “importing” it into PostGIS).
 * TileStache (has some dependencies)
 * 		sudo easy_install modestmaps
 * 		sudo easy_install werkzeug
 * Mapnik	 (easy Mac installer)
-* TileMill (generate MBTiles, needs TileStream node.js server to serve them to a normal Z/X/Y.ext image end point, works with SHP files as long as they are in a ZIP archive).
 
+### Easy GUI tools:
 
 * [TileMill](http://mapbox.com/tilemill/) - 2nd generation of open source cartography tools from Development Seed. Uses carto css like language to style maps, can host on MapBox.com.
 
