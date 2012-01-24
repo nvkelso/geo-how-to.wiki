@@ -1,7 +1,21 @@
-**Several good posts to read:**
+Building your own maps is complicated but can be rewarding.
+
+**Give your geo data to OSM so you can reuse it. Don't give it to Google Map Maker.**
 
 * [Brian Timoney on OSM v Google MapMaker](http://mapbrief.com/2012/01/23/world-bank-empowers-citizen-cartographers-to-enrich-google-in-developing-world/) - "It’s neocolonialism-meets-neogeography, w/ shiny trinkets laptops + Androids.
 
-* [http://neocartography.icaci.org/](http://neocartography.icaci.org/)
+**Background:** From 1 January 2012 Google has been [charging](http://www.bbc.co.uk/news/business-15523050) for the Google Maps API service when more than the limit of 25,000 map “hits” are made in a day, a situation that many websites such as travel firms and estate agents will easily face. 
+
+* [Nestoria: Why (and how) we’ve switched away from Google Maps](http://blog.nestoria.co.uk/why-and-how-weve-switched-away-from-google-ma)
+
+* [Good bye, Google Maps… thanks for all the fish]() from Sebastian Delmont
+
+* OpenStreetMap, TileMill, MapBox, MapQuest and Leaflet route for their map switch. 
+
+* Fubra also covers some [alternative basemap tiles]() such as Bing, Ovi and OS OpenSpace. So, if you are interested in what the options are then read these posts. 
+
+* [The beginning of the end of Free?]() from Steven Feldman goes into the economics and Adrian points out there is an opposite inflection point where it becomes better financially to outsource your maps.
 
 * [Switch2OSM Guide from OSM](http://wiki.openstreetmap.org/wiki/Switch2osm)
+
+Some text here adapted from a ICA Commission on Neocartography [blog post](http://neocartography.icaci.org/2012/01/year-of-the-open-map/).
