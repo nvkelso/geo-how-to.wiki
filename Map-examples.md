@@ -4,7 +4,7 @@ Pretty basemap tiles and compelling interactive maps.
 
 * OpenStreetMap.org - Default OSM tile rendering.
 * MapQuest Open - Custom OSM tile rendering.
-* Acetate - From Stamen and GeoIQ.
+* [Acetate](https://github.com/fortiusone/acetate) - Grey maps from Stamen and GeoIQ, perfect for a subtle background for your colorful thematic overlays.
 * 
 
 **Interactive maps**
