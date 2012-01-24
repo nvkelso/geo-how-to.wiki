@@ -30,6 +30,10 @@
 
 * [Geocoding](https://github.com/nvkelso/geo-how-to/wiki/Geocoding) - This is the one hard part about going open source geo.
 
+* [Routing](https://github.com/nvkelso/geo-how-to/wiki/Routing) - tk tk tk
+
+* [Shapely](https://github.com/nvkelso/geo-how-to/wiki/Shapely) - tk tk tk
+
 * [Map scales/zooms, coordinate systems](https://github.com/nvkelso/geo-how-to/wiki/Map-scales---zooms) - Web maps have 20 preset scales, learn these “zoom” levels and their natural scale equivelents.
 
 * [Generalize your data](https://github.com/nvkelso/geo-how-to/wiki/Generalize your data) - Seriously. Your maps will look better and load faster.
@@ -41,6 +45,8 @@
 ## Unix command line
 
 * [Makefiles](https://github.com/nvkelso/geo-how-to/wiki/Make-files) - Key to organizing your workflow and making it repeatable.
+
+* [Python](https://github.com/nvkelso/geo-how-to/wiki/Python) - tk tk tk
 
 * [General Unix commands](https://github.com/nvkelso/geo-how-to/wiki/Unix-commands)
 
