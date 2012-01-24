@@ -1,3 +1,5 @@
+You're right, this software isn't open source or a full GIS, but that means it can conjure up some magic.
+
 **Import SHP file with MaPublisher**
 
 *	Have a SHP file from GIS
