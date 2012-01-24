@@ -10,15 +10,18 @@
 Dependencies first. Build PIL from source as easy_install version didn't have the right flag for the font metric.
 
 `http://www.pythonware.com/products/pil/`
+
 `python setup.py install`
+
+Now for the Modest Maps dependency:
+
+`easy_install modestmaps`
 
 Now for Dymo proper:
 
 `easy_install dymo`
 
-Note: you could use pip instead, like: 
-
-`pip install dymo`
+Note: you could use pip instead, like: `pip install dymo`
 
 **convert the resulting GeoJSON to SHP:**
 
