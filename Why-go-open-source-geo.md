@@ -7,6 +7,8 @@ Building your own maps is complicated but can be rewarding.
 * Host your own tiles, don't pay someone else usage fees.
 * Add new cutting edge features.
 
+**Data license**
+
 **Give your geo data to OpenStreetMap (OSM) so you can reuse it. Don't give it to Google Map Maker.** Choose the better reuse license.
 
 * [Brian Timoney on OSM v Google MapMaker](http://mapbrief.com/2012/01/23/world-bank-empowers-citizen-cartographers-to-enrich-google-in-developing-world/) - "It’s neocolonialism-meets-neogeography, w/ shiny trinkets laptops + Androids.
