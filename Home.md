@@ -32,7 +32,7 @@
 
 * [Routing](https://github.com/nvkelso/geo-how-to/wiki/Routing) - tk tk tk
 
-* [Shapely](https://github.com/nvkelso/geo-how-to/wiki/Shapely) - tk tk tk
+* [Shapely](https://github.com/nvkelso/geo-how-to/wiki/Shapely) - Python library for geometric objects, predicates, and operations without requiring PostGIS.
 
 * [Map scales/zooms, coordinate systems](https://github.com/nvkelso/geo-how-to/wiki/Map-scales---zooms) - Web maps have 20 preset scales, learn these “zoom” levels and their natural scale equivelents.
 
