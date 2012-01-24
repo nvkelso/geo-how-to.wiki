@@ -1,12 +1,16 @@
-Slippy maps on the web have two parts. 
+Slippy maps on the web have two parts:
 
-* **small image tiles** that form the map. The bulk of this wiki is devoted to making your own tiles.
-* **API framework** that tiles those together into a slippy map and adds interactivity.
+* One or more collections of **image tiles** that form the map. The bulk of this wiki is devoted to making your own tiles.
+* An **API framework** that stitches tiles together and handles interactive panning and zooming.
 
-This page provides guidance on alternatives to the Google Maps API:
+Here are some good JavaScript libraries for developing interactive web maps:
 
-* [jQuery mapping](https://github.com/shawnbot/HTMAPL) - Add simple locator maps using minimal HTML markup in jQuery.
-* Leaflet
-* Modest Maps
-* Wax
-* UTF8 Grids
+* [Modest Maps](http://github.com/stamen/modestmaps-js) is a no-frills mapping and interaction library built and maintained by [Michal Migurski](http://github.com/migurski), [Tom Carden](http://github.com/RandomEtc), [Tom MacWright](http://github.com/tmcw), and [Shawn Allen](http://github.com/shawnbot).
+  * [HTMAPL](https://htmapl.com) magically transforms HTML into interactive maps with [jQuery](http://jquery.com) and Modest Maps.
+* [Polymaps](http://polymaps.org) is an SVG-powered library by [Mike Bostock](http://github.com/mbostock) and [Stamen](http://stamen.com) with lots of tricks up its sleeves.
+* [Leaflet](http://leaflet.cloudmade.com/) does most of what [OpenLayers](http://openlayers.org/) does, but with a drastically simpler API.
+* [Wax](http://mapbox.com/wax/) provides a suite of useful tools for working with Modest Maps, Google Maps, OpenLayers, Leaflet, and Polymaps.
+
+And some more random links which need to be organized:
+
+* [UTFGrid](http://mapbox.com/mbtiles-spec/utfgrid/) is a technique designed and implemented by [Development Seed](http://developmentseed.org/) that provides map interactivity with low-bandwidth text files.
