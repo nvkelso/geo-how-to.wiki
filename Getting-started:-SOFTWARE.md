@@ -2,7 +2,8 @@
 
 ### Command line tools:
 
-* If you don't have PostGIS or the rest of the open gis stack installed, check out [ultimate osx geo install guide](http://kelso.it/x/144) by @tokumine. For the Mac, you'll want to download most packages from [KingChaos](http://www.kyngchaos.com/software:frameworks).
+If you don't have PostGIS or the rest of the open gis stack installed, check out [ultimate osx geo install guide](http://kelso.it/x/144) by @tokumine. For the Mac, you'll want to download most packages from [KingChaos](http://www.kyngchaos.com/software:frameworks).
+
 * Python 2.6+ (might need to upgrade the default version that ships with Mac OS X)
 * PostGIS (a nasty install process, required to give TileStache a shapefile after “importing” it into PostGIS).
 * TileStache (has some dependencies)
