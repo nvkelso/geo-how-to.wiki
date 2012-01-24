@@ -1,8 +1,7 @@
 This is the one hard part about going open source geo.
 
-
-
 * [Yonder](http://yonder.aaronogle.com/) - Compare geocoding results from multiple providers.
+* [GeoPy](http://code.google.com/p/geopy/) - Python library has a Yahoo and some opensource options.
 * [https://github.com/straup/js-geocoder](https://github.com/straup/js-geocoder)
 * [https://github.com/straup/js-geolocation](https://github.com/straup/js-geolocation)
 * [https://github.com/straup/js-reversegeocoder](https://github.com/straup/js-reversegeocoder)
