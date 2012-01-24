@@ -30,4 +30,4 @@ Once for labels footprint bbox, then once for townspot point location.
 `ogr2ogr -f "ESRI Shapefile" labels/z9-labels.shp labels/z9-labels.json`
 `ogr2ogr -f "ESRI Shapefile" labels/z9-points.shp labels/z9-points.json`
 
-NOTE: To reduce file size of the resulting GeoJSON files, check out [LilJSON]().
+NOTE: To reduce file size of the resulting GeoJSON files, check out [LilJSON](https://github.com/nvkelso/geo-how-to/wiki/GeoJSON).
