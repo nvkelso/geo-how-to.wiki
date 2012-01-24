@@ -6,7 +6,7 @@ A stylish alternative for caching your map tiles. [TileStache](http://tilestache
 
 ###Download and install
 
-easy_install tilestache
+`easy_install tilestache`
 
 ###Usage
 
