@@ -13,6 +13,13 @@ Building your own maps is complicated but can be rewarding.
 * Don't give it to Google Map Maker, they will hoard it and charge you for it.
 * [Brian Timoney on OSM v Google MapMaker](http://mapbrief.com/2012/01/23/world-bank-empowers-citizen-cartographers-to-enrich-google-in-developing-world/) - "It’s neocolonialism-meets-neogeography, w/ shiny trinkets laptops + Androids.
 
+**Use case**
+
+* Proof your map application in any API. Low usage = no fees.
+* Your site does moderately well, Google will start charging you if you built on their geo platform.
+* Your site does very well, time to build your own maps.
+* Your site does so well you want to outsource the maps. Keep using OSM or pay Google.
+
 **Background:** From 1 January 2012 Google has been [charging](http://www.bbc.co.uk/news/business-15523050) for the Google Maps API service when more than the limit of 25,000 map “hits” are made in a day, a situation that many websites such as travel firms and estate agents will easily face. 
 
 * [Wired background piece](http://www.wired.com/wiredenterprise/2012/01/openstreetmap-google/#more-7397)
