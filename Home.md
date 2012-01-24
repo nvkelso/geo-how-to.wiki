@@ -8,7 +8,7 @@
 
 * [Web mapping = API + tiles](https://github.com/nvkelso/geo-how-to/wiki/Getting-started:-OVERVIEW) - Slippy maps on the web have two parts: images tiles that make up the map, and an API framework that stitches tiles together and handles interactive panning and zooming.
 
-* [Why go open source geo](https://github.com/nvkelso/geo-how-to/wiki/Why-go-open-source-geo) - 
+* [Why go open source geo](https://github.com/nvkelso/geo-how-to/wiki/Why-go-open-source-geo) - Read what the community is saying.
 
 ## Mapping
 
