@@ -3,6 +3,8 @@ Slippy maps on the web have two parts:
 * One or more collections of **image tiles** that form the map. The bulk of this wiki is devoted to making your own tiles.
 * An **API framework** that stitches tiles together and handles interactive panning and zooming.
 
+You can mix and match sources of image tiles and API frameworks.
+
 Here are some good **JavaScript API libraries** for developing interactive web maps:
 
 * [Modest Maps](http://github.com/stamen/modestmaps-js) is a no-frills mapping and interaction library built and maintained by [Michal Migurski](http://github.com/migurski), [Tom Carden](http://github.com/RandomEtc), [Tom MacWright](http://github.com/tmcw), and [Shawn Allen](http://github.com/shawnbot).
