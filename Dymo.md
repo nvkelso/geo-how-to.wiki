@@ -1,3 +1,5 @@
+### About
+
 [Dymo](https://github.com/migurski/Dymo/) resolves positions for densely-packed point labels, and results in layouts make your maps look like they’ve been touched by a cartographer. “Maplex quality labeling for point features” via simulated annealing.
 
 * Label placements can be used in Mapnik or ArcMap or MaPublisher or...
@@ -5,7 +7,7 @@
 * Outputs SHP for the label placement by the 20 web map zoom levels
 * Can burn the labels into your raster tiles or push to browser to render client side via GeoJSON and other formats
 
-**Download and install**
+###Download and install
 
 Dependencies first. **Build PIL from source** as easy_install version didn't have the right flag for the font metric.
 
@@ -23,7 +25,7 @@ Now for **Dymo** proper:
 
 Note: you could use pip instead, like: `pip install dymo`, etc.
 
-**convert the resulting GeoJSON to SHP:**
+###convert the resulting GeoJSON to SHP
 
 (once for labels footprint bbox, then once for townspot point location)
 
