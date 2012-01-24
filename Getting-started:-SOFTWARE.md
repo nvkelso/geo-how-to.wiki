@@ -9,7 +9,7 @@
 * 		sudo easy_install werkzeug
 * Mapnik	 (easy Mac installer)
 
-### Easy GUI tools:
+### Easy GUI apps:
 
 * [TileMill](http://mapbox.com/tilemill/) - 2nd generation of open source cartography tools from Development Seed. Uses carto css like language to style maps, can host on MapBox.com.
 
