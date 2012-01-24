@@ -9,9 +9,8 @@ Building your own maps is complicated but can be rewarding.
 
 **Data license**
 
-*Give your geo data to OpenStreetMap (OSM) so you can reuse it. 
+* Give your geo data to OpenStreetMap (OSM) so you can reuse it. 
 * Don't give it to Google Map Maker, they will hoard it.
-
 * [Brian Timoney on OSM v Google MapMaker](http://mapbrief.com/2012/01/23/world-bank-empowers-citizen-cartographers-to-enrich-google-in-developing-world/) - "It’s neocolonialism-meets-neogeography, w/ shiny trinkets laptops + Androids.
 
 **Background:** From 1 January 2012 Google has been [charging](http://www.bbc.co.uk/news/business-15523050) for the Google Maps API service when more than the limit of 25,000 map “hits” are made in a day, a situation that many websites such as travel firms and estate agents will easily face. 
