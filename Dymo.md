@@ -1,5 +1,3 @@
-### About
-
 [Dymo](https://github.com/migurski/Dymo/) resolves positions for densely-packed point labels, and results in layouts make your maps look like they’ve been touched by a cartographer. “Maplex quality labeling for point features” via simulated annealing.
 
 * Label placements can be used in Mapnik or ArcMap or MaPublisher or...
@@ -25,9 +23,9 @@ Now for **Dymo** proper:
 
 Note: you could use pip instead, like: `pip install dymo`, etc.
 
-###convert the resulting GeoJSON to SHP
+###Convert the resulting GeoJSON to SHP
 
-(once for labels footprint bbox, then once for townspot point location)
+Note: Once for labels footprint bbox, then once for townspot point location.
 
 `ogr2ogr -f "ESRI Shapefile" labels/z9-labels.shp labels/z9-labels.json`
 `ogr2ogr -f "ESRI Shapefile" labels/z9-points.shp labels/z9-points.json`
