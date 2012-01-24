@@ -16,8 +16,8 @@ Building your own maps is complicated but can be rewarding.
 **Use case**
 
 * Proof your map application in any API. Low usage = no fees.
-* Your site does moderately well, Google will start charging you if you built on their geo platform.
-* Your site does very well, time to build your own maps.
+* Your site does moderately well, Google will start charging you if you built on their geo platform. Fees up to $10,000.
+* Your site does very well, time to build your own maps. Don't want to pay Google $10,000 to over $100,000 per year.
 * Your site does so well you want to outsource the maps. Keep using OSM or pay Google.
 
 **Background:** From 1 January 2012 Google has been [charging](http://www.bbc.co.uk/news/business-15523050) for the Google Maps API service when more than the limit of 25,000 map “hits” are made in a day, a situation that many websites such as travel firms and estate agents will easily face. 
