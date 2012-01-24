@@ -3,7 +3,7 @@ Slippy maps on the web have two parts:
 * One or more collections of **image tiles** that form the map. The bulk of this wiki is devoted to making your own tiles.
 * An **API framework** that stitches tiles together and handles interactive panning and zooming.
 
-Here are some good JavaScript libraries for developing interactive web maps:
+Here are some good **JavaScript API libraries** for developing interactive web maps:
 
 * [Modest Maps](http://github.com/stamen/modestmaps-js) is a no-frills mapping and interaction library built and maintained by [Michal Migurski](http://github.com/migurski), [Tom Carden](http://github.com/RandomEtc), [Tom MacWright](http://github.com/tmcw), and [Shawn Allen](http://github.com/shawnbot).
   * [HTMAPL](https://htmapl.com) magically transforms HTML into interactive maps with [jQuery](http://jquery.com) and Modest Maps.
@@ -11,7 +11,7 @@ Here are some good JavaScript libraries for developing interactive web maps:
 * [Leaflet](http://leaflet.cloudmade.com/) does most of what [OpenLayers](http://openlayers.org/) does, but with a drastically simpler API.
 * [Wax](http://mapbox.com/wax/) provides a suite of useful tools for working with Modest Maps, Google Maps, OpenLayers, Leaflet, and Polymaps.
 
-And some more random links which need to be organized:
+And some more **random links** which need to be organized:
 
 * [UTFGrid](http://mapbox.com/mbtiles-spec/utfgrid/) is a technique designed and implemented by [Development Seed](http://developmentseed.org/) that provides map interactivity with low-bandwidth text files.
 * [Building a Map Microsite](http://mapbox.com/hosting/building-a-microsite/) - Tutorial from Development Seed.
