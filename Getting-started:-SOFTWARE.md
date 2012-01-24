@@ -22,4 +22,4 @@
 
 ###Tutorials:
 
-[http://www.bostongis.com/pgsql2shp_shp2pgsql_quickguide.bqg](http://www.bostongis.com/pgsql2shp_shp2pgsql_quickguide.bqg)
+* [http://www.bostongis.com/pgsql2shp_shp2pgsql_quickguide.bqg](http://www.bostongis.com/pgsql2shp_shp2pgsql_quickguide.bqg)
