@@ -4,7 +4,7 @@ Pretty basemap tiles and compelling interactive maps.
 
 Most of these tile services have TMS endpoints so you can use them in your own map application. Some include the source code so you can build them yourself.
 
-![ScaleMaster Diagram](https://github.com/nvkelso/geo-how-to/raw/master/images/tile_providers_preview.png)
+![Tile Previews](https://github.com/nvkelso/geo-how-to/raw/master/images/tile_providers_preview.png)
 
 * [OpenStreetMap.org](http://openstreetmap.org) - Default OSM tile rendering.
 * [MapQuest Open](http://mapq.st/xEgE4l) - Custom OSM tile rendering.
