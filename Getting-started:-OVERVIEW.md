@@ -1,11 +1,11 @@
 Slippy maps on the web have two parts:
 
+![Tile Previews](https://github.com/nvkelso/geo-how-to/raw/master/images/map_tiles_apart_plus_api.png)
+
 * One or more collections of **image tiles** that form the map. The bulk of this wiki is devoted to making your own tiles.
 * An **API framework** that stitches tiles together and handles interactive panning and zooming.
 
 You can use your own tiles even if you use the Google Maps API. Mixing and matching image tiles and API frameworks is a-okay.
-
-> ![Tile Previews](https://github.com/nvkelso/geo-how-to/raw/master/images/map_tiles_apart.png)
 
 Here are some good **JavaScript API libraries** for developing interactive web maps:
 
