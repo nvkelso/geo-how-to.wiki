@@ -1,6 +1,8 @@
 **Overview**
 
-![ScaleMaster diagram](https://github.com/nvkelso/geo-how-to/blob/master/images/scalemaster.png)
+<p>
+    <img src="https://github.com/nvkelso/geo-how-to/blob/master/images/scalemaster.png">
+</p>
 
 * [Scale Master](http://www.personal.psu.edu/cab38/ScaleMaster/) - [Interactive tool](http://www.personal.psu.edu/mzs114/ScaleMaster/ScaleMasterv0.html) (Flash) and papers from Cindy Brewer at Penn state on what to include on your map, when.
 
