@@ -13,7 +13,7 @@ A stylish alternative for caching your map tiles. [TileStache](http://tilestache
 
 **To preview tiles:**
 
-[Setup instructions](http://tilestache.org/doc/#cgi). Inside your project directory you'll setup a cgi and load the page in your web browser. Append
+[Start the mini server](http://tilestache.org/doc/#cgi) and then [view using the preview.html](http://tilestache.org/doc/#preview) hook. Inside your project directory you'll setup a cgi and load the page in your web browser. Append
 
 `/layername/preview.html`
 
