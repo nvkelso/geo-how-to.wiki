@@ -5,3 +5,4 @@ This is the one hard part about going open source geo.
 * [https://github.com/straup/js-geocoder](https://github.com/straup/js-geocoder)
 * [https://github.com/straup/js-geolocation](https://github.com/straup/js-geolocation)
 * [https://github.com/straup/js-reversegeocoder](https://github.com/straup/js-reversegeocoder)
+* [GeoCommons GeoCoder](http://github.com/geocommons/geocoder) - an open-source Geocoder using open data
