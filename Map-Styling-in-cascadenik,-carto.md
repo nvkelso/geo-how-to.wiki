@@ -1,11 +1,11 @@
 Mapnik is the renderer for most open-source geo projects. But, raw Mapnik XML is crazy to read (let alone manually write). Enter: Cascadenik   -&-   Carto.
 
-**Documentation**
+###Documentation
 
 * [Carto]()
 * [Cascadenik](https://github.com/mapnik/Cascadenik/wiki/Dictionary)
 
-**Background**
+###Background
 
 Both are stylesheet renderers for Mapnik. 
 
@@ -32,6 +32,8 @@ Both are stylesheet renderers for Mapnik.
 * 	Then use it like: darken(@mybackground, 10%);
 * Creates XML for Mapnik the 2nd
 
+###Workflow
+
 **to convert TileMill “carto” stylesheets to cascadenik / mapnik happiness**
 
 `cd /Applications/mapbox-tilemill/`
@@ -51,3 +53,9 @@ Note: adjust path as appropriate.
 * In ArcMap? Use Arc2Earth (arc2earth.com)
 * Can export layer styles in OGC SLD Format, can adapt by hand to Cascadenik or Carto
 * Don't know of a method in ArcPy to get layer graphic properties without going full on ArcObjects, nudge nudge.
+
+**Adjusting your styles thru multiple zooms**
+
+![ScaleMaster Diagram](https://github.com/nvkelso/geo-how-to/raw/master/images/scalemaster_building_simplify.png)
+
+* [Scale Master](http://www.personal.psu.edu/cab38/ScaleMaster/) - [Interactive tool](http://www.personal.psu.edu/mzs114/ScaleMaster/ScaleMasterv0.html) (Flash) and papers from Cindy Brewer at Penn state on what to include on your map, when.
