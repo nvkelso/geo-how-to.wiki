@@ -1,5 +1,6 @@
 A stylish alternative for caching your map tiles. [TileStache](http://tilestache.org/) is a Python-based server application that can serve up map tiles based on rendered geographic data.  It’s an open source WMS server that is simple and suited to the needs of designers and cartographers. Read the [TileStache documentation »](http://tilestache.org/doc/).
 
+* Preview a map stylesheet during development
 * Render tiles to disk (cache)
 * Stream raster tile data
 * Stream vector tile data
@@ -9,6 +10,18 @@ A stylish alternative for caching your map tiles. [TileStache](http://tilestache
 `easy_install tilestache`
 
 ###Usage
+
+**To preview tiles:**
+
+Inside your project directory you'll setup a cgi and load the page in your web browser. Append
+
+`/layername/preview.html`
+
+Note, the hash bit after the .html tracks the zoom, lat and long so you can bookmark share the current view.
+
+`#12/37.8110/-122.2660`
+
+**To cache tiles:**
 
 `sudo -u www-data tilestache-seed.py -c tilestache.cfg -l hybrid -b -50 3 53.5 8 -x 7 8 9 10`
 
