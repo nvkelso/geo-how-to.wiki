@@ -5,7 +5,7 @@ Slippy maps on the web have two parts:
 
 You can use your own tiles even if you use the Google Maps API. Mixing and matching image tiles and API frameworks is a-okay.
 
-map_tiles_apart.png
+> ![Tile Previews](https://github.com/nvkelso/geo-how-to/raw/master/images/map_tiles_apart.png)
 
 Here are some good **JavaScript API libraries** for developing interactive web maps:
 
