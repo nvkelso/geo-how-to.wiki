@@ -2,6 +2,10 @@
 
 > [MapShaper.org](http://www.mapshaper.org) allows you to upload Shapefiles up to 16MB and generalize them interactively. Besides Douglas-Peucker, it offers Visvalingam-Whyatt, and a **custom Visvalingam-Whyatt algorithm** for extra smoothing. You then download your generalized Shapefile. The site is buggy and seems to work best with a Windows PC and Firefox browser.
 
+**Inkscape**
+
+[Inkscape](http://inkscape.org) is an OS app for vector graphics, particularly nice for SVG. Apparently it can generalize SHP files? 
+
 **Generalization in Adobe Illustrator**
 
 > No standard method exists for generalizing vectors to give them the right amount of detail and look needed. Depending on the type of data and the quality, you will need to experiment with the techniques below to achieve the desired result. In some cases you may have to resort to manual digitizing—we had to manually digitize the fjord coasts of Alaska, Chile, and Norway for the 1:50m Natural Earth coastline. Creating the highest quality map data as efficiently as possible by whatever means trumps all other considerations.
