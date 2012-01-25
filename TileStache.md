@@ -11,6 +11,12 @@ A stylish alternative for caching your map tiles. [TileStache](http://tilestache
 
 ###Usage
 
+**Background:**
+
+TileStache URLs are based on a simplified TMS scheme:
+
+`/{layer name}/{zoom}/{column}/{row}.{extension}`
+
 **To preview tiles:**
 
 [Start the mini server](http://tilestache.org/doc/#cgi) and then [view using the preview.html](http://tilestache.org/doc/#preview) hook. Inside your project directory you'll setup a cgi and load the page in your web browser. Append
