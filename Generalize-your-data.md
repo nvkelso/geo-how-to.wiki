@@ -1,3 +1,9 @@
+**Overview**
+
+Check out ScaleMaster.org
+
+![ScaleMaster diagram](https://github.com/nvkelso/geo-how-to/blob/master/images/scalemaster.png)
+
 **Generalization with MapShaper**
 
 > [MapShaper.org](http://www.mapshaper.org) allows you to upload Shapefiles up to 16MB and generalize them interactively. Besides Douglas-Peucker, it offers Visvalingam-Whyatt, and a **custom Visvalingam-Whyatt algorithm** for extra smoothing. You then download your generalized Shapefile. The site is buggy and seems to work best with a Windows PC and Firefox browser.
