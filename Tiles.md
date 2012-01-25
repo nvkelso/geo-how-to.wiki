@@ -1,4 +1,5 @@
-Thousands and thousands of images, hundreds and thousands of megabytes. You'll need to post these to a public server or host them with a service.
+Thousands and thousands of images, hundreds and thousands of megabytes. 
+You'll need to post these to a public server or host them with a service.
 
 ###Tools
 
