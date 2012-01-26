@@ -1,3 +1,5 @@
+See also [General PostGIS notes »](https://github.com/nvkelso/geo-how-to/wiki/PostGIS)
+
 ###Hardware
 
 * Buy more RAM.
