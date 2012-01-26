@@ -1,5 +1,6 @@
-
 ## Open Street Map 
+
+* [Setup your PostGIS database](https://github.com/nvkelso/geo-how-to/wiki/Import-OSM-into-PostGIS)
 
 **Extractotron**
 
