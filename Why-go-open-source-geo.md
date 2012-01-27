@@ -35,6 +35,6 @@ Building your own maps is complicated but can be rewarding.
 
 * [Wired background piece](http://www.wired.com/wiredenterprise/2012/01/openstreetmap-google/#more-7397)
 
-* [Switch2OSM Guide from OSM](http://wiki.openstreetmap.org/wiki/Switch2osm)
+* [Switch2OSM Guide from OSM](http://www.Switch2OSM.org)
 
 Some text here adapted from a ICA Commission on Neocartography [blog post](http://neocartography.icaci.org/2012/01/year-of-the-open-map/).
