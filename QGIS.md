@@ -2,9 +2,9 @@ The open source alternative to ArcMap, but not as industrial strength. It's a GU
 
 **How to:**
 
+* QGIS: File > Project Properties > General > Save Paths > Relative. Check.
 * [Create conditional labels in QGIS](http://wp.me/p3vr7-ot)
 * [How to set custom projections](kelso.it/x/1du) (CRS) in QGIS (YouTube)
-* QGIS: File > Project Properties > General > Save Paths > Relative. Check.
 * [Table Joins – A New Feature in QGIS 1.7:](kelso.it/x/1ds)
 * Delete columns in shape files with the essential ["Table Manager"](http://kelso.it/x/1fh) QGIS plugin
 
