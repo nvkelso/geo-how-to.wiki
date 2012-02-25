@@ -1,0 +1,1 @@
+For filtering golden nuggets out of those huge planet files.
