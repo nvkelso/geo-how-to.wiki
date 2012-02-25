@@ -15,7 +15,9 @@ The big kahuna. You'll need a beefy machine. Updated daily.
 For making detailed city maps from zooms 12 to 19+.
 
 [tk tk tk]()
+
 [Osmosis]()
+
 [osmfilter]()
 
 ##Natural Earth
