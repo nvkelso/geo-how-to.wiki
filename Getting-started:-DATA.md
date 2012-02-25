@@ -34,4 +34,7 @@ Often you can get GIS map data from your local or state government.
 
 ##Considerations
 
-Does your basemap need to reflect the latest edits? Do you cover a rapidly expanding urban area where the roads change all the time and you're users will notice? Will you re-render your basemap on a never, yearly, monthly, weekly, daily, frequency? World up to a certain zoom then just your local geography?
+* Does your basemap need to reflect the latest edits? 
+* Do you cover a rapidly expanding urban area where the roads change all the time and you're users will notice? 
+* Will you re-render your basemap on a never, yearly, monthly, weekly, daily, frequency? 
+* World up to a certain zoom then just your local geography?
