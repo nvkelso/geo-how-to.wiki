@@ -40,11 +40,16 @@ SSH Tunnels
 --
 
 `*ssh -gvN -L 5432:localhost:5432 brillo.stamen*
+
 OpenSSH_5.6p1, OpenSSL 0.9.8r 8 Feb 2011
+
 debug1: Reading configuration data /Users/nvkelso/.ssh/config
+
 debug1: Applying options for brillo.stamen
+
 debug1: Reading configuration data /etc/ssh_config
-debug1: Applying options for *
+
+> debug1: Applying options for *
 debug1: Connecting to brillo.stamen [192.168.1.5] port 22.
 debug1: Connection established.
 debug1: identity file /Users/nvkelso/.ssh/id_rsa type 1
@@ -85,9 +90,9 @@ Authenticated to brillo.stamen ([192.168.1.5]:22).
 debug1: Local connections to *:5432 forwarded to remote address localhost:5432
 debug1: Local forwarding listening on 0.0.0.0 port 5432.
 debug1: channel 0: new [port listener]
-debug1: Local forwarding listening on :: port 5432.
-debug1: channel 1: new [port listener]
-debug1: Requesting no-more-sessions@openssh.com
-debug1: Entering interactive session.
-debug1: Connection to port 5432 forwarding to localhost port 5432 requested.
-debug1: channel 2: new [direct-tcpip]`
+> debug1: Local forwarding listening on :: port 5432.
+> debug1: channel 1: new [port listener]
+> debug1: Requesting no-more-sessions@openssh.com
+> debug1: Entering interactive session.
+> debug1: Connection to port 5432 forwarding to localhost port 5432 requested.
+> debug1: channel 2: new [direct-tcpip]`
