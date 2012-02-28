@@ -39,7 +39,7 @@ authorized_keys  id_rsa  id_rsa.pub  known_hosts
 SSH Tunnels
 --
 
-*ssh -gvN -L 5432:localhost:5432 brillo.stamen*
+`*ssh -gvN -L 5432:localhost:5432 brillo.stamen*
 OpenSSH_5.6p1, OpenSSL 0.9.8r 8 Feb 2011
 debug1: Reading configuration data /Users/nvkelso/.ssh/config
 debug1: Applying options for brillo.stamen
@@ -90,4 +90,4 @@ debug1: channel 1: new [port listener]
 debug1: Requesting no-more-sessions@openssh.com
 debug1: Entering interactive session.
 debug1: Connection to port 5432 forwarding to localhost port 5432 requested.
-debug1: channel 2: new [direct-tcpip]
+debug1: channel 2: new [direct-tcpip]`
