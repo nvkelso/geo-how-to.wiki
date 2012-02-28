@@ -47,7 +47,9 @@ A bunch of stuff streams by...
 
 `debug1: Next authentication method: password`
 
-*nate@brillo.stamen's password:*
+Now enter the account password:
+
+`nate@brillo.stamen's password:`
 
 `debug1: Authentication succeeded (password).`
 
