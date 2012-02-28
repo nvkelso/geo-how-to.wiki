@@ -39,13 +39,13 @@ authorized_keys  id_rsa  id_rsa.pub  known_hosts
 SSH Tunnels
 --
 
-`*ssh -gvN -L 5432:localhost:5432 brillo.stamen*`
+`ssh -gvN -L 5432:localhost:5432 brillo.stamen`
 
 A bunch of stuff streams by...
 
-`debug1: Connecting to brillo.stamen [192.168.1.5] port 22.
+`debug1: Connecting to brillo.stamen [192.168.1.5] port 22.`
 
-debug1: Next authentication method: password`
+`debug1: Next authentication method: password`
 
 *nate@brillo.stamen's password:*
 
