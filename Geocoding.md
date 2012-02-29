@@ -7,3 +7,7 @@ This is the one hard part about going open source geo.
 * [https://github.com/straup/js-reversegeocoder](https://github.com/straup/js-reversegeocoder)
 * [GeoCommons GeoCoder](http://github.com/geocommons/geocoder) - an open-source Geocoder using open data
 * [Gisgraphy](http://www.gisgraphy.com/) - an open-source Geocoder using open data
+
+Not a batch geocoder, but useful:
+
+* [http://aaronland.info/iamhere/](http://aaronland.info/iamhere/) - Decimal degrees, DDMMSS, geohash, and WOE ID place reverse geocode.
