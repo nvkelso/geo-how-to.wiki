@@ -1,4 +1,6 @@
-Publish your tiles so others can see them. Amazon S3, EC2, CloudFront, your own server, MapBox.com, etc.
+_Publish your tiles so others can see them. Amazon S3, EC2, CloudFront, your own server, MapBox.com, etc._
+
+***
 
 If you don't prerender every tile (which can be time or resource intensive), another option is to setup a live render-cache system using [TileStache](http://tilestache.org/) on a web server.
 
