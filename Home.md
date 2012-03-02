@@ -1,6 +1,6 @@
 ![Tile Previews](https://github.com/nvkelso/geo-how-to/raw/master/images/tile_providers_preview.png)
 
-The tips and tricks here apply to OSM somewhat, but more specifically to BYOD (bring your down data).
+The tips and tricks here are oriented to BYOD (bring your down data) mapping and OpenStreetMap obliquely.
 
 _Looking for an overview of OSM instead? Check out the [Switch2osm](http://switch2osm.org/) site._
 
