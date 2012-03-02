@@ -1,6 +1,30 @@
 ###Importing to PostGIS
 
+See the separate [PostGIS]() page for overview.
 
+Edit PostgreSQL 8.4.x settings:
+
+`shared_buffers = 1024MB`
+`maintenance_work_mem = 4096MB`
+`checkpoint_segments = 20`
+`autovacuum = off`
+
+Import with a command like:
+
+`osm2pgsql --merc --slim -C 26000 -d geo /Volumes/Data/osm/planet-110803.osm`
+
+Also ability to clip (crop, filter) just a tiny bit of OSM by geography or tag:
+
+`/usr/local/osm/osmfilter planet-latest.osm --keep-ways=building= --drop-relations -o=buildings.osm`
+
+Get planet.osm from (many confusing links):
+
+`http://wiki.openstreetmap.org/wiki/Planet.osm`
+
+**Background reading**
+
+* [osm2pgsql benchmarks](http://wiki.openstreetmap.org/wiki/Osm2pgsql/benchmarks)
+* [PostGres optimization](http://www.postgresql.org/docs/8.3/interactive/runtime-config-resource.html)
 
 ###Inspecting data attributes (tags) on OSM.org
 
@@ -11,3 +35,7 @@ Use the + on the right side of the OSM.org map viewer. Then check the Data box. 
 * [TagInfo for learning all values associated with key](http://taginfo.openstreetmap.org/keys/boundary_type)
 * [Boundary example on the OSM wiki](http://wiki.openstreetmap.org/wiki/Boundaries)
 * [Tag:boundary_maritime on OSM wiki](http://wiki.openstreetmap.org/wiki/Tag:boundary%3Dmaritime)
+
+###Editing OSM:
+
+Is a bitch. Potlatch 1 is more useful for editing roads and such. Hover over the Edit tab until you see that option, click on the appropriate link.
