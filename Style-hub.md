@@ -1,14 +1,19 @@
 Between Mapnik, Cascadenik, and Carto, you’ve got a few options for rendering OSM data to tiles. Here are a few open source stylesheets to get you started.
 
-##Stylesheets
-
-* [High Road](https://github.com/migurski/HighRoad) - Makes it easier to draw the road bits by hiding complicated PostGIS queries behind views, so that you can declutter your layer names while ensuring that you’re using the right selection of roads for each zoom level.
+##Stylesheets (world wide, zoom 0 to 19+)
 
 * [Toner](https://github.com/migurski/HighRoad) - Transitions between Natural Earth and OSM data in a high-contrast B+W (black and white) map tiles. They are perfect for data mashups and exploring river meanders and coastal zones. Available in three flavors: normal, no labels, only labels.
+
+* [OSM Solar](https://github.com/migurski/OSM-Solar) - Designed for limited storage applications that require extensive areas of pre-rendered maps.
 
 * [MapBox Streets]() - tk tk tk
 
 * [MapBox Light]() - tk tk tk
+
+##Stylesheet prototypes (for a specific problem)
+
+* [High Road](https://github.com/migurski/HighRoad) - Makes it easier to draw the road bits by hiding complicated PostGIS queries behind views, so that you can declutter your layer names while ensuring that you’re using the right selection of roads for each zoom level.
+
 
 ##Icons
 
