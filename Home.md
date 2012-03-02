@@ -22,7 +22,7 @@ The tips and tricks here apply to OSM somewhat, but more specifically to BYOD (b
 
 * [Map Styling](https://github.com/nvkelso/geo-how-to/wiki/Map-Styling-in-cascadenik,-carto) - Color your map features using cascadenik or carto since raw Mapnik XML is hellish.
 
-* [Style Hub](https://github.com/nvkelso/geo-how-to/wiki/Style-Hub) - Pre-baked stylesheets for drawing OSM and Natural Earth data.
+* [Style Hub](https://github.com/nvkelso/geo-how-to/wiki/Style-Hub) - Pre-baked stylesheets and icons for drawing OSM and Natural Earth data.
 
 * [Rendering map tiles](https://github.com/nvkelso/geo-how-to/wiki/Rendering-map-tiles) - Once you're done designing your map, you'll need to render 10s of thousands of tiny image files, hundreds and thousands of megabytes in size.
 
