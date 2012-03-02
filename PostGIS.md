@@ -1,6 +1,8 @@
 > _Setting up PostGIS always makes me want to hurt someone._ -- Aaron
 
 [See Aaron's tips here »](https://github.com/straup/postgis-tools)
+[See Dane's tips here »](http://dbsgeo.com/foss4g2010/html/configuring.html#config-linux-mac)
+[See Tokumine's tips here »](http://www.tokumine.com/2009/06/01/install-django-geodjango-postgresql-postgis-on-osx-leopard/)
 
 Schuyler say - Do it once, then:
 
@@ -220,3 +222,83 @@ total 161224
 -rw-rw-r-- 1 nate nate 16270258 2011-12-09 16:43 san-francisco.osm.bz2
 
 ** now import those...**
+
+
+
+
+
+
+
+## General setup for PostGIS
+
+Evilness around PATH issues, and ROLES versus USERS.
+
+First, I can successfully execute:
+
+`sudo su - postgres`
+
+But the next bit: 
+# allow your unix user to connect to postgres
+
+`createuser ohm` # or your username
+
+I can only run that by specifying the full path:
+
+`postgres$ /usr/local/pgsql/bin/createuser osm`
+
+Yes, ubuntu should set this path up for you, but most systems don't so you need to add something like:
+
+export PATH=/usr/local/pgsql/bin/:$PATH
+
+in your ~/.bash_profile
+
+or systemwide in 
+
+/etc/profile
+
+if ~/.bash_profile does not exist you can create it.
+
+Do this for BOTH your unix user and the postgres user.
+
+Or just do each time you switch to the postgres user (should ideally be only once):
+
+`sudo su - postgres`
+
+`export PATH=/usr/local/pgsql/bin/:$PATH`
+
+`createdb ....`
+
+Postgres permissions are quick strict by default, make tutorials quite difficult to write, and first steps with postgres always a big hassle till you get familiar with the errors (ugh). but security comes first.
+
+Yes, should just work as copy and paste once you get your PATH configured.
+
+That seems to kinda work, but... to run commands like "createdb" I have to wrap it in the same:
+
+`postgres$  /usr/local/pgsql/bin/createdb -E UTF8 template_postgis`
+
+yep, that works just as well.
+
+Good to that point. But then totally bail on:
+
+# Loading the PostGIS SQL routines
+`psql -q -d template_postgis -f $POSTGIS_SQL_PATH/postgis.sql`
+
+I end up in a > prompt that I have to Cnt-C out of. And that doesn't really work.
+
+hmmm, not good.
+
+Declaring the POSTGIS_SQL_PATH variable didn't seem to take.
+
+try the full path rather then setting that variable:
+
+Something like:
+
+`psql -q -d template_postgis -f  /usr/local/pgsql/share/contrib/postgis.sql`
+
+OR with more recent versions: 
+
+`psql -q -d template_postgis -f  /usr/local/pgsql/share/contrib/postgis-1.5/postgis.sql`
+
+`psql -q -d template_postgis -f  /usr/local/pgsql/share/contrib/postgis-1.5/postgis.sql > ah_shit.txt`
+
+then look at the top of "ah_shit.txt" to see the problem
