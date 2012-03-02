@@ -50,6 +50,8 @@ The tips and tricks here apply to OSM somewhat, but more specifically to BYOD (b
 
 * [MaPublisher](https://github.com/nvkelso/geo-how-to/wiki/MaPublisher) - Make maps in Adobe Illustrator.
 
+* [OpenStreetMap](https://github.com/nvkelso/geo-how-to/wiki/OpenStreetMap) - aka OSM. How to import it and explore the tag universe.
+
 ## Unix command line
 
 * [Makefiles](https://github.com/nvkelso/geo-how-to/wiki/Make-files) - Key to organizing your workflow and making it repeatable.
