@@ -6,7 +6,7 @@ You'll need to post these to a public server or host them with a service.
 
 * [Estimate number of tiles in bbox](https://gist.github.com/1953554) - Given a WGS84 bounding box and an OSM tile zoom range calculates a total number of tiles and your estimated Amazon cloud costs [(orig gist)](https://gist.github.com/1675606).
 
-* [Map scales-zooms](https://github.com/nvkelso/geo-how-to/wiki/Map-scales---zooms) - Tools for converting between latitude/longitude and TMS tiles names.
+* [Tools to convert between tile coordinates, latitude/longitude](https://github.com/nvkelso/geo-how-to/wiki/Map-scales---zooms) - TMS with DD, DDMMSS, geohash, and WoeID placenames
 
 * [MBTiles](http://mapbox.com/mbtiles-spec/) - The MBTiles format makes it easy to manage and share thousands or even millions of map tiles. It stores the images in an single SQLite database file. There's also a server version.
 
