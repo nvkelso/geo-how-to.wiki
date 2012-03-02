@@ -1,7 +1,8 @@
 Web maps have 20 preset scales, learn these “zoom” levels and their natural scale equivelents.
 
-* [Where Am I](https://github.com/nvkelso/geo-how-to/wiki/WhereAmI) - Convert between lat/long and TMS coords.
+* [Where Am I](https://github.com/nvkelso/geo-how-to/wiki/WhereAmI) - Python code for converting between lat/long and TMS coords.
 * [Getlatlon](http://www.getlatlon.com/) - Search for a place, discover it's coordinates.
+* [Aaron's version of GetLatLong](http://aaronland.info/iamhere/) - Decimal degrees, DDMMSS, geohash, and WOE ID place reverse geocode.
 * [MapTiler](http://www.maptiler.org/google-maps-coordinates-tile-bounds-projection/) - See the TMS coords labeled on a live Google map.
 * [Scale Master](http://www.personal.psu.edu/cab38/ScaleMaster/) - [Interactive tool](http://www.personal.psu.edu/mzs114/ScaleMaster/ScaleMasterv0.html) (Flash) and papers from Cindy Brewer at Penn state on what to include on your map, when.
 * Esri Mapping Center table ([txt src](http://downloads2.esri.com/MappingCenter2007/blog/Mar09Images/cachescales.zip)):
