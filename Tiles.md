@@ -1,6 +1,6 @@
 Once you're done designing your map, you'll have 10s of thousands of tiny image files, hundreds and thousands of megabytes in size. 
 
-You'll need to post these to a public server or host them with a service.
+You'll need to [publish these](https://github.com/nvkelso/geo-how-to/wiki/Hosting%20tiles) to a public server or host them with a service.
 
 ###Tools
 
