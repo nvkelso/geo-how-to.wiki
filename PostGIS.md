@@ -1,7 +1,9 @@
 > _Setting up PostGIS always makes me want to hurt someone._ -- Aaron
 
 [See Aaron's tips here »](https://github.com/straup/postgis-tools)
+
 [See Dane's tips here »](http://dbsgeo.com/foss4g2010/html/configuring.html#config-linux-mac)
+
 [See Tokumine's tips here »](http://www.tokumine.com/2009/06/01/install-django-geodjango-postgresql-postgis-on-osx-leopard/)
 
 Schuyler say - Do it once, then:
