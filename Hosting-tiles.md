@@ -1,4 +1,4 @@
-_Publish your tiles so others can see them. Amazon S3, EC2, CloudFront, your own server, MapBox.com, etc._
+Publish your tiles so others can see them. Amazon S3, EC2, CloudFront, your own server, MapBox.com, etc.
 
 ***
 
