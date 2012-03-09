@@ -35,7 +35,7 @@ For example, let's find out the intranet IP of the machine:
 
 Note: Choose a port number that is on the lower side. Ones in the 90000 range don't work.
 
-The in your web browser:
+Then in your web browser:
 
 `http://192.168.1.5:4132/{layername}/preview.html`
 
