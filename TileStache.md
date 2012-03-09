@@ -27,6 +27,18 @@ Note, the hash bit after the .html tracks the zoom, lat and long so you can book
 
 `#12/37.8110/-122.2660`
 
+For example, let's find out the intranet IP of the machine:
+
+`ifconfig`
+
+`gunicorn -b 192.168.1.5:4132 "TileStache:WSGITileServer('tilestache.cfg')"`
+
+Note: Choose a port number that is on the lower side. Ones in the 90000 range don't work.
+
+The in your web browser:
+
+`http://192.168.1.5:4132/{layername}/preview.html`
+
 **To cache tiles:**
 
 Tilestache-seed.py ([doc](http://tilestache.org/doc/#caches)) reads a configuration file, you specify which layer and a bounding box with zooms. Sometimes permissions can be an issue so these are run as a special user called www-data.
