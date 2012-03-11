@@ -1,4 +1,4 @@
-Between Mapnik, Cascadenik, and Carto, you’ve got a few options for rendering OSM data to tiles. Here are a few open source stylesheets to get you started.
+Between Mapnik, Cascadenik, and Carto, you have a few options for rendering OSM data to tiles. Here are several open source stylesheets to get you started.
 
 ##Stylesheets (world wide, zoom 0 to 19+)
 
