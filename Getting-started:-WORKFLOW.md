@@ -36,11 +36,11 @@ We want to use a PostGIS command called [shp2pgsql](http://www.postgis.org/docs/
 
 The correct import command format is:
 
-`shp2pgsql -c -s 900913 -W "latin1" /-MyGTprojects/redistricting/toDB/merc_released/m_state1.shx state1 postcarto | psql -d postcarto`
+`shp2pgsql -c -s 900913 -W "win 1252" /-MyGTprojects/redistricting/toDB/merc_released/m_state1.shx state1 postcarto | psql -d postcarto`
 
 Where -s 900913 is the spatial reference system (projection).
 
-Where -W “latin1” is the character encoding of SHP files out of ArcMap.
+Where -W “win 1252” is the character encoding of SHP files out of ArcMap. (latin1 is similar)
 
 The | psql -d postcarto pipes the results of the first command into the table.
 
