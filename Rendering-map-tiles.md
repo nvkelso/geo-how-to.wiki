@@ -11,3 +11,7 @@ You'll need to [publish these](https://github.com/nvkelso/geo-how-to/wiki/Hostin
 * [MBTiles](http://mapbox.com/mbtiles-spec/) - The MBTiles format makes it easy to manage and share thousands or even millions of map tiles. It stores the images in an single SQLite database file. There's also a server version.
 
 * [TileStache](http://tilestache.org/) - A Python-based server application that can serve up map tiles based on rendered geographic data.  It’s an open source WMS server that is simple and suited to the needs of designers and cartographers.
+
+###Tips
+
+* [Palette files]() - Provide your TileStache config file an ACT color table file (generate in Adobe Photoshop) and reduce your file size even more (works for PNG tiles).
