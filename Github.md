@@ -97,6 +97,10 @@ _Make sure you're in the right branch first!_
 
 `git checkout *`
 
+Or a specific file:
+
+`git checkout filename.ext`
+
 **Github is odd about rsa security keys:**
 
 _Use the same one as on your main drive:_
