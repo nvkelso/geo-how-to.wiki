@@ -99,7 +99,7 @@ _Make sure you're in the right branch first!_
 
 Or a specific file:
 
-`git checkout filename.ext`
+`git checkout path/filename.ext`
 
 **Github is odd about rsa security keys:**
 
