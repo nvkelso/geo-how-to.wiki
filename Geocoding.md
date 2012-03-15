@@ -10,9 +10,12 @@ This is the one hard part about going open source geo.
 
 ### Open source tools:
 
-* [GeoCommons GeoCoder](http://github.com/geocommons/geocoder) - an open-source Geocoder using open data
+* [OSM Nominatim](http://wiki.openstreetmap.org/wiki/Nominatim) - Used in OpenStreetMap, tied to OSM data.
+* [MapQuest's version of Nominatim](http://open.mapquestapi.com/nominatim/)
+* [GeoCommons GeoCoder](http://github.com/geocommons/geocoder) - an open-source Geocoder using open data mostly just for the US using Census geography files
 * [Gisgraphy](http://www.gisgraphy.com/) - an open-source Geocoder using open data
 
 Not a batch geocoder, but useful:
 
 * [http://aaronland.info/iamhere/](http://aaronland.info/iamhere/) - Decimal degrees, DDMMSS, geohash, and WOE ID place reverse geocode.
+* [Geonames Reverse Geocoder services list](http://www.geonames.org/export/reverse-geocoding.html)
