@@ -11,7 +11,7 @@ This is the one hard part about going open source geo.
 ### Open source tools:
 
 * [OSM Nominatim](http://wiki.openstreetmap.org/wiki/Nominatim) - Used in OpenStreetMap, tied to OSM data.
-* [MapQuest's version of Nominatim](http://open.mapquestapi.com/nominatim/)
+* [MapQuest's version of Nominatim](http://open.mapquestapi.com/nominatim/) - Warning, assumes USA addresses.
 * [GeoCommons GeoCoder](http://github.com/geocommons/geocoder) - an open-source Geocoder using open data mostly just for the US using Census geography files
 * [Gisgraphy](http://www.gisgraphy.com/) - an open-source Geocoder using open data
 
