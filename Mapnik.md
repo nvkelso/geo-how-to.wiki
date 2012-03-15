@@ -6,6 +6,7 @@
 * [Advanced, nested text styles] (http://mapnik.org/news/2011/09/02/text_formating/)
 * Carto 2.0 with Less.js and RegEx awesomeness
 * Use per-feature attributes from table for CSS values instead of absolute values.
+* Resolution independent rendering (Retina) - For 144 dpi etc images using the line weights in the CSS instead of needing to change them.
 * Postgis 2.0 support
 * New MarkersSymbolizer - allowing you to draw circles of arbitrary size
 * [On-the-fly Raster reprojection] (http://mapnik.org/news/2011/09/16/new_raster_reprojection)
@@ -27,7 +28,3 @@
 * New CSV direct read plugin
 * Less memory usage with heavy data like OSM
 * Infinite zooming support (you previously could not zoom past z18-19 without problems if your data had polygons)
-
-Question:
-
-What about 2x and "resolution independent" rendering? For 144 dpi etc images using the line weights in the CSS instead of needing to change them?
