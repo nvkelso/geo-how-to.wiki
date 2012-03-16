@@ -2,8 +2,6 @@
 
 ##Why upgrade to version 2.0 (over 0.7.x):
 
-* Usable advanced labeling (auto label basic, fallback placements)
-* [Advanced, nested text styles] (http://mapnik.org/news/2011/09/02/text_formating/)
 * TileMill/Carto produce (can export) Mapnik XML compatibile with only Mapnik 2.0.0 and above.
 * Use per-feature attributes from table for CSS values instead of absolute values.
 * Resolution independent rendering (Retina) - For 144 dpi etc images using the line weights in the CSS instead of needing to change them.
@@ -21,6 +19,7 @@
 
 ### Version 2.1 (coming soon):
 
+* [Advanced, nested text styles for fallback placements] (http://mapnik.org/news/2011/09/02/text_formating/)
 * Much better support for labeling multigeometries [Examples](http://mapnik.org/news/2012/02/10/latest-from-mapnik-development-team/)
 * Massively faster rendering at high zooms using better geometry clipping
 * Polygon and line bezier smoothing
