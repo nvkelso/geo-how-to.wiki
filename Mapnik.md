@@ -2,9 +2,9 @@
 
 ##Why upgrade to version 2.0 (over 0.7.x):
 
-* Usable advanced labeling (auto label basic, fallback placements) [Examples](http://mapnik.org/news/2012/02/10/latest-from-mapnik-development-team/)
+* Usable advanced labeling (auto label basic, fallback placements)
 * [Advanced, nested text styles] (http://mapnik.org/news/2011/09/02/text_formating/)
-* Carto 2.0 with Less.js and RegEx awesomeness
+* TileMill/Carto produce (can export) Mapnik XML compatibile with only Mapnik 2.0.0 and above.
 * Use per-feature attributes from table for CSS values instead of absolute values.
 * Resolution independent rendering (Retina) - For 144 dpi etc images using the line weights in the CSS instead of needing to change them.
 * Postgis 2.0 support
@@ -14,17 +14,16 @@
 * XInclude support in Stylesheets
 * More robust clipping of map extents to support more fancy projections
 * Global alignment option for polygon pattern fills
-* Added support for drawing only first matching rule using filter-mode="first" in Style [Support tix](https://github.com/mapnik/mapnik/issues/706)
+* Added support for drawing only first matching rule using filter-mode="first" in Styles [Support tix](https://github.com/mapnik/mapnik/issues/706) - This should likely be leveraged by Cascadenik to reducing the amount of filter combinations needed.
 * Codebase is optimized
-* Looks like it required Boost and Nodey-bits
-* [Random changes to styling syntax](https://github.com/mapnik/mapnik/wiki/Mapnik2_Changes)
-* Looks like there is a branch of Cascadenik that works with Mapnik2? This is the feature that would allow Cascadenik to work better in the future, radically reducing the about of filter combinations needed.
+* [Made styling syntax more consistent](https://github.com/mapnik/mapnik/wiki/Mapnik2_Changes)
+* Looks like there is a branch of Cascadenik that works with Mapnik2?
 
 ### Version 2.1 (coming soon):
 
-* Much better support for labeling multigeometries (specifically for natural earth data)
+* Much better support for labeling multigeometries [Examples](http://mapnik.org/news/2012/02/10/latest-from-mapnik-development-team/)
 * Massively faster rendering at high zooms using better geometry clipping
-* Polygon and line smoothing
-* New CSV direct read plugin
+* Polygon and line bezier smoothing
+* New CSV plugin to render directly from tabular data (that includes WKT column or lon/lat columns)
 * Less memory usage with heavy data like OSM
 * Infinite zooming support (you previously could not zoom past z18-19 without problems if your data had polygons)
