@@ -2,7 +2,8 @@
 
 ##Why upgrade to version 2.0 (over 0.7.x):
 
-* TileMill/Carto produce (can export) Mapnik XML compatibile with only Mapnik 2.0.0 and above.
+* Carto 2.0 CSS map styling language
+_NOTE: TileMill/Carto produces (can export) Mapnik XML compatibile with only Mapnik 2.0.0 and above._
 * Use per-feature attributes from table for CSS values instead of absolute values.
 * Resolution independent rendering (Retina) - For 144 dpi etc images using the line weights in the CSS instead of needing to change them.
 * Postgis 2.0 support
