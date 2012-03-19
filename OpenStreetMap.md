@@ -17,6 +17,8 @@ Also ability to clip (crop, filter) just a tiny bit of OSM by geography or tag:
 
 `/usr/local/osm/osmfilter planet-latest.osm --keep-ways=building= --drop-relations -o=buildings.osm`
 
+Further reading: [OSMfilter](http://wiki.openstreetmap.org/wiki/Osmfilter)
+
 Get planet.osm from (many confusing links):
 
 * [http://wiki.openstreetmap.org/wiki/Planet.osm](http://wiki.openstreetmap.org/wiki/Planet.osm)
