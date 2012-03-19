@@ -13,6 +13,8 @@ Import with a command like:
 
 `osm2pgsql --merc --slim -C 26000 -d geo /Volumes/Data/osm/planet-110803.osm`
 
+[osm2pgsql Style files](http://svn.openstreetmap.org/applications/utils/export/osm2pgsql/default.style) - Import population of cities and other special flags.
+
 Also ability to clip (crop, filter) just a tiny bit of OSM by geography or tag:
 
 `/usr/local/osm/osmfilter planet-latest.osm --keep-ways=building= --drop-relations -o=buildings.osm`
