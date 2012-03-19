@@ -19,7 +19,7 @@ Also ability to clip (crop, filter) just a tiny bit of OSM by geography or tag:
 
 Get planet.osm from (many confusing links):
 
-`http://wiki.openstreetmap.org/wiki/Planet.osm`
+* [http://wiki.openstreetmap.org/wiki/Planet.osm](http://wiki.openstreetmap.org/wiki/Planet.osm)
 
 **Background reading**
 
