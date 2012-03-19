@@ -39,3 +39,5 @@ Use the + on the right side of the OSM.org map viewer. Then check the Data box. 
 ###Editing OSM:
 
 Is a bitch. Potlatch 1 is more useful for editing roads and such. Hover over the Edit tab until you see that option, click on the appropriate link.
+
+[Guide from MapBox](http://mapbox.com/blog/satellite-tracing-osm/) - Getting started with JOSM editor, tracing from satellite imagery.
