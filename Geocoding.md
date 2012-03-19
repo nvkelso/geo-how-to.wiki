@@ -7,6 +7,7 @@ This is the one hard part about going open source geo.
 * [https://github.com/straup/js-geocoder](https://github.com/straup/js-geocoder)
 * [https://github.com/straup/js-geolocation](https://github.com/straup/js-geolocation)
 * [https://github.com/straup/js-reversegeocoder](https://github.com/straup/js-reversegeocoder)
+* [Edina Unlock](http://unlock.edina.ac.uk/home/) - Excels with historic places but also uses modern UK data, and global modern places via GeoNames.org and Natural Earth.
 
 ### Open source tools:
 
