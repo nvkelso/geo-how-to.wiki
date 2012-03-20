@@ -14,6 +14,8 @@ You'll need to [publish these](https://github.com/nvkelso/geo-how-to/wiki/Hostin
 
 * [TileStache](http://tilestache.org/) - A Python-based server application that can serve up map tiles based on rendered geographic data.  It’s an open source WMS server that is simple and suited to the needs of designers and cartographers.
 
+* [Mapnik](https://github.com/nvkelso/geo-how-to/wiki/Mapnik) - Mapnik powers most of the web maps you encounter day to day. Mapnik is a Free Toolkit for developing mapping applications. Above all Mapnik is about making beautiful maps. It is easily extensible and suitable for both desktop and web development.
+
 ###Tips
 
 * [Palette files]() - Provide your TileStache config file an ACT color table file (generate in Adobe Photoshop) and reduce your file size even more (works for PNG tiles).
