@@ -6,6 +6,8 @@ You'll need to [publish these](https://github.com/nvkelso/geo-how-to/wiki/Hostin
 
 * [Estimate number of tiles in bbox](https://gist.github.com/1953554) - Given a WGS84 bounding box and an OSM tile zoom range calculates a total number of tiles and your estimated Amazon cloud costs [(orig gist)](https://gist.github.com/1675606).
 
+* [Golden Ratio](https://github.com/nvkelso/golden-ratio) - Seed web map tile caches using remembered hot spots and forecasts of likely usage.
+
 * [Tools to convert between tile coordinates, latitude/longitude](https://github.com/nvkelso/geo-how-to/wiki/Map-scales---zooms) - TMS with DD, DDMMSS, geohash, and WoeID placenames
 
 * [MBTiles](http://mapbox.com/mbtiles-spec/) - The MBTiles format makes it easy to manage and share thousands or even millions of map tiles. It stores the images in an single SQLite database file. There's also a server version.
