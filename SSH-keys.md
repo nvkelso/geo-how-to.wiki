@@ -54,3 +54,13 @@ Now enter the account password:
 `debug1: Authentication succeeded (password).`
 
 More stuff streams by...
+
+**If the connection keeps being lost:**
+
+As an option on starting the connection, or modify your general config file.
+
+in .ssh/config
+
+Add:
+
+`ServerAliveInterval 60`
