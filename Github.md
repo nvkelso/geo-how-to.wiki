@@ -15,6 +15,9 @@ Alternative guide: [Install git, add it to the path](http://superuser.com/questi
 
 `git clone git@github.com:Citytracking/toner.git toner`
 
+**To check out a locally managed git repo (that isn't on github.com):**
+
+`git clone ssh://user@sub.domain.com/var/git/serverprojectname localprojectname`
 
 ** WARNING: if you have changes that aren't yet committed, and you want to save them for use later:**
 
