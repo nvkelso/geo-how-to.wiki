@@ -35,3 +35,7 @@
 **Screen**
 
 * [Manage Terminal sessions, between restarts](http://www.slac.stanford.edu/grp/cd/soft/epics/extensions/iocConsole/screen.1.html) - 
+
+**Shell Scripts**
+
+* [Unix Scripting](https://supportweb.cs.bham.ac.uk/documentation/tutorials/docsystem/build/tutorials/unixscripting/unixscripting.html) - Automate repetitive tasks.
