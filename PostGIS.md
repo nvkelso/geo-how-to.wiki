@@ -23,6 +23,7 @@ Note: 4326 is geographic. 900913 is web mercator. This the the input (existing) 
 `pgsql2shp -u user_name -f path_to_shapefile_to_import.shp db_name destination_table`
 
 **shp2pgsql HINTS**
+
 [Further reading »](http://postgis.refractions.net/docs/ch04.html)
 
 * -d drops the database table before creating a new one.
@@ -31,8 +32,10 @@ Note: 4326 is geographic. 900913 is web mercator. This the the input (existing) 
 * -s creates and populates the geometry tables with the specified SRID.
 * -W Specify encoding of the input data (dbf file). When used, all attributes of the dbf are converted from the specified encoding to UTF8.
 
-** psql HINTS**
+**psql HINTS**
+
 [Further reading »](http://www.postgresql.org/docs/8.1/static/app-psql.html)
+
 * -d Specifies the name of the database to connect to. This is equivalent to specifying dbname as the first non-option argument on the command line.
 * -U Connect to the database as the user username instead of the default.
 
