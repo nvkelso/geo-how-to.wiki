@@ -32,7 +32,7 @@ Location Types:
 
 * **Block:** - A block consists of a street and any other cross streets. _Example:  4th ST NW from D Street NW to E Street NW or 400 Block of 4th St NW_
 
-* **Place Name:** - A place name consists of common place names (neighborhoods etc.) and public/institutional building names. _Example:  "White House" or "Dupont Circle" or "Wilson Building" or "Wilson High School" or "Woodrow Wilson House"_
+* **Place, POI Names:** - A place name consists of common place names (neighborhoods etc.) and public/institutional building names. _Example:  "White House" or "Dupont Circle" or "Wilson Building" or "Wilson High School" or "Woodrow Wilson House"_
 
 * **Cities:** - Both incorporated and unincorporated.
 
