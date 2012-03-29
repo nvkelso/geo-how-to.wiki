@@ -26,13 +26,13 @@ This is the one hard part about going open source geo.
 
 Location Types:
 
-* #Street Address:# - An address consists of a street number, a street name, and a quadrant (NE, NW, SE, SW). The address number and street name are required. _Example: 441 4th ST NW_
+* **Street Address:** - An address consists of a street number, a street name, and a quadrant (NE, NW, SE, SW). The address number and street name are required. _Example: 441 4th ST NW_
 
-* #Intersection:# - An Intersection consists of two streets. _Example: 14th ST NW and Pennsylvania Avenue NW, or 14th ST NW & Pennsylvania Avenue NW, or 16th ST NW over Military RD NW, or Military RD NW under 16th ST NW_
+* **Intersection:** - An Intersection consists of two streets. _Example: 14th ST NW and Pennsylvania Avenue NW, or 14th ST NW & Pennsylvania Avenue NW, or 16th ST NW over Military RD NW, or Military RD NW under 16th ST NW_
 
-* #Block:# - A block consists of a street and any other cross streets. _Example:  4th ST NW from D Street NW to E Street NW or 400 Block of 4th St NW_
+* **Block:** - A block consists of a street and any other cross streets. _Example:  4th ST NW from D Street NW to E Street NW or 400 Block of 4th St NW_
 
-* #Place Name:# A place name consists of common place names and public/institutional building names. _Example:  "White House" or "Dupont Circle" or "Wilson Building" or "Wilson High School" or "Woodrow Wilson House"_
+* **Place Name:** A place name consists of common place names and public/institutional building names. _Example:  "White House" or "Dupont Circle" or "Wilson Building" or "Wilson High School" or "Woodrow Wilson House"_
 
 ![Tile Previews](https://github.com/nvkelso/geo-how-to/raw/master/images/location_types_dc_gis_master_address_repo.png)
 
