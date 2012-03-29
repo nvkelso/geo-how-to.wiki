@@ -21,3 +21,8 @@ This is the one hard part about going open source geo.
 
 * [http://aaronland.info/iamhere/](http://aaronland.info/iamhere/) - Decimal degrees, DDMMSS, geohash, and WOE ID place reverse geocode.
 * [Geonames Reverse Geocoder services list](http://www.geonames.org/export/reverse-geocoding.html)
+
+###What's in a location?###
+
+![Tile Previews](https://github.com/nvkelso/geo-how-to/raw/master/images/location_types_dc_gis_master_address_repo.png)
+
