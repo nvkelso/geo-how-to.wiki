@@ -12,7 +12,7 @@ Between Mapnik, Cascadenik, and Carto, you have a few options for rendering OSM 
 
 * [MapBox Light]() - tk tk tk
 
-* [Default OSM.org style](http://wiki.openstreetmap.org/wiki/Mapnik) - Matches OSM.org but best for technical OSM data exploration, not map display/browsing.
+* [Default OSM.org style](http://wiki.openstreetmap.org/wiki/Mapnik) - Matches OSM.org but best for technical OSM data exploration, not map display/browsing. Scroll down to: **Rendering with Mapnik** to get the XML checkout out of SVN.
 
 ##Stylesheet prototypes (for a specific problem)
 
