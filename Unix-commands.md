@@ -1,4 +1,4 @@
-**map ports, useful for MapBox**
+**map ports, useful for MapBox, PostGIS on other machines, etc**
 
 `ssh -gvN -L 5433:localhost:5432 geo.stamen`
 
