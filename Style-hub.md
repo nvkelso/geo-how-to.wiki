@@ -12,6 +12,8 @@ Between Mapnik, Cascadenik, and Carto, you have a few options for rendering OSM 
 
 * [MapBox Light]() - tk tk tk
 
+* [Default OSM.org style](http://wiki.openstreetmap.org/wiki/Mapnik) - Matches OSM.org but best for technical OSM data exploration, not map display/browsing.
+
 ##Stylesheet prototypes (for a specific problem)
 
 * [High Road](https://github.com/migurski/HighRoad) - Makes it easier to draw the road bits by hiding complicated PostGIS queries behind views, so that you can declutter your layer names while ensuring that you’re using the right selection of roads for each zoom level.
