@@ -2,7 +2,7 @@
 
 `ssh -gvN -L 5433:localhost:5432 geo.stamen`
 
-**Trouble shooting ssh tunnel:**
+**Trouble shooting ssh tunnel, gunicorn process, etc:**
 
 ` $ ps auxwww | grep ssh`
 
