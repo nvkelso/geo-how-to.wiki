@@ -32,7 +32,13 @@ Location Types:
 
 * **Block:** - A block consists of a street and any other cross streets. _Example:  4th ST NW from D Street NW to E Street NW or 400 Block of 4th St NW_
 
-* **Place Name:** A place name consists of common place names and public/institutional building names. _Example:  "White House" or "Dupont Circle" or "Wilson Building" or "Wilson High School" or "Woodrow Wilson House"_
+* **Place Name:** - A place name consists of common place names and public/institutional building names. _Example:  "White House" or "Dupont Circle" or "Wilson Building" or "Wilson High School" or "Woodrow Wilson House"_
+
+* **Cities:** - Both incorporated and unincorporated.
+
+* **Zipcodes:** - Used for postal routing.
+
+* **States, counties, countries:** - Other administrative units.
 
 ![Tile Previews](https://github.com/nvkelso/geo-how-to/raw/master/images/location_types_dc_gis_master_address_repo.png)
 
