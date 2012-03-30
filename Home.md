@@ -18,6 +18,8 @@ _Looking for an overview of OSM instead? Check out the [Switch2osm](http://switc
 
 * [Map examples](https://github.com/nvkelso/geo-how-to/wiki/Map-examples) - Pretty basemap tiles and compelling interactive maps.
 
+* [When tiles aren't enough](https://github.com/nvkelso/geo-how-to/wiki/Print-and-big-map-images) - Use your web map stylesheet to render larger raster images and export to PDF, EPS, and SVG.
+
 ## Mapping
 
 * [Map Styling](https://github.com/nvkelso/geo-how-to/wiki/Map-Styling-in-cascadenik,-carto) - Color your map features using cascadenik or carto since raw Mapnik XML is hellish.
