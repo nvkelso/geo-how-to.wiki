@@ -53,21 +53,21 @@ Location Types:
 
 * **Cities:** - Both incorporated and unincorporated. Usually disambiguated with as a city-state pair, also a country context.
 
-     _Example:  "Washington, DC" with context being USA.
+     _Example:  "Washington, DC" with context being USA._
 
      Results in a point XY or polygon, matches free text to points, polys.
 
 * **Zipcodes:** - Used for postal routing. Often point in polygon tests result in the name of the polygon being added to the point attribute columns.
 
-     _Example:  "95501" with context being USA.
+     _Example:  "95501" with context being USA._
 
      Results in a point XY or polygon, matches free text to points, polys.
 
 * **States, counties, countries:** - Other administrative units. 
 
-     _Example:  "Humboldt County, California" with context being USA.
-     _Example:  "California" with context being USA.
-     _Example:  "United States" with context being Planet Earth.
+     _Example:  "Humboldt County, California" with context being USA._
+     _Example:  "California" with context being USA._
+     _Example:  "United States" with context being Planet Earth._
 
      Results in a point XY or polygon, matches free text to points, polys.
 
