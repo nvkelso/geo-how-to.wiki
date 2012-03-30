@@ -4,6 +4,14 @@ Use your web map stylesheet to render larger raster images and export to PDF, EP
 
 Use [mapnik-render.py](https://github.com/Citytracking/toner/blob/master/mapnik/mapnik-render.py), available in the [Toner repo »](https://github.com/Citytracking/toner/blob/master/mapnik/mapnik-render.py)
 
+You'll need to have the following dependencies already installed (the same ones for Mapnik and TileStache):
+
+* mapnik
+* cairo
+* pyproj
+* PIL.Image
+* ModestMaps
+
 ## Large raster images
 
 `python mapnik-render.py -f fonts -s style-toner-standard.xml -l 0 0 -z 1 -d 1024 600 -o low-zoom-world-1.png`
