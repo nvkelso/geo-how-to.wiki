@@ -8,9 +8,9 @@ Use your web map stylesheet to render larger raster images and export to PDF, EP
 
 mapnik-render.py is a python file, so we ask python to run it.
 
--f fonts is the file path to the fonts directory.
+-f fonts is the relative file path to the fonts directory.
 
--s style-toner-standard.xml is the XML stylesheet that condenses the MSS and MML into Mapnik native instructions.
+-s style-toner-standard.xml is the XML stylesheet that condenses the MSS and MML into Mapnik native instructions, with relative file path.
 
 -l 0 0 is the location of the map center in latitude followed by longitude, here the equator and the prime meridian.
 
