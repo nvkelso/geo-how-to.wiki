@@ -19,10 +19,14 @@ Between Mapnik, Cascadenik, and Carto, you have a few options for rendering OSM 
 * [High Road](https://github.com/migurski/HighRoad) - Makes it easier to draw the road bits by hiding complicated PostGIS queries behind views, so that you can declutter your layer names while ensuring that you’re using the right selection of roads for each zoom level.
 
 
-##Icons
+##Icons (public domain)
 
 * [Maki](http://mapbox.com/maki/) - From MapBox, includes 64 different symbols at 3 sizes each. 192 total icons and growing.
 
 * [Airport icons via Mile High Club](https://github.com/nvkelso/mile-high-club) - From @nvkelso, includes ~14 icons with 60 flavors.
 
 * [Ships icons via High Seas](https://github.com/nvkelso/high-seas) - From @nvkelso, about 25 icons.
+
+##Icons (must credit)
+
+* http://mapicons.nicolasmollet.com/about/about-project/
