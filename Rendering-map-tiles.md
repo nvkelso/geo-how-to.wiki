@@ -18,6 +18,6 @@ You'll need to [publish these](https://github.com/nvkelso/geo-how-to/wiki/Hostin
 
 ###Tips
 
-* [Palette files]() - Provide your TileStache config file an ACT color table file (generate in Adobe Photoshop) and reduce your file size even more (works for PNG tiles).
+* [Palette files](http://tilestache.org/doc/#layers) - Provide your TileStache config file an ACT color table file (generate in Adobe Photoshop) and reduce your file size even more (works for PNG tiles).
 
 * [Map zooms](https://github.com/nvkelso/geo-how-to/wiki/Map-scales---zooms) - Web maps have 20 preset scales, learn these “zoom” levels and their natural scale equivelents.
