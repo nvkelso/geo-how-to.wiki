@@ -33,7 +33,7 @@ Location Types:
 
      _Input, gazetter: in a point XY, matches free text to points, polys, or street segment lines with addy ranges._
 
-     _Result: Same point location that went in in most cases. The NAME normalized version of the address, including City, State, [Country], and ZIP+[4]. Optional: aggregated form placed back onto the POLYs used for matching._
+     _Result: New point location. The NAME normalized version of the address, including City, State, [Country], and ZIP+[4]. Optional: aggregated form placed back onto the POLYs/POINTS/etc used for matching._
 
 * **Intersection:** - An Intersection consists of two streets.
 
@@ -41,7 +41,7 @@ Location Types:
 
      _Input, gazetter: a point XY, matches free text to points, polys._
 
-     _Result: Same point location that went in in most cases. The NAME normalized version of the intersection. Optional: aggregated form placed back onto the POLYs used for matching._
+     _Result: New point location. The NAME normalized version of the intersection. Optional: aggregated form placed back onto the POLYs used for matching._
 
 * **Block:** - A block consists of a street and any other cross streets. 
 
@@ -49,7 +49,7 @@ Location Types:
 
      _Input, gazetter: a point XY or line segment, matches free text to points, polys, or street segment lines with addy ranges._
 
-     _Result: Same points that went in at mid zooms, lines at high zooms, now with NAME normalized form and uniqueID added to their attributes. Optional: aggregated form placed back onto the POLYs used for matching._
+     _Result: New point location at mid zooms, new lines at high zooms, now with NAME normalized form and uniqueID added to their attributes. Optional: aggregated form placed back onto the POLYs/LINES/PTS used for matching._
 
 * **Place, POI Names:** - A place name consists of common place names (neighborhoods etc.) and public/institutional building names. 
 
@@ -57,7 +57,7 @@ Location Types:
 
      _Input, gazetter: a point XY or polygon, matches free text to points, polys._
 
-     _Result: Same points that went in, now with NAME normalized form and uniqueID added to their attributes. Optional: aggregated form placed back onto the POLYs used for matching._
+     _Result: New points, now with NAME normalized form and uniqueID added to their attributes. Optional: aggregated form placed back onto the POLYs/PTS used for matching._
 
 * **Cities:** - Both incorporated and unincorporated. Usually disambiguated with as a city-state pair, also a country context.
 
@@ -65,7 +65,7 @@ Location Types:
 
      _Input, gazetter: a point XY or polygon, matches free text to points, polys._
 
-     _Result: Same points that went in, now with NAME normalized form and uniqueID added to their attributes. Optional: aggregated form placed back onto the POLYs used for matching._
+     _Result: New points or same points that went in, now with NAME normalized form and uniqueID added to their attributes. Optional: aggregated form placed back onto the POLYs used for matching._
 
 * **Zipcodes:** - Used for postal routing. Often point in polygon tests result in the name of the polygon being added to the point attribute columns.
 
@@ -73,7 +73,7 @@ Location Types:
 
      _Input, gazetter: a point XY or polygon, matches free text to points, polys._
 
-     _Result: Same points that went in, now with ZIP normalized form added to their attributes. Optional: aggregated form placed back onto the POLYs used for matching._
+     _Result: New points or same points that went in, now with ZIP normalized form added to their attributes. Optional: aggregated form placed back onto the POLYs used for matching._
 
 * **States, counties, countries:** - Other administrative units. 
 
@@ -83,7 +83,7 @@ Location Types:
 
      _Input, gazetter: a point XY or polygon, matches free text to points, polys._
 
-     _Result: Same points that went in, now with NAME normalized form added to their attributes. Optional: aggregated form placed back onto the POLYs used for matching._
+     _Result: New points or same points that went in, now with NAME normalized form added to their attributes. Optional: aggregated form placed back onto the POLYs used for matching._
 
 ![Tile Previews](https://github.com/nvkelso/geo-how-to/raw/master/images/location_types_dc_gis_master_address_repo.png)
 
