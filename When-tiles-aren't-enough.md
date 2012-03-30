@@ -30,7 +30,7 @@ mapnik-render.py is a python file, so we ask python to run it.
 
 -o low-zoom-world-1.png is the output filename and the FORMAT of the rendered map.
 
-The following raster formats are supported:
+**The following raster formats are supported:**
 
 * png
 * jpg
@@ -39,7 +39,7 @@ The following raster formats are supported:
 
 `python mapnik-render.py -f fonts -s style-toner-standard.xml -l 0 0 -z 1 -d 1024 600 -o low-zoom-world-1.pdf`
 
-The mapnik-render.py script also supports the following vector formats:
+The mapnik-render.py script also supports the following **vector formats:**
 
 * svg
 * pdf
