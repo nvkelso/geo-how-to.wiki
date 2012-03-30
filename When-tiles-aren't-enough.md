@@ -29,6 +29,8 @@ The following raster formats are supported:
 
 ## Vector formats
 
+`python mapnik-render.py -f fonts -s style-toner-standard.xml -l 0 0 -z 1 -d 1024 600 -o low-zoom-world-1.pdf`
+
 The mapnik-render.py script also supports the following vector formats:
 
 * svg
@@ -37,4 +39,4 @@ The mapnik-render.py script also supports the following vector formats:
 
 A note about fonts: the fonts you use must support embedding and editable documents. Else they will look fine in Acrobat Reader but will appear as [] boxes in Illustrator and other design software.
 
-Each vector format has it's own peculiarities. 
+Each vector format has it's own peculiarities. Symbols are especially difficult as Mapnik / Cairo seems to mask those instead of placing single instances (they effectively turn into full screen pattern fills). Grab the invisible mask edges and delete them. Replace manually.
