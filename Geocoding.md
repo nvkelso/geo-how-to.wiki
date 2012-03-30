@@ -27,7 +27,11 @@ This is the one hard part about going open source geo.
 
 Location Types:
 
-* **Street Address:** - An address consists of a street number, a street name, and a quadrant (NE, NW, SE, SW). The address number and street name are required. _Example: 441 4th ST NW_ Results in a point XY, matches free text to points, polys, or street segment lines with addy ranges.
+* **Street Address:** - An address consists of a street number, a street name, and a quadrant (NE, NW, SE, SW). The address number and street name are required. 
+
+_Example: 441 4th ST NW_ 
+
+Results in a point XY, matches free text to points, polys, or street segment lines with addy ranges.
 
 * **Intersection:** - An Intersection consists of two streets. _Example: 14th ST NW and Pennsylvania Avenue NW, or 14th ST NW & Pennsylvania Avenue NW, or 16th ST NW over Military RD NW, or Military RD NW under 16th ST NW_ Results in a point XY, matches free text to points, polys.
 
