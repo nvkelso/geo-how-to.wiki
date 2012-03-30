@@ -16,7 +16,7 @@ You'll need to have the following dependencies already installed (the same ones 
 
 `python mapnik-render.py -f fonts -s style.xml -l 0 0 -z 1 -d 1024 600 -o output.png`
 
-mapnik-render.py is a python file, so we ask python to run it.
+**mapnik-render.py** is a python file, so we ask python to run it.
 
 **-f fonts** is the relative file path to the fonts directory.
 
@@ -30,7 +30,7 @@ mapnik-render.py is a python file, so we ask python to run it.
 
 **-o output.png** is the output filename and the FORMAT of the rendered map.
 
-**The following raster formats are supported:**
+The following **raster formats** are supported:
 
 * png
 * jpg
