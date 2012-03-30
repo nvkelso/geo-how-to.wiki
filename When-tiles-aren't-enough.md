@@ -24,9 +24,7 @@ mapnik-render.py is a python file, so we ask python to run it.
 
 -l 0 0 is the location of the map center in latitude followed by longitude, here the equator and the prime meridian.
 
--z 1 is the zoom in the standard 0 to 19 steps. 
-
-NOTE: [More about web map zooms and their natural scale equivalents »](https://github.com/nvkelso/geo-how-to/wiki/Map-scales---zooms)
+-z 1 is the zoom in the standard 0 to 19 steps. NOTE: [More about web map zooms and their natural scale equivalents »](https://github.com/nvkelso/geo-how-to/wiki/Map-scales---zooms)
 
 -d 1024 600 is the dimensions (size) as width followed by height of the rendered map.
 
