@@ -31,37 +31,49 @@ Location Types:
 
      _Example: 441 4th ST NW_ 
 
-     _Result: in a point XY, matches free text to points, polys, or street segment lines with addy ranges._
+     _Input, gazetter: in a point XY, matches free text to points, polys, or street segment lines with addy ranges._
+
+     _Result: Point location. The normalized version of the address, including City, State, [Country], and ZIP+[4]._
 
 * **Intersection:** - An Intersection consists of two streets.
 
      _Example: 14th ST NW and Pennsylvania Avenue NW, or 14th ST NW & Pennsylvania Avenue NW, or 16th ST NW over Military RD NW, or Military RD NW under 16th ST NW_
 
-     _Result: a point XY, matches free text to points, polys._
+     _Input, gazetter: a point XY, matches free text to points, polys._
+
+     _Result: Point location in most cases. The normalized version of the intersection._
 
 * **Block:** - A block consists of a street and any other cross streets. 
 
      _Example:  4th ST NW from D Street NW to E Street NW or 400 Block of 4th St NW_ 
 
-     _Result: a point XY or line segment, matches free text to points, polys, or street segment lines with addy ranges._
+     _Input, gazetter: a point XY or line segment, matches free text to points, polys, or street segment lines with addy ranges._
+
+     _Result: Points at mid zooms, lines at high zooms. The normalized version of the block bit._
 
 * **Place, POI Names:** - A place name consists of common place names (neighborhoods etc.) and public/institutional building names. 
 
      _Example:  "White House" or "Dupont Circle" or "Wilson Building" or "Wilson High School" or "Woodrow Wilson House"_ 
 
-     _Result: a point XY or polygon, matches free text to points, polys._
+     _Input, gazetter: a point XY or polygon, matches free text to points, polys._
+
+     _Result: Points. The normalized version of the name bit, uniqueID._
 
 * **Cities:** - Both incorporated and unincorporated. Usually disambiguated with as a city-state pair, also a country context.
 
      _Example:  "Washington, DC" with context being USA._
 
-     _Result: a point XY or polygon, matches free text to points, polys._
+     _Input, gazetter: a point XY or polygon, matches free text to points, polys._
+
+     _Result: Points. The normalized version of the name bit, uniqueID._
 
 * **Zipcodes:** - Used for postal routing. Often point in polygon tests result in the name of the polygon being added to the point attribute columns.
 
      _Example:  "95501" with context being USA._
 
-     _Result: a point XY or polygon, matches free text to points, polys._
+     _Input, gazetter: a point XY or polygon, matches free text to points, polys._
+
+     _Result: Same points that went in, now with ZIP normalized form added to their attributes._
 
 * **States, counties, countries:** - Other administrative units. 
 
@@ -69,7 +81,9 @@ Location Types:
      _Example:  "California" with context being USA._
      _Example:  "United States" with context being Planet Earth._
 
-     _Result: a point XY or polygon, matches free text to points, polys._
+     _Input, gazetter: a point XY or polygon, matches free text to points, polys._
+
+     _Result: Same points that went in, now with NAME normalized form added to their attributes. Optional: aggregated form placed back onto the POLYs used for matching._
 
 ![Tile Previews](https://github.com/nvkelso/geo-how-to/raw/master/images/location_types_dc_gis_master_address_repo.png)
 
