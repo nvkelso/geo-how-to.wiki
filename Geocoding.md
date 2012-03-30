@@ -33,17 +33,43 @@ Location Types:
 
      Results in a point XY, matches free text to points, polys, or street segment lines with addy ranges.
 
-* **Intersection:** - An Intersection consists of two streets. _Example: 14th ST NW and Pennsylvania Avenue NW, or 14th ST NW & Pennsylvania Avenue NW, or 16th ST NW over Military RD NW, or Military RD NW under 16th ST NW_ Results in a point XY, matches free text to points, polys.
+* **Intersection:** - An Intersection consists of two streets.
 
-* **Block:** - A block consists of a street and any other cross streets. _Example:  4th ST NW from D Street NW to E Street NW or 400 Block of 4th St NW_ Results in a point XY or line segment, matches free text to points, polys, or street segment lines with addy ranges.
+     _Example: 14th ST NW and Pennsylvania Avenue NW, or 14th ST NW & Pennsylvania Avenue NW, or 16th ST NW over Military RD NW, or Military RD NW under 16th ST NW_
 
-* **Place, POI Names:** - A place name consists of common place names (neighborhoods etc.) and public/institutional building names. _Example:  "White House" or "Dupont Circle" or "Wilson Building" or "Wilson High School" or "Woodrow Wilson House"_ Results in a point XY or polygon, matches free text to points, polys.
+     Results in a point XY, matches free text to points, polys.
 
-* **Cities:** - Both incorporated and unincorporated. Results in a point XY or polygon, matches free text to points, polys.
+* **Block:** - A block consists of a street and any other cross streets. 
 
-* **Zipcodes:** - Used for postal routing. Results in a point XY or polygon, matches free text to points, polys.
+     _Example:  4th ST NW from D Street NW to E Street NW or 400 Block of 4th St NW_ 
 
-* **States, counties, countries:** - Other administrative units. Results in a point XY or polygon, matches free text to points, polys.
+     Results in a point XY or line segment, matches free text to points, polys, or street segment lines with addy ranges.
+
+* **Place, POI Names:** - A place name consists of common place names (neighborhoods etc.) and public/institutional building names. 
+
+     _Example:  "White House" or "Dupont Circle" or "Wilson Building" or "Wilson High School" or "Woodrow Wilson House"_ 
+
+     Results in a point XY or polygon, matches free text to points, polys.
+
+* **Cities:** - Both incorporated and unincorporated. Usually disambiguated with as a city-state pair, also a country context.
+
+     _Example:  "Washington, DC" with context being USA.
+
+     Results in a point XY or polygon, matches free text to points, polys.
+
+* **Zipcodes:** - Used for postal routing. Often point in polygon tests result in the name of the polygon being added to the point attribute columns.
+
+     _Example:  "95501" with context being USA.
+
+     Results in a point XY or polygon, matches free text to points, polys.
+
+* **States, counties, countries:** - Other administrative units. 
+
+     _Example:  "Humboldt County, California" with context being USA.
+     _Example:  "California" with context being USA.
+     _Example:  "United States" with context being Planet Earth.
+
+     Results in a point XY or polygon, matches free text to points, polys.
 
 ![Tile Previews](https://github.com/nvkelso/geo-how-to/raw/master/images/location_types_dc_gis_master_address_repo.png)
 
