@@ -16,9 +16,9 @@ You'll need to have the following dependencies already installed (the same ones 
 
 `python mapnik-render.py -f fonts -s style-toner-standard.xml -l 0 0 -z 1 -d 1024 600 -o low-zoom-world-1.png`
 
-     mapnik-render.py is a python file, so we ask python to run it.
+   mapnik-render.py is a python file, so we ask python to run it.
 
-     -f fonts is the relative file path to the fonts directory.
+   -f fonts is the relative file path to the fonts directory.
 
      -s style-toner-standard.xml is the XML stylesheet that condenses the MSS and MML into Mapnik native instructions, with relative file path.
 
