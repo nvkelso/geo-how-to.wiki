@@ -9,7 +9,7 @@ You'll need to have the following dependencies already installed (the same ones 
 * mapnik
 * cairo
 * pyproj
-* PIL.Image
+* PIL (python imaging library, careful which version with what binary compile flags)
 * ModestMaps
 
 ## Large raster images
