@@ -29,4 +29,4 @@ Between Mapnik, Cascadenik, and Carto, you have a few options for rendering OSM 
 
 ##Icons (must credit)
 
-* http://mapicons.nicolasmollet.com/about/about-project/
+* [Map Icon Collection](http://mapicons.nicolasmollet.com/about/about-project/) - a set of more than 700 free icons to use as placemarks for your POI (Point of Interests) locations on your maps.
