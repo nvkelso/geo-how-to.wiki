@@ -26,6 +26,8 @@ _Looking for an overview of OSM instead? Check out the [Switch2osm](http://switc
 
 * [Style Hub](https://github.com/nvkelso/geo-how-to/wiki/Style-Hub) - Pre-baked stylesheets and icons for drawing OSM and Natural Earth data.
 
+* [Map labels](https://github.com/nvkelso/geo-how-to/wiki/Labels) - Tips for labeling features. 
+
 * [Rendering map tiles](https://github.com/nvkelso/geo-how-to/wiki/Rendering-map-tiles) - Once you're done designing your map, you'll need to render 10s of thousands of tiny image files, hundreds and thousands of megabytes in size.
 
 * [Hosting Tiles](https://github.com/nvkelso/geo-how-to/wiki/Hosting tiles) - Publish your tiles so others can see them. Amazon S3, EC2, CloudFront, your own server, MapBox.com, etc.
