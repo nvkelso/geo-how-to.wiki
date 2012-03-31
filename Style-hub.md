@@ -27,6 +27,8 @@ Between Mapnik, Cascadenik, and Carto, you have a few options for rendering OSM 
 
 * [Ships icons via High Seas](https://github.com/nvkelso/high-seas) - From @nvkelso, about 25 icons.
 
+* [Matt Amos's Map Icons](http://www.asklater.com/matt/wordpress/2008/11/27/icons-04/index.html) - 35 map icons. Transport, emergency, services, entertainment, and landmark.
+
 ##Icons (must credit)
 
 * [Map Icon Collection](http://mapicons.nicolasmollet.com/about/about-project/) - a set of more than 700 free icons to use as placemarks for your POI (Point of Interests) locations on your maps.
