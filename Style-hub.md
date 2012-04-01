@@ -18,6 +18,7 @@ Between Mapnik, Cascadenik, and Carto, you have a few options for rendering OSM 
 
 * [High Road](https://github.com/migurski/HighRoad) - Makes it easier to draw the road bits by hiding complicated PostGIS queries behind views, so that you can declutter your layer names while ensuring that you’re using the right selection of roads for each zoom level.
 
+* [Transit Map in Tilemill (Carto)](https://github.com/codeforamerica/Transit-Map-in-TileMill) - A nice carto stylesheet for rendering transit maps using the MapBox stack. Includes a nice map legend!
 
 ##Icons (public domain)
 
