@@ -35,3 +35,20 @@ Between Mapnik, Cascadenik, and Carto, you have a few options for rendering OSM 
 ##Icons (must credit)
 
 * [Map Icon Collection](http://mapicons.nicolasmollet.com/about/about-project/) - a set of more than 700 free icons to use as placemarks for your POI (Point of Interests) locations on your maps.
+
+##Icons (other sources)
+
+* [Noun Project](http://thenounproject.com/) - 
+
+##Tips for designing icons (from The Noun Project)
+
+For small icons (ideally 10px x 10px to 32px x 32px):
+
+* **Iconic** - Communicate your concept with an object. The design should be simple, bold, elegant, and contain only the essential facts or essence of the object.
+
+For large icons (100 px or bigger display)
+
+* **Narrative** - Tell a story with your design by creating a scene. Only contain the minimal amount of elements to effectively communicate the concept. Avoid cultural associations or taboos.
+* **Abstract** - This design technique should only be used when the first two cannot effectively communicate the concept. The design should be bold, legible, and memorable. 
+
+[Read more »](http://blog.thenounproject.com/post/13118286227/design-guidelines-for-user-submissions)
