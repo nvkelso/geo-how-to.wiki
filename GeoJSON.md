@@ -11,3 +11,6 @@ When showing maps at the USA national or even state views, we only need coordina
 `python liljson.py --precision 3 z4-labels.json > usa.json`
 
 Note: this pipes (the ">" symbol) the output of the liljson.py script into a new file (usa.json).
+
+# GeoJSON Viewer
+[Sha Hwang](https://github.com/shashashasha) has written a web application for viewing GeoJSON feeds on a map: [here](https://github.com/shashashasha/GeoJSON-Viewer/)
