@@ -5,7 +5,7 @@ The open source alternative to ArcMap, but not as industrial strength. It's a GU
 * QGIS: File > Project Properties > General > Save Paths > Relative. Check.
 * [Create conditional labels in QGIS](http://wp.me/p3vr7-ot)
 * [How to set custom projections](kelso.it/x/1du) (CRS) in QGIS (YouTube)
-* [Table Joins – A New Feature in QGIS 1.7:](kelso.it/x/1ds)
+* [Table Joins – A New Feature in QGIS 1.7:](http://kelso.it/x/1ds)
 * [Spatial joins](http://maps.cga.harvard.edu/qgis/wkshop/join_spatial.php)
 * Delete columns in shape files with the essential ["Table Manager"](http://kelso.it/x/1fh) QGIS plugin
 * [View Web Mercator map tiles in QGIS](http://help.openstreetmap.org/questions/400/how-to-get-openstreetmap-as-a-raster-layer-in-qgis) - [alternative post](https://getsatisfaction.com/opengeo/topics/view_gwc_tiles_in_qgis)
