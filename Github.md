@@ -113,3 +113,15 @@ _Use the same one as on your main drive:_
 [More about SSH / RSA keys »](https://github.com/nvkelso/geo-how-to/wiki/SSH-keys)
 
 _which means: secure copy SPLAT to OTHERPLACE _
+
+**github-cant-push-to-master**
+
+http://stackoverflow.com/questions/7548661/git-github-cant-push-to-master
+
+fatal: remote error: 
+You can't push to git://github.com/my_user_name/my_repo.git
+Use git@github.com:my_user_name/my_repo.git
+
+Instead:
+
+`git remote set-url origin git@github.com:my_user_name/my_repo.git`
