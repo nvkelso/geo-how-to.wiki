@@ -11,6 +11,7 @@ This is the one hard part about going open source geo.
 
 ### Open source tools:
 
+* [twofishes](https://github.com/foursquare/twofishes) - A coarse splitting geocoder in scala, based primarily on geonames data, from Foursquare by David Blackman.
 * [pySHPgeocode](https://github.com/gka/pyshpgeocode) - This Python package reverse geocodes data points to shapefile regions. It is developed primarily for assigning administrative region codes to a set of geo coordinates (in standard latitude/longitude). All you need is a shapefile of the regions you want to geocode to.
 * [OSM Nominatim](http://wiki.openstreetmap.org/wiki/Nominatim) - Used in OpenStreetMap, tied to OSM data.
 * [OSM Imposm.geocoder](http://imposm.org/docs/imposm.geocoder/latest/) - Optimized for German addresses.
