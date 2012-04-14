@@ -15,6 +15,10 @@ Alternative guide: [Install git, add it to the path](http://superuser.com/questi
 
 `git clone git@github.com:Citytracking/toner.git toner`
 
+**To switch to a new branch (will also make it if it's not existing):**
+
+`git checkout -b tilefarm-redeploy`
+
 **To check out a locally managed git repo (that isn't on github.com):**
 
 `git clone ssh://user@sub.domain.com/var/git/serverprojectname localprojectname`
