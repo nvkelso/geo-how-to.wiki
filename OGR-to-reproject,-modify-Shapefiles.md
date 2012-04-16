@@ -10,7 +10,7 @@ If you don't have binutils, `sudo apt-get install binutils`
 
 `sudo apt-get install libproj-dev`
 
-Source: https://docs.djangoproject.com/en/dev/ref/contrib/gis/install/#ubuntudebian
+[Source](https://docs.djangoproject.com/en/dev/ref/contrib/gis/install/#ubuntudebian)
 
 **VPRO reprojection:**
 
