@@ -1,4 +1,4 @@
-**INSTALLATION**
+**GDAL/OGR2OGR INSTALLATION**
 
 _Installing on Ubuntu 11.1_
 
