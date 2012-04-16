@@ -1,12 +1,14 @@
 **INSTALLATION**
 
-Installing on Ubuntu 11.1:
+_Installing on Ubuntu 11.1_
 
-Check to see if you have binutils: dpkg -s binutils
+Check to see if you have binutils: `dpkg -s binutils`
 
-If you don't have binutils, sudo apt-get install binutils
-sudo apt-get install gdal-bin
-sudo apt-get install libproj-dev
+If you don't have binutils, `sudo apt-get install binutils`
+
+`sudo apt-get install gdal-bin`
+
+`sudo apt-get install libproj-dev`
 
 Source: https://docs.djangoproject.com/en/dev/ref/contrib/gis/install/#ubuntudebian
 
