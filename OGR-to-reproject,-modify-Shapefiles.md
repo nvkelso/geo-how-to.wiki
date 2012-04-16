@@ -1,6 +1,8 @@
-**GDAL/OGR2OGR INSTALLATION**
+## Install
 
-_Installing on Ubuntu 11.10_
+_GDAL includes OGR._ 
+
+**Ubuntu 11.10** - [Source](https://docs.djangoproject.com/en/dev/ref/contrib/gis/install/#ubuntudebian)
 
 Check to see if you have binutils: `dpkg -s binutils`
 
@@ -10,7 +12,11 @@ If you don't have binutils, `sudo apt-get install binutils`
 
 `sudo apt-get install libproj-dev`
 
-[Source](https://docs.djangoproject.com/en/dev/ref/contrib/gis/install/#ubuntudebian)
+**Mac OS X**
+
+Install the Kng Chaos [GDAL frameworks](http://www.kyngchaos.com/software/frameworks) for your version of Mac OS X.
+
+## Usage
 
 **VPRO reprojection:**
 
