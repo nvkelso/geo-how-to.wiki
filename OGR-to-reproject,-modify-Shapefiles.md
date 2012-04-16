@@ -1,6 +1,6 @@
 **GDAL/OGR2OGR INSTALLATION**
 
-_Installing on Ubuntu 11.1_
+_Installing on Ubuntu 11.10_
 
 Check to see if you have binutils: `dpkg -s binutils`
 
