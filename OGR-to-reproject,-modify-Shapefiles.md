@@ -14,7 +14,7 @@ If you don't have binutils, `sudo apt-get install binutils`
 
 **Mac OS X**
 
-Install the Kng Chaos [GDAL frameworks](http://www.kyngchaos.com/software/frameworks) for your version of Mac OS X.
+Install the KyngChaos [GDAL frameworks](http://www.kyngchaos.com/software/frameworks) for your version of Mac OS X.
 
 ## Usage
 
