@@ -1,1 +1,13 @@
 Very simple stuff here only.
+
+Using a poorly documented library? Use the built in pydoc program:
+
+`pydoc -p 8080`
+
+Then load in a web browser:
+
+`http://localhost:8080/`
+
+For instance, the docs for OGR is:
+
+`http://localhost:8080/osgeo.ogr.html`
