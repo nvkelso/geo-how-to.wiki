@@ -2,7 +2,7 @@ Mapnik is the renderer for most open-source geo projects. But, raw Mapnik XML is
 
 ###Documentation
 
-* [Carto]()
+* [Carto](http://mapbox.com/carto/) - [github](https://github.com/mapbox/carto)
 * [Cascadenik](https://github.com/mapnik/Cascadenik/wiki/Dictionary)
 
 ###Background
@@ -59,3 +59,5 @@ Note: adjust path as appropriate.
 ![ScaleMaster Diagram](https://github.com/nvkelso/geo-how-to/raw/master/images/scalemaster_adjust_stroke.png)
 
 * [Scale Master](http://www.personal.psu.edu/cab38/ScaleMaster/) - [Interactive tool](http://www.personal.psu.edu/mzs114/ScaleMaster/ScaleMasterv0.html) (Flash) and papers from Cindy Brewer at Penn state on what to include on your map, when.
+
+* Someday Carto will support [CSS attr](http://www.w3.org/TR/css3-values/#attr-value) for grabbing the actual value out of a feature record.
