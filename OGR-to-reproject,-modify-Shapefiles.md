@@ -74,3 +74,7 @@ Find out the min, max, avg values in a number column:
 
 `ogrinfo -sql "select AVG(SCALERANK) from ne_10m_populated_places_simple"  ne_10m_populated_places_simple.shp ne_10m_populated_places_simple`
 
+Exclude high or low extreme values:
+
+`SELECT * from polylayer WHERE prop_value > 220000.0 ORDER BY prop_value DESC`
+
