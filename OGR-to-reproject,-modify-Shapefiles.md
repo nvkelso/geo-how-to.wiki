@@ -50,6 +50,8 @@ _Important for drawing features in the right order (especially town labels, also
 
 ### Stats on your values
 
+Use -sql flag for extra power. [Docs](http://www.gdal.org/ogr/ogr_sql.html)
+
 Shows me I have a couple hundred country codes and what they are:
 
 `ogrinfo -sql "select COUNT(DISTINCT ADM0_A3) from ne_10m_populated_places_simple"  ne_10m_populated_places_simple.shp ne_10m_populated_places_simple`
