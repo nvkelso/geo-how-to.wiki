@@ -1,6 +1,6 @@
 Very simple stuff here only.
 
-Using a poorly documented library? Use the built in pydoc program:
+Using a poorly documented library? Use the built in pydoc program by typing on the command line:
 
 `pydoc -p 8080`
 
