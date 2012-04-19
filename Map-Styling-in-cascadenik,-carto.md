@@ -50,12 +50,6 @@ Note: adjust path as appropriate.
 
 `cascadenik-style.py stylesheet.mss`
 
-**Out of ArcMap**
-
-* In ArcMap? Use Arc2Earth (arc2earth.com)
-* Can export layer styles in OGC SLD Format, can adapt by hand to Cascadenik or Carto
-* Don't know of a method in ArcPy to get layer graphic properties without going full on ArcObjects, nudge nudge.
-
 **Adjusting your styles thru multiple zooms**
 
 ![ScaleMaster Diagram](https://github.com/nvkelso/geo-how-to/raw/master/images/scalemaster_adjust_stroke.png)
