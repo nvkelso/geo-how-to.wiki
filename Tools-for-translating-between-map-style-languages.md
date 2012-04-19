@@ -2,13 +2,17 @@
 
 ## QGIS .qgs to GeoServer .sld
 
-[Get it »](http://www.webrian.ch/2011/10/save-as-sld-030-released.html) By: webrian.
+* [Get it »](http://www.webrian.ch/2011/10/save-as-sld-030-released.html) By: webrian.
 
 Plugin for QGIS that saves out SLD. Useful for simple choropleth maps with GeoServer. Implements solely renderers and styling options. Later on I thought about a tighter integration with GeoServer than to save first a SLD file and then upload or copy-and-paste to GeoServer. Using GeoServer's REST API the SLD preview dialog features now the possibility to upload the style directly to GeoServer.
 
+![QGIS to Carto](https://github.com/yuletide/QGISTileMillExport/raw/master/dialog.png)
+
 ## QGIS .qgs to Carto .css
 
-[Get it »](https://github.com/yuletide/QGISTileMillExport) By: yuletide.
+* [Get it »](https://github.com/yuletide/QGISTileMillExport) By: yuletide.
+
+Only supports graduated renderers. Everything is output as a line-color style, not sure if it works with polygon layers
 
 ## ArcMap .mxd to OGC .sld
 
