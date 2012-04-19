@@ -20,8 +20,29 @@ Only supports graduated renderers. Everything is output as a line-color style, n
 
 ## Between Cascadenik and Carto
 
-* tk tk tk
+* Nothing available. However, when Mapnik XML -> Carto is in place (pending updates to [carto-generator](https://github.com/rundel/carto-generator), then you could go Cascadenik -> Mapnik XML -> Carto
 
-## Between Mapnik the first XML and Mapnik2 XML
+## Between Mapnik 0.7.x XML and Mapnik 2.0.x XML
 
-* tk tk tk
+* You can use a command line tool which will be installed with Mapnik >= 2.0.0 called `upgrade_map_xml.py`:
+
+```
+$ upgrade_map_xml.py -h
+Usage: upgrade_map_xml.py <input xml> [options]
+
+Upgrade a Mapnik XML stylesheet to Mapnik 2.0
+
+Full help:
+ $ upgrade_map_xml.py -h (or --help for possible options)
+
+Read 'map.xml' and write new 'map2.xml'
+ $ upgrade_map_xml.py map.xml map2.xml
+
+Update 'map.xml' in place (*Careful*)
+ $ upgrade_map_xml.py map.xml --in-place
+Options:
+  --version   show program's version number and exit
+  -h, --help  show this help message and exit
+  --indent    Indent the resulting XML
+  --in-place  Update and overwrite the map in place
+```
