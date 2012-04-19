@@ -39,3 +39,7 @@
 **Shell Scripts**
 
 * [Unix Scripting](https://supportweb.cs.bham.ac.uk/documentation/tutorials/docsystem/build/tutorials/unixscripting/unixscripting.html) - Automate repetitive tasks.
+
+**Less is more**
+
+http://en.wikipedia.org/wiki/Less_(Unix)
