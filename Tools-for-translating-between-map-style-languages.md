@@ -1,16 +1,24 @@
 ## QGIS .qgs to GeoServer .sld
-<img src="http://4.bp.blogspot.com/-9S5xkAuIU4c/TpZS8nBzuKI/AAAAAAAAAI8/wxOnfzIcEG8/s320/Screenshot-SLD+Preview.png" width=200 />
+<img src="http://4.bp.blogspot.com/-9S5xkAuIU4c/TpZS8nBzuKI/AAAAAAAAAI8/wxOnfzIcEG8/s320/Screenshot-SLD+Preview.png" width="300" />
 
 * [Get it »](http://www.webrian.ch/2011/10/save-as-sld-030-released.html) By: webrian.
 
 Plugin for QGIS that saves out SLD. Useful for simple choropleth maps with GeoServer. Implements solely renderers and styling options. Later on I thought about a tighter integration with GeoServer than to save first a SLD file and then upload or copy-and-paste to GeoServer. Using GeoServer's REST API the SLD preview dialog features now the possibility to upload the style directly to GeoServer.
 
 ## QGIS .qgs to Carto .css
-<img src="https://github.com/yuletide/QGISTileMillExport/raw/master/dialog.png" width="200"/>
+<img src="https://github.com/yuletide/QGISTileMillExport/raw/master/dialog.png" width="300"/>
 
 * [Get it »](https://github.com/yuletide/QGISTileMillExport) By: yuletide.
 
 Only supports graduated renderers. Everything is output as a line-color style, not sure if it works with polygon layers
+
+## QGIS to Mapnik XML (quantumnik)
+
+<img src="http://dbsgeo.com/images/quantumnik_tabs_small.png" width="300" />
+
+Will export Mapnik XML compatibile with whichever Mapnik version you currently have installed.
+
+[quantumnik](https://github.com/springmeyer/quantumnik)
 
 ## ArcMap .mxd to OGC .sld
 
