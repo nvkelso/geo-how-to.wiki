@@ -1,5 +1,7 @@
 Mapnik is the renderer for most open-source geo projects. But, raw Mapnik XML is crazy to read (let alone manually write). Enter: Cascadenik   -&-   Carto.
 
+* [Tools for translating between map style languages »](https://github.com/nvkelso/geo-how-to/wiki/Map-style-tranlation-tools)
+
 ###Documentation
 
 * [Carto](http://mapbox.com/carto/) - [github](https://github.com/mapbox/carto)
