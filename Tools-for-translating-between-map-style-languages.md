@@ -18,7 +18,7 @@ Only supports graduated renderers. Everything is output as a line-color style, n
 
 Will export Mapnik XML compatibile with whichever Mapnik version you currently have installed.
 
-[quantumnik](https://github.com/springmeyer/quantumnik)
+[Get it »](https://github.com/springmeyer/quantumnik)
 
 ## ArcMap .mxd to OGC .sld
 
@@ -26,9 +26,9 @@ Will export Mapnik XML compatibile with whichever Mapnik version you currently h
 
 ## Between Cascadenik and Carto
 
-* Nothing available. However, when Mapnik XML -> Carto is in place (pending updates to [carto-generator](https://github.com/rundel/carto-generator), then you could go Cascadenik -> Mapnik XML -> Carto
+* Nothing available, yet. However, when Mapnik XML -> Carto is in place (pending updates to [carto-generator](https://github.com/rundel/carto-generator)), then you will be able to go Cascadenik -> Mapnik XML -> Carto
 
-## Between Mapnik 0.7.x XML and Mapnik 2.0.x XML
+## Upgrade from Mapnik 0.7.x XML to Mapnik 2.0.x XML
 
 * You can use a command line tool which will be installed with Mapnik >= 2.0.0 called `upgrade_map_xml.py`:
 
