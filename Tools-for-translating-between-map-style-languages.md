@@ -17,3 +17,11 @@ Only supports graduated renderers. Everything is output as a line-color style, n
 ## ArcMap .mxd to OGC .sld
 
 * [Arc2Earth](http://www.arc2earth.com) - Can export layer styles in OGC SLD Format, can adapt by hand to Cascadenik or Carto. Don't know of a method in ArcPy to get layer graphic properties without going full on ArcObjects, nudge nudge.
+
+## Between Cascadenik and Carto
+
+* tk tk tk
+
+## Between Mapnik the first XML and Mapnik2 XML
+
+* tk tk tk
