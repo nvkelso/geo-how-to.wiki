@@ -10,3 +10,6 @@ Plugin for QGIS that saves out SLD. Useful for simple choropleth maps with GeoSe
 
 [Get it »](https://github.com/yuletide/QGISTileMillExport) By: yuletide.
 
+## ArcMap .mxd to OGC .sld
+
+* [Arc2Earth](http://www.arc2earth.com) - Can export layer styles in OGC SLD Format, can adapt by hand to Cascadenik or Carto. Don't know of a method in ArcPy to get layer graphic properties without going full on ArcObjects, nudge nudge.
