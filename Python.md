@@ -1,5 +1,7 @@
 Very simple stuff here only.
 
+## Docs
+
 Using a poorly documented library? Use the built in pydoc program by typing on the command line:
 
 `pydoc -p 8080`
@@ -11,3 +13,7 @@ Then load in a web browser:
 For instance, the docs for OGR is:
 
 `http://localhost:8080/osgeo.ogr.html`
+
+## Sorting
+
+http://wiki.python.org/moin/HowTo/Sorting
