@@ -18,6 +18,6 @@ For instance, the docs for OGR is:
 
 http://wiki.python.org/moin/HowTo/Sorting
 
-## Importing CSVs as real objects (which are Dictionaries in Python)
+## Importing CSVs as a dictionary
 
 http://www.doughellmann.com/PyMOTW/csv/
