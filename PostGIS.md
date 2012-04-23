@@ -59,6 +59,8 @@ Get into that database
 
 _Describe the schema of that DB_
 
+`\d+` Note: the plus gives the size of the table in KB.
+
 `\d`
                      List of relations
  Schema |             Name              |   Type   | Owner 
