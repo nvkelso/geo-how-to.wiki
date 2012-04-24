@@ -32,3 +32,29 @@ http://www.tutorialspoint.com/python/python_basic_operators.htm
 * Assignment Operators
 * Conditional (or ternary) Operators
 
+## How do I import a python module given its relative path?
+
+http://stackoverflow.com/questions/279237/python-import-a-module-from-a-folder
+
+## String  formatting
+
+http://stackoverflow.com/questions/1225637/python-string-formatting
+
+## Variable and function scope
+
+Python doesn't scope code to the local class automatically; you need to tell it to.
+
+pp = self.foobar(arg1, arg2)
+
+http://stackoverflow.com/questions/4068785/python-nameerror-global-name-foobar-is-not-defined
+
+http://stackoverflow.com/questions/986006/python-how-do-i-pass-a-variable-by-reference
+
+## Using *args and **kwargs when calling a function
+
+http://www.saltycrane.com/blog/2008/01/how-to-use-args-and-kwargs-in-python/
+
+## Using dicts to track and index counters
+
+http://stackoverflow.com/questions/473099/python-how-to-check-if-a-given-index-in-a-dict-exists-yet
+
