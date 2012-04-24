@@ -21,3 +21,14 @@ http://wiki.python.org/moin/HowTo/Sorting
 ## Importing CSVs as a dictionary
 
 http://www.doughellmann.com/PyMOTW/csv/
+
+## Python operators
+
+http://www.tutorialspoint.com/python/python_basic_operators.htm
+
+* Arithmetic Operators
+* Comparison Operators
+* Logical (or Relational) Operators
+* Assignment Operators
+* Conditional (or ternary) Operators
+
