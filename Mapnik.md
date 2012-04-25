@@ -1,5 +1,7 @@
 [Mapnik](http://mapnik.org/) powers most of the web maps you encounter day to day. Mapnik is a Free Toolkit for developing mapping applications. Above all Mapnik is about making beautiful maps. It is easily extensible and suitable for both desktop and web development.
 
+[Mike's Mapnik 2.0 install guide »](https://github.com/migurski/Tile-Drawer/blob/config/mapnik2.sh)
+
 ##Why upgrade to version 2.0 (over 0.7.x):
 
 * Carto 2.0 CSS map styling language
