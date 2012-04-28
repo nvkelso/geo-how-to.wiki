@@ -19,6 +19,7 @@ _NOTE: TileMill/Carto produces (can export) Mapnik XML compatibile with only Map
 * Codebase is optimized
 * [Made styling syntax more consistent](https://github.com/mapnik/mapnik/wiki/Mapnik2_Changes)
 * Looks like there is a branch of Cascadenik that works with Mapnik2?
+* [Metawriters](https://github.com/mapnik/mapnik/wiki/MetaWriter) for GeoJSON output of icons, labels, and feature symbolization.
 
 ### Version 2.1 (coming soon):
 
