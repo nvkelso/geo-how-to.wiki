@@ -39,6 +39,7 @@ This is the one hard part about going open source geo.
 
 * [Placemaker](http://developer.yahoo.com/geo/placemaker/) - Yahoo! Placemaker is a freely available geoparsing Web service. It helps developers make their applications location-aware by identifying places in unstructured and atomic content and returning geographic metadata for geographic indexing and markup. Provided with free-form text, the service identifies places mentioned in text, disambiguates those places, and returns unique identifiers (WOEIDs) for each, as well as information about how many times the place was found in the text, and where in the text it was found. 
 * [OpenCalais](http://www.opencalais.com/about) - Using natural language processing (NLP), machine learning and other methods, Calais analyzes your document and finds the entities within it. But, Calais goes well beyond classic entity identification and returns the facts and events hidden within your text as well.
+
 ###What's in a location?###
 
 Location Types:
