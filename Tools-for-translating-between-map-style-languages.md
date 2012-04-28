@@ -52,3 +52,7 @@ Options:
   --indent    Indent the resulting XML
   --in-place  Update and overwrite the map in place
 ```
+
+## Mapnik XML to GeoTools SLD
+
+* [mapnik2geotools](https://github.com/dwins/mapnik2geotools) - A small scala project with the goal of transforming Mapnik map definitions to something GeoTools and GeoServer can deal with. By dwins.
