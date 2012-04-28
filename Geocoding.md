@@ -25,6 +25,7 @@ This is the one hard part about going open source geo.
 
 * [http://aaronland.info/iamhere/](http://aaronland.info/iamhere/) - Decimal degrees, DDMMSS, geohash, and WOE ID place reverse geocode.
 * [Geonames Reverse Geocoder services list](http://www.geonames.org/export/reverse-geocoding.html)
+* [GeoPlanet Explorer](http://isithackday.com/geoplanet-explorer/) - website for an easy, ad-hoc woeid and placename lookup by Chris Heilmann.
 
 ###Data sources:###
 
