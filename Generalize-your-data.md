@@ -25,9 +25,9 @@ The generalization tools available in Adobe Illustrator have both strengths and 
 
 * MAPublisher/Simplify Lines – Applies the well-known Douglas-Peucker generalization algorithm. Produces good generalization results when applied lightly to regular shapes, such as the coast of Africa. It produces lines with an angular, very busy appearance when applied heavily to complex shapes, such as the coast of British Columbia. Small areas become two-point lines requiring manual deletion.
 
-* Round Any Corner (freeware script) – Applies smoothing to angular shapes such as those created by MAPublisher/Simplify Lines. Shapes consisting of lines intersecting at acute angles become slightly truncated in length. It produces Béziers and sometimes more data points than desired. A second very light application of MAPublisher/Simplify Lines will remove the Béziers and reduce the point count.
+* [Round Any Corner](http://www.adobe.com/cfusion/exchange/index.cfm?event=extensionDetail&extid=1045709) (freeware script) – Applies smoothing to angular shapes such as those created by MAPublisher/Simplify Lines. Shapes consisting of lines intersecting at acute angles become slightly truncated in length. It produces Béziers and sometimes more data points than desired. A second very light application of MAPublisher/Simplify Lines will remove the Béziers and reduce the point count.
 
-* Remove Redundant Points (freeware script) – Useful for simplifying certain types of busy geographic lines. Creates Béziers in need of straightening.
+* [Remove Redundant Points](http://kelsocartography.com/blog/?p=2205) - [download](https://github.com/nvkelso/jim-heck-pinball-scripts) (freeware script) – Useful for simplifying certain types of busy geographic lines. Creates Béziers in need of straightening.
 
 **Production Tips**
 
