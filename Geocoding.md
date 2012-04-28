@@ -18,12 +18,26 @@ This is the one hard part about going open source geo.
 * [MapQuest's version of Nominatim](http://open.mapquestapi.com/nominatim/) - Warning, assumes USA addresses.
 * [GeoCommons GeoCoder](http://github.com/geocommons/geocoder) - an open-source Geocoder using open data mostly just for the US using Census geography files
 * [Gisgraphy](http://www.gisgraphy.com/) - an open-source Geocoder using open data
+* [GPLplanet](https://github.com/twbell/GPLplanet) - Runtime PHP/MySQL libs for Yahoo! GeoPlanet
+
 
 ###Not a batch geocoder, but useful:
 
 * [http://aaronland.info/iamhere/](http://aaronland.info/iamhere/) - Decimal degrees, DDMMSS, geohash, and WOE ID place reverse geocode.
 * [Geonames Reverse Geocoder services list](http://www.geonames.org/export/reverse-geocoding.html)
 
+###Data sources:###
+
+* [Yahoo! GeoPlanet](http://developer.yahoo.com/geo/geoplanet/data/) - Yahoo! GeoPlanet helps bridge the gap between the real and virtual worlds by providing an open, permanent, and intelligent infrastructure for geo-referencing data on the Internet. CC-BY.
+* [GeoNames.org](http://www.geonames.org/) - The GeoNames geographical database covers all countries and contains over eight million placenames that are available for download free of charge. [Readme](http://download.geonames.org/export/dump/readme.txt) for files and layout. [Download list](http://download.geonames.org/export/dump/).
+* [Natural Earth](http://naturalearthdata.com) - Several thousand names of populated places gets you 1/2 of the world's population. What other database can claim that? ;)
+* [NGA GeoNet Names Service](http://earth-info.nga.mil/gns/html/index.html) - The Geographic Names Server is the official repository of standard spellings of all foreign place names, sanctioned by the United States Board on Geographic Names. The database also contains variant spellings (cross-references), which are useful for finding purposes. We are starting to hold the native script spellings of these names. All the geographic features in the database contain information about location, administrative division, and quality. The database can be used for a variety of purposes, including establishing official spellings of foreign place names, cartography, GIS, GEOINT, and finding places.
+* [US Board on Geographic Names](http://geonames.usgs.gov/) - The U.S. Board on Geographic Names is a Federal body created in 1890 and established in its present form by Public Law in 1947 to maintain uniform geographic name usage throughout the Federal Government. The Board promulgates official geographic feature names with locative attributes as well as principles, policies, and procedures governing the use of domestic names, foreign names, Antarctic names, and undersea feature names.
+
+###Entity Extraction###
+
+* [Placemaker](http://developer.yahoo.com/geo/placemaker/) - Yahoo! Placemaker is a freely available geoparsing Web service. It helps developers make their applications location-aware by identifying places in unstructured and atomic content and returning geographic metadata for geographic indexing and markup. Provided with free-form text, the service identifies places mentioned in text, disambiguates those places, and returns unique identifiers (WOEIDs) for each, as well as information about how many times the place was found in the text, and where in the text it was found. 
+* [OpenCalais](http://www.opencalais.com/about) - Using natural language processing (NLP), machine learning and other methods, Calais analyzes your document and finds the entities within it. But, Calais goes well beyond classic entity identification and returns the facts and events hidden within your text as well.
 ###What's in a location?###
 
 Location Types:
