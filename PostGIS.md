@@ -324,3 +324,13 @@ OR with more recent versions:
 `psql -q -d template_postgis -f  /usr/local/pgsql/share/contrib/postgis-1.5/postgis.sql > ah_shit.txt`
 
 then look at the top of "ah_shit.txt" to see the problem
+
+## Creating Indexes
+
+Sometimes an additional index will make PostGIS much faster, besides the default geometry spatial index. This is useful for doing vector Rollcall index tiles and feature bundling in Tilestache. For each table used in the Rollcall:
+
+    create index table_uniquekeys on table(uniquekey);
+
+You'd reference them in the Rollcall as follows:
+
+    "(SELECT ('county:'||geoid) AS id, the_geom AS geometry, COALESCE(ltv, -9999) AS ltv FROM counties LEFT OUTER JOIN client_data ON client_data.uniquekey = counties.geoid) AS stuff": "4-8",
