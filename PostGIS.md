@@ -41,6 +41,8 @@ Note: 4326 is geographic. 900913 is web mercator. This the the input (existing) 
 
 **Rename the columns:**
 
+    ALTER TABLE tablename RENAME TO newtablename;
+
 **RegEx for PostSQL quick prep insert**
 
 Find (with GREP turned on in BBEdit):
