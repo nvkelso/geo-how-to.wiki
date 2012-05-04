@@ -4,7 +4,7 @@
 
 [Conversion tips between styling language »](https://github.com/nvkelso/geo-how-to/wiki/Tools-for-translating-between-map-style-languages)
 
-##Why upgrade to version 2.0 (over 0.7.x):
+##Why upgrade to [version 2.0](https://github.com/mapnik/mapnik/wiki/Mapnik2) (over 0.7.x):
 
 * Carto 2.0 CSS map styling language
 _NOTE: TileMill/Carto produces (can export) Mapnik XML compatibile with only Mapnik 2.0.0 and above._
