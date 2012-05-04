@@ -2,6 +2,8 @@
 
 [Mike's Mapnik 2.0 install guide »](https://github.com/migurski/Tile-Drawer/blob/config/mapnik2.sh)
 
+[Conversion tips between styling language »](https://github.com/nvkelso/geo-how-to/wiki/Tools-for-translating-between-map-style-languages)
+
 ##Why upgrade to version 2.0 (over 0.7.x):
 
 * Carto 2.0 CSS map styling language
