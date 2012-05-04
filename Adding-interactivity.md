@@ -9,3 +9,7 @@ In more detail, the UTFGrids are invisible “ASCII Art” and attribute data em
 * [See How Utfgrid Works Visible Map](http://mapbox.com/blog/see-how-utfgrid-works-visible-map/) - Visible map is a toy that lets you see all of the magic at work behind our maps and the way that we do interaction with UTFGrid. It works by spying on the workings of Wax and Modest Maps while they do the dirty work of building maps, downloading grids, and producing pretty tooltips. It’s stuff that we work hard to make invisible, but this is all of that turned inside out so that you can can see how it works.
 
 ![screenshot](http://farm7.static.flickr.com/6082/6125283518_c4de9ded7c.jpg)
+
+## Vector Rollcall
+
+Use TMS-based tile rollcalls to track which features are visible where, deduplicate that list client side, and request those feature GeoJSON files. An experimental feature of TileStache.
