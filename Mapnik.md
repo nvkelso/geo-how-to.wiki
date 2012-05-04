@@ -4,6 +4,8 @@
 
 [Conversion tips between styling language »](https://github.com/nvkelso/geo-how-to/wiki/Tools-for-translating-between-map-style-languages)
 
+[Mapnik 2.0 from 0.7.x Upgrade Guide »](https://github.com/mapnik/mapnik/wiki/Mapnik2)
+
 ##Why upgrade to [version 2.0](https://github.com/mapnik/mapnik/wiki/Mapnik2) (over 0.7.x):
 
 * Carto 2.0 CSS map styling language
