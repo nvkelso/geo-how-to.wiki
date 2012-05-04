@@ -4,4 +4,4 @@ Kenneth Field, Research Cartographer, and Damien Demaj, Online Cartographic Prod
 
 [Read their checklist (pdf) »](https://github.com/nvkelso/geo-how-to/blob/master/assets/MapEvaluationGuidelines.pdf)
 
-![checklist](https://github.com/nvkelso/geo-how-to/blob/master/images/Checklist_Fig4.png)
+![checklist](http://github.com/nvkelso/geo-how-to/blob/master/images/Checklist_Fig4.png)
