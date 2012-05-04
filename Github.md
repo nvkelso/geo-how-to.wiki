@@ -129,3 +129,10 @@ Use git@github.com:my_user_name/my_repo.git
 Instead:
 
 `git remote set-url origin git@github.com:my_user_name/my_repo.git`
+
+## Bridging from SVN to Git
+
+    cd docroot/projectname/svn-git/
+    git svn fetch
+    git svn rebase 
+    git update-server-info
