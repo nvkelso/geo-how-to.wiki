@@ -34,7 +34,7 @@ _Looking for an overview of OSM instead? Check out the [Switch2osm](http://switc
 
 * [Adding interactivity](https://github.com/nvkelso/geo-how-to/wiki/Adding interactivity) - UTF-8 grids + hybrid tile vector maps
 
-* [Measuring success](https://github.com/nvkelso/geo-how-to/wiki/Measuring success) - Is your map effective?
+* [Is your map effective?](https://github.com/nvkelso/geo-how-to/wiki/Is your map effective?) - 
 
 ### Tools of the trade:
 
