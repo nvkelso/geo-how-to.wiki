@@ -34,3 +34,11 @@ _NOTE: TileMill/Carto produces (can export) Mapnik XML compatibile with only Map
 * New CSV plugin to render directly from tabular data (that includes WKT column or lon/lat columns)
 * Less memory usage with heavy data like OSM
 * Infinite zooming support (you previously could not zoom past z18-19 without problems if your data had polygons)
+
+## Performance tips
+
+Mapnik includes a tool called **shapeindex** that makes loading Esri Format Shapefile geodata much more performant, almost as much as PostGIS!
+
+Say you have a directory of shapefiles in a folder named 'shapes'. Then you can regenerate all the indexes at once like:
+
+    shapeindex shapes/*.shp
