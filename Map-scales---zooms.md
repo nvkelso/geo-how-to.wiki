@@ -9,6 +9,14 @@ Web maps have 20 preset scales, learn these “zoom” levels and their natural 
 
 ![Web Map Scales (Mercator)](http://downloads2.esri.com/MappingCenter2007/blog/Mar09Images/scales_table.png)
 
+Formula for converting pixels in Web Mercator to meters per zoom:
+
+`20037508*2 / 2^(8 + zoom)`
+
+Example:
+
+`19.1 meters = 20037508 * 2 / 2^(8 + 13)`
+
 1:2,000,000 to about 1:250,000 are SMALL-scale maps. Items on these maps appear small (e.g. a county on a 1:2,000,000 map is much smaller than on a 1:100,000 map).
 
 1:24,000 on towards 1:9,600 are LARGE-scale maps. Items on these maps appear larger. 1:100,000 are
