@@ -78,3 +78,8 @@ Exclude high or low extreme values:
 
 `SELECT * from polylayer WHERE prop_value > 220000.0 ORDER BY prop_value DESC`
 
+## OGR in Python
+
+Has got to be the worst documented API ever.
+
+ChrisG at USU.edu has a good [tutorial](http://www.gis.usu.edu/~chrisg/python/2009/)
