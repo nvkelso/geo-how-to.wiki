@@ -1,3 +1,16 @@
+## [Thematic Carto Tools](https://github.com/nvkelso/thematic-carto-tools)
+
+Build map legends (and stylesheets) based on data both quantitative and qualitative using a Python-based tool.
+
+Stubs out MSS and MML files compatabile with Mapnik via Cascadenik or Carto based on a dataset for:
+
+* Quick data exploration of what's in a dataset
+* Refined cartographic presentations
+
+Bonus: Will also build a legend in HTML format displaying the colors and bin labels.
+
+## Mapnik
+
 Mapnik is the renderer for most open-source geo projects. But, raw Mapnik XML is crazy to read (let alone manually write). Enter: Cascadenik   -&-   Carto.
 
 * [Tools for translating between map style languages »](https://github.com/nvkelso/geo-how-to/wiki/Tools-for-translating-between-map-style-languages)
