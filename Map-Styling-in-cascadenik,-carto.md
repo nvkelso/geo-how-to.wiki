@@ -1,6 +1,6 @@
-## [Thematic Carto Tools](https://github.com/nvkelso/thematic-carto-tools)
+## Thematic Carto Tools 
 
-Build map legends (and stylesheets) based on data both quantitative and qualitative using a Python-based tool.
+Build map legends (and stylesheets) based on data both quantitative and qualitative using Python-based [Thematic Carto Tools](https://github.com/nvkelso/thematic-carto-tools)
 
 Stubs out MSS and MML files compatabile with Mapnik via Cascadenik or Carto based on a dataset for:
 
