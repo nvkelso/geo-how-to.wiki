@@ -1,4 +1,4 @@
-Looking instead for a general overview of charting, mapping, and other data viz toolkits by [datavisualization.ch](http://selection.datavisualization.ch/).
+Looking instead for a general overview of charting, mapping, and other data viz toolkits? Check out [datavisualization.ch](http://selection.datavisualization.ch/).
 
 ##Install software
 
