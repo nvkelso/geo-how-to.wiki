@@ -1,4 +1,6 @@
-**Install software**
+Looking instead for a general overview of charting, mapping, and other data viz toolkits by [datavisualization.ch](http://selection.datavisualization.ch/).
+
+##Install software
 
 ### Command line tools:
 
