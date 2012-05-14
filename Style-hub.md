@@ -2,7 +2,7 @@ Between Mapnik, Cascadenik, and Carto, you have a few options for rendering OSM 
 
 ##Stylesheets (world wide, zoom 0 to 19+)
 
-* [Toner](https://github.com/migurski/HighRoad) - Transitions between Natural Earth and OSM data in a high-contrast B+W (black and white) map tiles. They are perfect for data mashups and exploring river meanders and coastal zones. Available in three flavors: normal, no labels, only labels.
+* [Toner](https://github.com/citytracking/toner/) - Transitions between Natural Earth and OSM data in a high-contrast B+W (black and white) map tiles. They are perfect for data mashups and exploring river meanders and coastal zones. Available in three flavors: normal, no labels, only labels.
 
 * [OSM Solar](https://github.com/migurski/OSM-Solar) - Designed for limited storage applications that require extensive areas of pre-rendered maps.
 
