@@ -6,6 +6,6 @@ Kenneth Field, Research Cartographer, and Damien Demaj, Online Cartographic Prod
 
 ![checklist](https://github.com/nvkelso/geo-how-to/raw/master/images/Checklist_Fig4.png)
 
-From Alberto Cairo: 
+From Alberto Cairo [1](https://twitter.com/albertocairo/status/202545077288046594): 
 
 In times of infographics madness, let's remember Dieter Rams' principles of good design: http://t.co/NlYWTJqL and http://t.co/K6bhKlNd
