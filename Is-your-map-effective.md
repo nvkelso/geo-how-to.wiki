@@ -5,3 +5,7 @@ Kenneth Field, Research Cartographer, and Damien Demaj, Online Cartographic Prod
 [Read their checklist (pdf) »](https://github.com/nvkelso/geo-how-to/raw/master/assets/MapEvaluationGuidelines.pdf)
 
 ![checklist](https://github.com/nvkelso/geo-how-to/raw/master/images/Checklist_Fig4.png)
+
+From Alberto Cairo: 
+
+In times of infographics madness, let's remember Dieter Rams' principles of good design: http://t.co/NlYWTJqL and http://t.co/K6bhKlNd
