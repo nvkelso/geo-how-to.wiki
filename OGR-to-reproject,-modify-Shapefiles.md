@@ -84,4 +84,4 @@ Has got to be the worst documented API ever.
 
 ChrisG at USU.edu has a good [tutorial](http://www.gis.usu.edu/~chrisg/python/2009/)
 
-Want the power of OGR in Python, try this other tools: [Fiona](http://github.com/Toblerity/Fiona) from @sgillies wrapping OGR and the awesome [shapely](http://github.com/sgillies/shapely)
+Want the power of OGR in Python? Try this other tools: [Fiona](http://github.com/Toblerity/Fiona) from @sgillies wrapping OGR and the awesome [shapely](http://github.com/sgillies/shapely).
