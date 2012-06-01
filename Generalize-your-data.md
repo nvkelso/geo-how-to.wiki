@@ -1,5 +1,7 @@
 **Overview**
 
+Mike Bostock has a great demo showing this visually: http://bost.ocks.org/mike/simplify/
+
 ![ScaleMaster Diagram](https://github.com/nvkelso/geo-how-to/raw/master/images/scalemaster_building_simplify.png)
 
 * [Scale Master](http://www.personal.psu.edu/cab38/ScaleMaster/) - [Interactive tool](http://www.personal.psu.edu/mzs114/ScaleMaster/ScaleMasterv0.html) (Flash) and papers from Cindy Brewer at Penn state on what to include on your map, when.
