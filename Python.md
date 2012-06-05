@@ -1,6 +1,6 @@
 Very simple stuff here only.
 
-[PEP 8](http://www.python.org/dev/peps/pep-0008/) General formatting and structure guidelines.
+[PEP 8](http://www.python.org/dev/peps/pep-0008/) - General formatting and structure guidelines.
 
 ## Docs
 
