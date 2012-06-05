@@ -1,5 +1,7 @@
 Very simple stuff here only.
 
+[PEP 8](http://www.python.org/dev/peps/pep-0008/) General formatting and structure guidelines.
+
 ## Docs
 
 Using a poorly documented library? Use the built in pydoc program by typing on the command line:
@@ -57,4 +59,3 @@ http://www.saltycrane.com/blog/2008/01/how-to-use-args-and-kwargs-in-python/
 ## Using dicts to track and index counters
 
 http://stackoverflow.com/questions/473099/python-how-to-check-if-a-given-index-in-a-dict-exists-yet
-
