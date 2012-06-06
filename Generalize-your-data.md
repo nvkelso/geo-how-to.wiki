@@ -40,3 +40,11 @@ The generalization tools available in Adobe Illustrator have both strengths and 
 5. Use Object/Path/Add Anchor Points (or the pen tool) to add intermediate points on straight lines.
 6. Use Live Trace to convert raster area data to vector shapes. Start with the technical drawing preset and then experiment with the various options. The urban areas found in Natural Earth were converted from raster land cover data in this manner. Live Trace is the only generalization tool in Adobe Illustrator that aggregates small polygons as coalesced, larger polygons.
 7. The Pathfinder Add to Shape Area and Divide tools are helpful for creating polygons from their constituent bounding lines. The Outline tool is useful for going in the opposite direction to break polygons apart. The Live Paint Bucket in the tool bar offers a quick way to create polygons from lines.
+
+#Densify your linework
+
+When you're map is in Robinson or some other NOT in a cylindrical (Geographic and web Mercator are both cylindrical) projection, you may want to add intermediate points so your long straight-aways curve.
+
+_Note: Uses the units of your data store, here 0.5 degrees assuming Geographic._
+
+`ogr2ogr -segmentize 0.5 <out_file> <in_file>`
