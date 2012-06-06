@@ -1,4 +1,4 @@
-**Overview**
+##Overview
 
 Mike Bostock has a great demo showing this visually: http://bost.ocks.org/mike/simplify/
 
@@ -6,17 +6,17 @@ Mike Bostock has a great demo showing this visually: http://bost.ocks.org/mike/s
 
 * [Scale Master](http://www.personal.psu.edu/cab38/ScaleMaster/) - [Interactive tool](http://www.personal.psu.edu/mzs114/ScaleMaster/ScaleMasterv0.html) (Flash) and papers from Cindy Brewer at Penn state on what to include on your map, when.
 
-**Generalization Tools**
+#Generalization Tools
 
 * [MapShaper.org](http://www.mapshaper.org) allows you to upload Shapefiles up to 16MB and generalize them interactively. Besides Douglas-Peucker, it offers Visvalingam-Whyatt, and a **custom Visvalingam-Whyatt algorithm** for extra smoothing. You then download your generalized Shapefile. The site is buggy and seems to work best with a Windows PC and Firefox browser.
 
 * [Bloch](https://github.com/migurski/bloch) - Pyhthon tool for simplifying linework in polygonal geographic datasources. Inspired by MapShaper.org, Bloch can load OGR-compatible data sources and simplify the linework while preserving topology. The simplify() method accepts tolerances in map units, so simplification can be performed by known amounts with predictable outcomes.
 
-**Inkscape**
+##Inkscape
 
 [Inkscape](http://inkscape.org) is an OS app for vector graphics, particularly nice for SVG. Apparently it can generalize SHP files? 
 
-**Generalization in Adobe Illustrator**
+##Generalization in Adobe Illustrator
 
 > No standard method exists for generalizing vectors to give them the right amount of detail and look needed. Depending on the type of data and the quality, you will need to experiment with the techniques below to achieve the desired result. In some cases you may have to resort to manual digitizing—we had to manually digitize the fjord coasts of Alaska, Chile, and Norway for the 1:50m Natural Earth coastline. Creating the highest quality map data as efficiently as possible by whatever means trumps all other considerations.
 The generalization tools available in Adobe Illustrator have both strengths and weaknesses:
@@ -31,7 +31,7 @@ The generalization tools available in Adobe Illustrator have both strengths and 
 
 * [Remove Redundant Points](http://kelsocartography.com/blog/?p=2205) - [download](https://github.com/nvkelso/jim-heck-pinball-scripts) (freeware script) – Useful for simplifying certain types of busy geographic lines. Creates Béziers in need of straightening.
 
-**Production Tips**
+##Production Tips
 
 1. Use existing Natural Earth vectors as a reference for generalizing and smoothing your data at 10, 50, and 110 million-scales.
 2. Vary generalization (with restraint) depending on geographic size and complexity. For example, Hawaii requires less generalization than Greenland.
