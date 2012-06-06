@@ -80,6 +80,12 @@ Exclude high or low extreme values:
 
 `SELECT * from polylayer WHERE prop_value > 220000.0 ORDER BY prop_value DESC`
 
+Densify your linework:
+
+_Note: Uses the units of your data store, here 0.5 degrees assuming Geographic._
+
+`ogr2ogr -segmentize 0.5 <out_file> <in_file>`
+
 ## OGR in Python
 
 Has got to be the worst documented API ever.
