@@ -1,8 +1,10 @@
 Implementing a map design:
 
+* Basic color choices are made in Photoshop, using a layered file.
 * Turn the design into computer syntax with a design markup language like Cascadenik or Carto.
 * Link the design up with the data thru uses of .class and #id on the layers.
-* Render previews using Mapnik
+* Map preview rendering is performed by Mapnik.
+* Final tile renders (covered elsewhere)
 
 ## Thematic Carto Tools 
 
