@@ -1,6 +1,11 @@
-Once you're done designing your map, they are rendered with [Mapnik](http://github.com/nvkelso/geo-how-to/wiki/Mapnik) and [TileStache](http://github.com/nvkelso/geo-how-to/wiki/TileStache). You'll have 10s of thousands of tiny image files, hundreds and thousands of megabytes in size. 
+**Tools for Rendering:**
 
-You'll need to [publish these](https://github.com/nvkelso/geo-how-to/wiki/Hosting%20tiles) to a public server or host them with a service.
+* [Mapnik](http://github.com/nvkelso/geo-how-to/wiki/Mapnik) performs final map rendering.
+* [TileStache](http://github.com/nvkelso/geo-how-to/wiki/TileStache) cutting maps renders into tiles and saving those tiles. The tiles are named in the standard TMS convention, making them interoperable with most online web mapping APIs and applications.
+
+You'll have 10s of thousands of tiny image files, hundreds and thousands of megabytes in size. 
+
+* [Publishing tiles](https://github.com/nvkelso/geo-how-to/wiki/Hosting%20tiles) to a public server or host them with a service.
 
 ###Tools
 
