@@ -1,3 +1,12 @@
+Overview:
+
+* Basic color choices are made in Photoshop, using a layered file.
+* Stylesheets that determine map appearance including road colors and widths and text style are written in Cascadenik.
+* Map preview rendering is performed by Mapnik.
+* Final tile renders
+
+***
+
 To generate a full set of GeoJSON from a shapefile we'd use OGR2OGR with a command:
 
 `ogr2ogr -f "GeoJSON" /tmp/world.geojson /tmp/world_borders.shp world_borders`
