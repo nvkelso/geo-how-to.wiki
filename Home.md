@@ -26,13 +26,13 @@ _Looking for an overview of OSM instead? Check out the [Switch2osm](http://switc
 
 * [Map Styling](https://github.com/nvkelso/geo-how-to/wiki/Map-Styling-in-cascadenik,-carto) - Color your map features using cascadenik or carto since raw Mapnik XML is hellish.
 
-* [Map Labels](https://github.com/nvkelso/geo-how-to/wiki/Labels) - Tips for labeling features. 
-
-* [Style Hub](https://github.com/nvkelso/geo-how-to/wiki/Style-Hub) - Pre-baked stylesheets and icons for drawing OSM and Natural Earth data.
-
 * [Rendering map tiles](https://github.com/nvkelso/geo-how-to/wiki/Rendering-map-tiles) - Once you're done designing your map, you'll need to render 10s of thousands of tiny image files, hundreds and thousands of megabytes in size.
 
 * [Hosting Tiles](https://github.com/nvkelso/geo-how-to/wiki/Hosting tiles) - Publish your tiles so others can see them. Amazon S3, EC2, CloudFront, your own server, MapBox.com, etc.
+
+* [Map Labels](https://github.com/nvkelso/geo-how-to/wiki/Labels) - Tips for labeling features. 
+
+* [Style Hub](https://github.com/nvkelso/geo-how-to/wiki/Style-Hub) - Pre-baked stylesheets and icons for drawing OSM and Natural Earth data.
 
 * [Adding interactivity](https://github.com/nvkelso/geo-how-to/wiki/Adding interactivity) - UTF-8 grids + hybrid tile vector maps
 
