@@ -17,6 +17,11 @@ Example:
 
 `19.1 meters = 20037508 * 2 / 2^(8 + 13)`
 
+Code:
+
+    def zoom_threshold(zoom):
+        return meter_to_mapunit(20037508.0 * 2 / (2**(9 + zoom)))
+
 1:2,000,000 to about 1:250,000 are SMALL-scale maps. Items on these maps appear small (e.g. a county on a 1:2,000,000 map is much smaller than on a 1:100,000 map).
 
 1:24,000 on towards 1:9,600 are LARGE-scale maps. Items on these maps appear larger. 1:100,000 are
