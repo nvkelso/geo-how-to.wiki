@@ -1,6 +1,6 @@
 **Tools for Rendering:**
 
-* [Mapnik](http://github.com/nvkelso/geo-how-to/wiki/Mapnik) performs final map rendering.
+* [Mapnik](http://github.com/nvkelso/geo-how-to/wiki/Mapnik) performs final map rendering (as well as design previews).
 * [TileStache](http://github.com/nvkelso/geo-how-to/wiki/TileStache) cutting maps renders into tiles and saving those tiles. The tiles are named in the standard TMS convention, making them interoperable with most online web mapping APIs and applications.
 
 You'll have 10s of thousands of tiny image files, hundreds and thousands of megabytes in size. 
