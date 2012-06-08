@@ -1,4 +1,4 @@
-[Mapnik](http://mapnik.org/) powers most of the web maps you encounter day to day. Mapnik is a Free Toolkit for developing mapping applications. Above all Mapnik is about making beautiful maps. It is easily extensible and suitable for both desktop and web development.
+[Mapnik](http://mapnik.org/) powers most of the web maps you encounter day to day. Mapnik is a free server-side rendering tool that combines data from the sources above with display rules to generate bitmap graphics of maps. It can draw lines, fill shapes, and place text. Above all Mapnik is about making beautiful maps. It is easily extensible and suitable for both desktop and web development.
 
 [Mike's Mapnik 2.0 install guide »](https://github.com/migurski/Tile-Drawer/blob/config/mapnik2.sh)
 
