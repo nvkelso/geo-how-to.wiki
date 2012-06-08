@@ -1,0 +1,1 @@
+Set of utilities for processing classified TIF images and colorizing techniques to indicate type (or presence) of vegetation and land use.
