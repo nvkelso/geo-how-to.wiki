@@ -1,4 +1,6 @@
-[Dymo](https://github.com/migurski/Dymo/) resolves positions for densely-packed point labels, and results in layouts make your maps look like they’ve been touched by a cartographer. “Maplex quality labeling for point features” via simulated annealing.
+[Dymo](https://github.com/migurski/Dymo/) determines optimal placement for densely-packed city name labels, and results in layouts make your maps look like they’ve been touched by a cartographer. “Maplex quality labeling for point features” via simulated annealing. 
+
+It's an expensive, whole-world process that combines font choices, name precedence and placement hints. It can take many days to place labels for the whole world, though for limited runs of a few hundred labels for a small map takes just minutes.
 
 * Label placements can be used in Mapnik or QGIS or ArcMap or MaPublisher or...
 * Order your SHP by population descending for cities! (--font-ﬁeld ﬂag)
