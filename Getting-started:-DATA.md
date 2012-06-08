@@ -2,7 +2,7 @@
 
 * [Setup your PostGIS database](https://github.com/nvkelso/geo-how-to/wiki/Import-OSM-into-PostGIS)
 
-Sources of Data:
+**Sources of Data:**
 
 * Detailed neighborhood streets, highways, rail, paths, and points-of-interest (POI) data comes from OpenStreetMap.
 * General world and regional scale map data such as countries or states comes from Natural Earth.
