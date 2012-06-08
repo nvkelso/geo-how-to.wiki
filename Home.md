@@ -6,6 +6,7 @@ Presentation cartography and basic inventory mapping is the focus here. Spatial 
 
 _Looking for an overview of OSM instead? Check out the [Switch2osm](http://switch2osm.org/) site._
 
+
 ## Getting started
 
 * [Software](https://github.com/nvkelso/geo-how-to/wiki/Getting-started:-SOFTWARE) - Install critical software and links to tutorials.
@@ -22,6 +23,7 @@ _Looking for an overview of OSM instead? Check out the [Switch2osm](http://switc
 
 * [When tiles aren't enough](https://github.com/nvkelso/geo-how-to/wiki/Print-and-big-map-images) - Use your web map stylesheet to render larger raster images and export to PDF, EPS, and SVG.
 
+
 ## Mapping
 
 ### Workflow:
@@ -31,6 +33,7 @@ _Looking for an overview of OSM instead? Check out the [Switch2osm](http://switc
 * [Rendering map tiles](https://github.com/nvkelso/geo-how-to/wiki/Rendering-map-tiles) - Once you're done designing your map, you'll need to render 10s of thousands of tiny image files, hundreds and thousands of megabytes in size.
 
 * [Hosting Tiles](https://github.com/nvkelso/geo-how-to/wiki/Hosting tiles) - Publish your tiles so others can see them. Amazon S3, EC2, CloudFront, your own server, MapBox.com, etc.
+
 
 ### Upping your game:
 
@@ -43,6 +46,11 @@ _Looking for an overview of OSM instead? Check out the [Switch2osm](http://switc
 * [Is your map effective?](https://github.com/nvkelso/geo-how-to/wiki/Is your map effective) - Take a critical look at your work, evaluate it with a consistent rubric, and ask, "Is my map great?"
 
 * [Viewing map tiles in desktop GIS apps](https://github.com/nvkelso/geo-how-to/wiki/Viewing map tiles in desktop GIS apps) - For QGIS, ArcGIS, and Manifold.
+
+* [Map scales/zooms, coordinate systems](https://github.com/nvkelso/geo-how-to/wiki/Map-scales---zooms) - Web maps have 20 preset scales, learn these “zoom” levels and their natural scale equivelents.
+
+* [Generalize your data](https://github.com/nvkelso/geo-how-to/wiki/Generalize your data) - Seriously. Your maps will look better and load faster.
+
 
 ### Tools of the trade:
 
@@ -66,10 +74,6 @@ _Looking for an overview of OSM instead? Check out the [Switch2osm](http://switc
 
 * [Shapely](https://github.com/nvkelso/geo-how-to/wiki/Shapely) - Python library for geometric objects, predicates, and operations without requiring PostGIS.
 
-* [Map scales/zooms, coordinate systems](https://github.com/nvkelso/geo-how-to/wiki/Map-scales---zooms) - Web maps have 20 preset scales, learn these “zoom” levels and their natural scale equivelents.
-
-* [Generalize your data](https://github.com/nvkelso/geo-how-to/wiki/Generalize your data) - Seriously. Your maps will look better and load faster.
-
 * [Shaded relief](https://github.com/nvkelso/geo-how-to/wiki/Shaded relief) - set of utilities for processing DEM (digital elevation models, digital terrain models) and shading that to indicate the shape of mountains and other relief features. 
 
 * [Land cover](https://github.com/nvkelso/geo-how-to/wiki/Land cover) - set of utilities for processing classified TIF images and colorizing techniques to indicate type (or presence) of vegetation and land use.
@@ -83,6 +87,7 @@ _Looking for an overview of OSM instead? Check out the [Switch2osm](http://switc
 * [MaPublisher](https://github.com/nvkelso/geo-how-to/wiki/MaPublisher) - Make maps in Adobe Illustrator.
 
 * [OpenStreetMap](https://github.com/nvkelso/geo-how-to/wiki/OpenStreetMap) - aka OSM. How to import it and explore the tag universe.
+
 
 ## Unix command line
 
@@ -107,6 +112,7 @@ _Looking for an overview of OSM instead? Check out the [Switch2osm](http://switc
 * [Git aka Github](https://github.com/nvkelso/geo-how-to/wiki/Github)
 
 * [SVN aka Subversion](https://github.com/nvkelso/geo-how-to/wiki/SVN-aka-Subversion)
+
 
 ## Other
 
