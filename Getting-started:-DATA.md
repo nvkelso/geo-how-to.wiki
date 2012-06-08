@@ -2,6 +2,18 @@
 
 * [Setup your PostGIS database](https://github.com/nvkelso/geo-how-to/wiki/Import-OSM-into-PostGIS)
 
+Sources of Data:
+
+* Detailed neighborhood streets, highways, rail, paths, and points-of-interest (POI) data comes from OpenStreetMap.
+* General world and regional scale map data such as countries or states comes from Natural Earth.
+* Detailed place names come from GeoNames, which collate them from a variety of sources. USGS and US Census are also good sources.
+* Digital elevation, landcover and similar data comes from US Geological Survey.
+* US statistical divisions like metro areas or counties come from US Census.
+
+The first three are global in scope, the last two are mostly US-only, alternatives exist on a per-country basis.
+
+Often data is pre-process to prepare it for rendering. Sometimes to make it look a certain way, other times to make it run faster.
+
 ## Open Street Map 
 
 **Extractotron**
