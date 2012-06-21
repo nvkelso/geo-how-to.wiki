@@ -42,6 +42,8 @@ http://stackoverflow.com/questions/279237/python-import-a-module-from-a-folder
 
 http://stackoverflow.com/questions/1225637/python-string-formatting
 
+http://docs.python.org/library/string.html#format-specification-mini-language
+
 ## Variable and function scope
 
 Python doesn't scope code to the local class automatically; you need to tell it to.
