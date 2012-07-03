@@ -105,6 +105,8 @@ _Looking for an overview of OSM instead? Check out the [Switch2osm](http://switc
 
 * [SSH keys](https://github.com/nvkelso/geo-how-to/wiki/SSH-keys)
 
+* [Shell scripts](https://github.com/nvkelso/geo-how-to/wiki/Shell-scripts)
+
 * [ZIP on the server](https://github.com/nvkelso/geo-how-to/wiki/ZIP-on-the-server)
 
 ## Project management:
