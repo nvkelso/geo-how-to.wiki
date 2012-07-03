@@ -61,3 +61,7 @@ http://www.saltycrane.com/blog/2008/01/how-to-use-args-and-kwargs-in-python/
 ## Using dicts to track and index counters
 
 http://stackoverflow.com/questions/473099/python-how-to-check-if-a-given-index-in-a-dict-exists-yet
+
+##Random
+
+* http://blog.cgarrard.com/2010/08/converting-dbf-to-csv-with-python.html
