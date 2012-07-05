@@ -130,6 +130,10 @@ Instead:
 
 `git remote set-url origin git@github.com:my_user_name/my_repo.git`
 
+**Tagging versions**
+
+http://learn.github.com/p/tagging.html
+
 ## Bridging from SVN to Git
 
 Loose connection:
