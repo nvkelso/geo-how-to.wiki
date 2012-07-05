@@ -132,12 +132,14 @@ Instead:
 
 ## Bridging from SVN to Git
 
+Loose connection:
+
     cd docroot/projectname/svn-git/
     git svn fetch
     git svn rebase 
     git update-server-info
 
-For those who prefer git over svn, there seems to be an easy solution. 
+###For those who prefer git over svn, there seems to be an easy solution. 
 
 To checkout:
 
