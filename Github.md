@@ -136,3 +136,17 @@ Instead:
     git svn fetch
     git svn rebase 
     git update-server-info
+
+For those who prefer git over svn, there seems to be an easy solution. 
+
+To checkout:
+    git svn svn+ssh://[yourusername]@studio.stamen.com/var/svn/[projectName]
+
+Commit as usual:
+    git commit -a -m '[message]'
+
+Push changes:
+    git svn dcommit
+
+Pull updates:
+    git svn rebase
