@@ -145,7 +145,7 @@ To checkout:
 
 Commit as usual:
 
-`git commit -a -m '[message]'`
+`git commit -m '[message]' -a`
 
 Push changes:
 
