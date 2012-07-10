@@ -16,17 +16,19 @@ Often data is pre-process to prepare it for rendering. Sometimes to make it look
 
 ## Open Street Map 
 
-**Extractotron**
+###Extractotron
 
 * Get OSM data extracts for big cities world wide in small chunks (mb instead of gb). Updated monthly.
 
 * [http://metro.teczno.com/](http://metro.teczno.com/)
 
-**OSM Planet**
+###OSM Planet
 
 * The big kahuna. You'll need a beefy machine. Updated daily.
 
 * For making detailed city maps from zooms 12 to 19+.
+
+###Importing OSM
 
 * [Osmosis](https://github.com/nvkelso/geo-how-to/wiki/Osmosis)
 
