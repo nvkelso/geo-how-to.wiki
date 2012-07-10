@@ -18,6 +18,7 @@ Where:
 
 `-d planet_osm` - which datatable space to store in PostGIS
 
+Read more at the [manual page »](http://wiki.openstreetmap.org/wiki/Osm2pgsql)
 
 #Gotcha's
 
