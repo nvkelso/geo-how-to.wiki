@@ -5,16 +5,21 @@
 Where:
 
 `osm2pgsql` - the command
+
 `-smucK` - the options: `s`lim, `m`ercator projection, `u`ft-8 text encoding, `c`reate a new table (remove old if present; use `a` to append instead), and `K`eep coastlines
+
 `new-york.osm.bz2` - the data file
+
 `-S default.style` - the style file with flag
+
 `-U osm` - which user to access PostGIS
+
 `-d planet_osm` - which datatable space to store in PostGIS
+
+This will create a series of tables in your PostGIS database that you can then access from Mapnik.
 
 #Gotcha's
 
 You'll need a -S `style file`, available from OSM's Trac:
 
 https://trac.openstreetmap.org/browser/applications/utils/export/osm2pgsql/default.style
-
-This will create a series of tables in your PostGIS database that you can then access from Mapnik.
