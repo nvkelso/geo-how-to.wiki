@@ -34,6 +34,8 @@ Often data is pre-process to prepare it for rendering. Sometimes to make it look
 
 * [osmfilter](https://github.com/nvkelso/geo-how-to/wiki/Osmfilter)
 
+* [osm2pgsql](https://github.com/nvkelso/geo-how-to/wiki/osm2pgsql)
+
 ##Natural Earth
 
 * [NaturalEarthData.com](http://naturalearthdata.com) - For making generalized world maps from zooms 0 to 8.
