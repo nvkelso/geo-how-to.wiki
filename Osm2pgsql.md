@@ -1,5 +1,7 @@
 #Usage:
 
+This will create a series of tables in your PostGIS database that you can then access from Mapnik.
+
     osm2pgsql -smucK new-york.osm.bz2  -S default.style -U osm -d planet_osm
 
 Where:
@@ -16,7 +18,6 @@ Where:
 
 `-d planet_osm` - which datatable space to store in PostGIS
 
-This will create a series of tables in your PostGIS database that you can then access from Mapnik.
 
 #Gotcha's
 
