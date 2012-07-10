@@ -93,3 +93,7 @@ Has got to be the worst documented API ever.
 ChrisG at USU.edu has a good [tutorial](http://www.gis.usu.edu/~chrisg/python/2009/)
 
 Want the power of OGR in Python? Try this other tools: [Fiona](http://github.com/Toblerity/Fiona) from @sgillies wrapping OGR and the awesome [shapely](http://github.com/sgillies/shapely).
+
+## Gotcha's
+
+Ogr2Ogr turns KML into Polyline MZ files instead of simple Polylines. In ArcMap, you'll need to convert it down to do topology and other analysis operations: http://forums.esri.com/Thread.asp?c=93&f=993&t=228662
