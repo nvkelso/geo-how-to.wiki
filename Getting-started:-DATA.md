@@ -30,11 +30,11 @@ Often data is pre-process to prepare it for rendering. Sometimes to make it look
 
 ###Importing OSM
 
-* [Osmosis](https://github.com/nvkelso/geo-how-to/wiki/Osmosis)
+* [Osmosis](https://github.com/nvkelso/geo-how-to/wiki/Osmosis) - Parsing and merging large Planet or other XML and binary OpenStreetMap data files.
 
-* [osmfilter](https://github.com/nvkelso/geo-how-to/wiki/Osmfilter)
+* [osmfilter](https://github.com/nvkelso/geo-how-to/wiki/Osmfilter) - Similar.
 
-* [osm2pgsql](https://github.com/nvkelso/geo-how-to/wiki/osm2pgsql)
+* [osm2pgsql](https://github.com/nvkelso/geo-how-to/wiki/osm2pgsql) - Get raw OSM files into PostGIS databases.
 
 ##Natural Earth
 
