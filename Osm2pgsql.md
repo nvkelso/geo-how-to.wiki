@@ -22,6 +22,7 @@ Read more at the [manual page »](http://wiki.openstreetmap.org/wiki/Osm2pgsql)
 
 #Gotcha's
 
-You'll need a -S `style file`, available from OSM's Trac:
+* You'll need a -S `style file`, available from OSM's Trac as [default.style](https://trac.openstreetmap.org/browser/applications/utils/export/osm2pgsql/default.style).
 
-https://trac.openstreetmap.org/browser/applications/utils/export/osm2pgsql/default.style
+* If you're using **High Road** for grouping OpenStreetMap streets by zoom using views, you'll need to drop the views before the osm2pgsql import and rebuild them after. [Read more »](https://github.com/nvkelso/HighRoad)
+
