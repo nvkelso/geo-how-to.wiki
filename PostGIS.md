@@ -336,3 +336,10 @@ Sometimes an additional index will make PostGIS much faster, besides the default
 You'd reference them in the Rollcall as follows:
 
     "(SELECT ('county:'||geoid) AS id, the_geom AS geometry, COALESCE(ltv, -9999) AS ltv FROM counties LEFT OUTER JOIN client_data ON client_data.uniquekey = counties.geoid) AS stuff": "4-8",
+
+##Dumping, Restoring databases
+
+_Useful for backing up or moving between machines._
+
+* [pgdump](http://www.postgresql.org/docs/8.1/static/app-pgdump.html)
+* [pgrestore](http://www.postgresql.org/docs/8.1/static/app-pgrestore.html)
