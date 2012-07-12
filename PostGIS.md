@@ -339,7 +339,12 @@ You'd reference them in the Rollcall as follows:
 
 ##Loading OSM data
 
+Example:
+
     osm2pgsql -smucK london.osm.bz2  -S default.style -U osm -d planet_osm
+
+[Read more »](https://github.com/nvkelso/geo-how-to/wiki/osm2pgsql)
+
 
 ##Dumping, Restoring databases
 
