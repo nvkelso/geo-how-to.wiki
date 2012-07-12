@@ -1,8 +1,8 @@
-**Before you begin:**
+##Before you begin
 
 * [Setup your PostGIS database](https://github.com/nvkelso/geo-how-to/wiki/Import-OSM-into-PostGIS)
 
-**Sources of Data:**
+###Sources of Data
 
 * Detailed neighborhood streets, highways, rail, paths, and points-of-interest (POI) data comes from OpenStreetMap.
 * General world and regional scale map data such as countries or states comes from Natural Earth.
@@ -13,6 +13,13 @@
 The first three are global in scope, the last two are mostly US-only, alternatives exist on a per-country basis.
 
 Often data is pre-process to prepare it for rendering. Sometimes to make it look a certain way, other times to make it run faster.
+
+###Considerations
+
+* Does your basemap need to reflect the latest edits? 
+* Do you cover a rapidly expanding urban area where the roads change all the time and you're users will notice? 
+* Will you re-render your basemap on a never, yearly, monthly, weekly, daily, frequency? 
+* World up to a certain zoom then just your local geography?
 
 ## Open Street Map 
 
@@ -53,10 +60,3 @@ Often data is pre-process to prepare it for rendering. Sometimes to make it look
 ##Other data
 
 * Often you can get GIS map data from your local or state government.
-
-##Considerations
-
-* Does your basemap need to reflect the latest edits? 
-* Do you cover a rapidly expanding urban area where the roads change all the time and you're users will notice? 
-* Will you re-render your basemap on a never, yearly, monthly, weekly, daily, frequency? 
-* World up to a certain zoom then just your local geography?
