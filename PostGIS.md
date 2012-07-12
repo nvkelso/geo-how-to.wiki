@@ -337,6 +337,10 @@ You'd reference them in the Rollcall as follows:
 
     "(SELECT ('county:'||geoid) AS id, the_geom AS geometry, COALESCE(ltv, -9999) AS ltv FROM counties LEFT OUTER JOIN client_data ON client_data.uniquekey = counties.geoid) AS stuff": "4-8",
 
+##Loading OSM data
+
+    osm2pgsql -smucK london.osm.bz2  -S default.style -U osm -d planet_osm
+
 ##Dumping, Restoring databases
 
 _Useful for backing up or moving between machines._
