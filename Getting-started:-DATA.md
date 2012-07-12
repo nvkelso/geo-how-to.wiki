@@ -36,7 +36,11 @@ Often data is pre-process to prepare it for rendering. Sometimes to make it look
 
 * [osm2pgsql](https://github.com/nvkelso/geo-how-to/wiki/osm2pgsql) - Get raw OSM files into PostGIS databases.
 
-* [High Road](https://github.com/nvkelso/HighRoad) - Add views into the data, grouping ways into large, medium, and small roads per zoom. Important to drop and then readd this on each OSM import.
+* [High Road](https://github.com/nvkelso/HighRoad) - Add views into the data, grouping ways into large, medium, and small roads per zoom. 
+
+### Gotcha's
+
+* [High Road](https://github.com/nvkelso/HighRoad) - Important to drop and then readd this on each OSM import. Details on the High Road page.
 
 ##Natural Earth
 
