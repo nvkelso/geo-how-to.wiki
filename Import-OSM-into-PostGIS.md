@@ -26,3 +26,7 @@ problem.
 * http://wiki.openstreetmap.org/wiki/Osm2pgsql/benchmarks
 
 * The last entry on the benchmark list shows that a recent planet file can be imported successfully on a machine with 16GB of RAM. Provided you add some more swap then it should complete successfully for you.
+
+##Code
+
+###Import OSM XML files
