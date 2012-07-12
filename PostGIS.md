@@ -1,3 +1,5 @@
+(See also: [Import OSM into PostGIS »](https://github.com/nvkelso/geo-how-to/wiki/Import-OSM-into-PostGIS)
+
 > _Setting up PostGIS always makes me want to hurt someone._ -- Aaron
 
 [See Aaron's tips here »](https://github.com/straup/postgis-tools)
