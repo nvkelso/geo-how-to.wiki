@@ -10,7 +10,7 @@
 
 Schuyler say - Do it once, then:
 
-`createdb -Ttemplate_postgis my_postgis_db`
+`createdb -T template_postgis my_new_postgis_db_name`
 
 Tips for [importing Natural Earth](https://github.com/straup/naturalearth-tools) data into PostGIS.
 
