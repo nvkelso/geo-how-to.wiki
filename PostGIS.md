@@ -351,4 +351,19 @@ Example:
 _Useful for backing up or moving between machines._
 
 * [pgdump](http://www.postgresql.org/docs/8.1/static/app-pgdump.html)
+
+    pg_dump -C -v -U osm toner > toner_dump.sql
+
+    -C = create new copy of DB on the other end (might not be a good idea since this is PostGIS
+    -v = verbose to track progress since these are big databases
+    -U = username
+    toner = database name
+    > = pipe result
+    toner_dump.sql = name of file to save the dump in
+
 * [pgrestore](http://www.postgresql.org/docs/8.1/static/app-pgrestore.html)
+
+    pg_restore -v -d toner -U osm toner_dump.sql
+
+    Optional:
+    -c = Clean (drop) database objects before recreating them.
