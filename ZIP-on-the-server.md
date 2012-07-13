@@ -15,3 +15,7 @@ Better zip on server
 `du -h out.zip`
 
 After, use Transmit to copy ZIP to local machine
+
+/4. Conversely, to expand the archive:
+
+`unzip out.zip`
