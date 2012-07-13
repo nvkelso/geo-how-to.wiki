@@ -23,10 +23,14 @@ Mapnik is the renderer for most open-source geo projects. But, raw Mapnik XML is
 
 * [Tools for translating between map style languages »](https://github.com/nvkelso/geo-how-to/wiki/Tools-for-translating-between-map-style-languages)
 
+###Installation
+
+* [Cascadenik](https://github.com/mapnik/Cascadenik/blob/master/INSTALL.md)
+
 ###Documentation
 
-* [Carto](http://mapbox.com/carto/) - [github](https://github.com/mapbox/carto)
-* [Cascadenik](https://github.com/mapnik/Cascadenik/wiki/Dictionary)
+* [Carto docs](http://mapbox.com/carto/) - [github](https://github.com/mapbox/carto)
+* [Cascadenik docs](https://github.com/mapnik/Cascadenik/wiki/Dictionary)
 
 ###Background
 
