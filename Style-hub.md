@@ -32,6 +32,8 @@ Between Mapnik, Cascadenik, and Carto, you have a few options for rendering OSM 
 
 * [Matt Amos's Map Icons](http://www.asklater.com/matt/wordpress/2008/11/27/icons-04/index.html) - 35 map icons. Transport, emergency, services, entertainment, and landmark.
 
+* [Symbola Font Symbols](http://zhm.github.com/symbola/) - This font allows you to manage symbology in the datasource and helps reduce duplication in your carto/mapnik stylesheet. Using a font for the icons also lets you easily apply all of the standard Mapnik text effects like text-fill to change the icon color in TileMill. The is a font made from public domain SVG's including: MapBox Maki, AIGA, and National Park Service icon sets.
+
 ##Icons (must credit)
 
 * [Map Icon Collection](http://mapicons.nicolasmollet.com/about/about-project/) - a set of more than 700 free icons to use as placemarks for your POI (Point of Interests) locations on your maps.
