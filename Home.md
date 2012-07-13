@@ -53,6 +53,7 @@ _MapBox's TileMill site has some great general open source [mapping guides](http
 
 * [Generalize your data](https://github.com/nvkelso/geo-how-to/wiki/Generalize your data) - Seriously. Your maps will look better and load faster.
 
+* [Map Projections](https://github.com/nvkelso/geo-how-to/wiki/Map projections) - Using custom projections with TileCache, Mapnik and Leaflet.
 
 ### Tools of the trade:
 
