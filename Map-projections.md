@@ -1,1 +1,1 @@
-* Using custom projections with TileCache, Mapnik and Leaflet - goo.gl/nCsQn - @LeafletJS mapnik opendata cartography geomatikk
+* Using custom projections with TileCache, Mapnik and Leaflet - [goo.gl/nCsQn](http://goo.gl/nCsQn) - @LeafletJS mapnik opendata cartography geomatikk
