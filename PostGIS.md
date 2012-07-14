@@ -377,12 +377,12 @@ http://www.psoft.net/HSdocumentation/sysadmin/pgsql_restart.html
 
 Start PostgreSQL server:
 
-    /etc/rc.d/init.d/postgresql start
+    /etc/init.d/postgresql start
 
 Stop PostgreSQL:
 
-    /etc/rc.d/init.d/postgresql stop
+    /etc/init.d/postgresql stop
 
 Restart PostgreSQL:
 
-    /etc/rc.d/init.d/postgresql restart
+    /etc/init.d/postgresql restart
