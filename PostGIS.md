@@ -364,3 +364,9 @@ _Useful for backing up or moving between machines._
 * [pgrestore](http://www.postgresql.org/docs/8.1/static/app-pgrestore.html)
 
 `psql -d toner -U osm < toner_dump.sql`
+
+#Changing the post Postgres is listening to:
+
+http://stackoverflow.com/questions/9354122/how-to-install-postgresql-9-1-on-osx-lion
+
+    sudo pico /etc/postgresql/8.4/main/postgresql.conf
