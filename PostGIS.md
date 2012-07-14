@@ -376,8 +376,10 @@ http://stackoverflow.com/questions/9354122/how-to-install-postgresql-9-1-on-osx-
 http://www.psoft.net/HSdocumentation/sysadmin/pgsql_restart.html
 
 Start PostgreSQL server:
-# /etc/rc.d/init.d/postgresql start
+    /etc/rc.d/init.d/postgresql start
+
 Stop PostgreSQL:
-# /etc/rc.d/init.d/postgresql stop
+    /etc/rc.d/init.d/postgresql stop
+
 Restart PostgreSQL:
-# /etc/rc.d/init.d/postgresql restart
+    /etc/rc.d/init.d/postgresql restart
