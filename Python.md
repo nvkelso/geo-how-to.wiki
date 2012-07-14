@@ -2,6 +2,9 @@ Very simple stuff here only.
 
 [PEP 8](http://www.python.org/dev/peps/pep-0008/) - General formatting and structure guidelines.
 
+* Working with matrix math for doing geostats or image processing? Install [SciPy »](
+* http://pythonadventures.wordpress.com/2011/11/09/install-numpy-and-scipy-on-ubuntu/).
+
 ## Docs
 
 Using a poorly documented library? Use the built in pydoc program by typing on the command line:
