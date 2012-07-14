@@ -386,3 +386,7 @@ Stop PostgreSQL:
 Restart PostgreSQL:
 
     /etc/init.d/postgresql restart
+
+#Make sure Postgres is on the 5432 port and has the right access permissions:
+
+* http://www.cyberciti.biz/faq/psql-fatal-ident-authentication-failed-for-user/
