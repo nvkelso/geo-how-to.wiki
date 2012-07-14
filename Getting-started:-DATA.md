@@ -35,6 +35,8 @@ Often data is pre-process to prepare it for rendering. Sometimes to make it look
 
 * For making detailed city maps from zooms 12 to 19+.
 
+* [Download OSM Planet »](http://wiki.openstreetmap.org/wiki/Planet.osm#Downloading)
+
 ###Importing OSM
 
 * [Osmosis](https://github.com/nvkelso/geo-how-to/wiki/Osmosis) - Parsing and merging large Planet or other XML and binary OpenStreetMap data files.
