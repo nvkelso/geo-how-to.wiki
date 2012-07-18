@@ -42,6 +42,8 @@ Between Mapnik, Cascadenik, and Carto, you have a few options for rendering OSM 
 
 * [Noun Project](http://thenounproject.com/) - 
 
+* [IAN Symbol Library](http://ian.umces.edu/symbols/) - The IAN symbol libraries currently contain 2604 custom made vector symbols designed specifically for enhancing science communication products with diagrammatic representations of complex processes.
+
 ##Tips for designing icons (from The Noun Project)
 
 For small icons (ideally 10px x 10px to 32px x 32px):
