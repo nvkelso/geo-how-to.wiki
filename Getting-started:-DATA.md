@@ -37,6 +37,8 @@ Often data is pre-process to prepare it for rendering. Sometimes to make it look
 
 * [Download OSM Planet »](http://wiki.openstreetmap.org/wiki/Planet.osm#Downloading)
 
+* Note: OSM redaction started in July 2012. Once it is complete, OSM will be ready to distribute data under the ODbL and they’ll advise of that with a separate announcement. The final pre-redaction dataset available under CC-BY-SA has now been generated at [http://planet.openstreetmap.org/planet-120704.osm.bz2](http://planet.openstreetmap.org/planet-120704.osm.bz2).
+
 ###Importing OSM
 
 * [Osmosis](https://github.com/nvkelso/geo-how-to/wiki/Osmosis) - Parsing and merging large Planet or other XML and binary OpenStreetMap data files.
