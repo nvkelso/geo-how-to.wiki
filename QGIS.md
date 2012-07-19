@@ -1,5 +1,7 @@
 The open source alternative to ArcMap, but not as industrial strength. It's a GUI for composing maps and doing simple analysis.
 
+[General tutorials »](http://qgis.spatialthoughts.com/)
+
 **How to:**
 
 * **Relative paths to layers:** QGIS: File > Project Properties > General > Save Paths > Relative. Check.
