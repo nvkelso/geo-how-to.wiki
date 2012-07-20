@@ -145,18 +145,24 @@ Loose connection:
 
 ###For those who prefer git over svn, there seems to be an easy solution. 
 
-To checkout:
+1. `mkdir {projectname}`    # this is the directory where you will keep your git checkout
+2. `cd {projectname}`
+3. `git init`   # initialize a fresh new git repository there
+4. `git svn init --stdlayout svn+ssh://[yourusername]@sub.domain.com/var/svn/projectname` # connect it to SVN server
+5. `git svn fetch` # fetch data from SVN and...
+6. `git svn rebase` # apply it to the local repository
 
-`git svn svn+ssh://[yourusername]@sub.server.com/var/svn/[projectName]`
+Commit as usual during the project:
 
-Commit as usual:
+7. `git commit -m '[message]' -a`
 
-`git commit -m '[message]' -a`
+When you've made a local change, it's one step:
 
-Push changes:
+8. `git svn dcommit` # push your local changes to SVN
 
-`git svn dcommit`
+To get someone else's changes:
 
-Pull updates:
+9. `git svn fetch`
+10. `git svn rebase`
 
-`git svn rebase`
+Now the everything should be back in sync. 
