@@ -86,6 +86,14 @@ _Note: Uses the units of your data store, here 0.5 degrees assuming Geographic._
 
 `ogr2ogr -segmentize 0.5 <out_file> <in_file>`
 
+Clipping linework with a shape:
+
+`ogr2ogr -clipsrc clipping_polygon.shp output.shp input.shp`
+
+Clipping linework with a boundingbox:
+
+`tk tk tk`
+
 ## OGR in Python
 
 Has got to be the worst documented API ever.
