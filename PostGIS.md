@@ -297,7 +297,7 @@ Now, you should able to login using following command:
 
     psql -d myDb -U username -W
 
-If your PostGres user is borked, edit:
+###If your PostGres user is borked, edit:
 
     sudo pico /etc/postgresql/8.4/main/postgresql.conf
     
