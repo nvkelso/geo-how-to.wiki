@@ -43,3 +43,7 @@
 **Less is more**
 
 * http://en.wikipedia.org/wiki/Less_(Unix)
+
+**Auto-complete in Bash sheell**
+
+* http://embraceubuntu.com/2006/01/28/turn-on-bash-smart-completion/
