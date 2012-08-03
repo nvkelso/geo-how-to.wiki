@@ -2,15 +2,17 @@
 
 > _Setting up PostGIS always makes me want to hurt someone._ -- Aaron
 
-[See Aaron's tips here »](https://github.com/straup/postgis-tools)
-
 [See Dane's tips here »](http://dbsgeo.com/foss4g2010/html/configuring.html#config-linux-mac)
 
-[See Tokumine's tips here »](http://www.tokumine.com/2009/06/01/install-django-geodjango-postgresql-postgis-on-osx-leopard/)
-
-Schuyler say - Do it once, then:
+Schuyler say - Follow Dane's setup once, then:
 
 `createdb -T template_postgis my_new_postgis_db_name`
+
+These are less helpful:
+
+[See Aaron's tips here »](https://github.com/straup/postgis-tools)
+
+[See Tokumine's tips here »](http://www.tokumine.com/2009/06/01/install-django-geodjango-postgresql-postgis-on-osx-leopard/)
 
 Tips for [importing Natural Earth](https://github.com/straup/naturalearth-tools) data into PostGIS.
 
