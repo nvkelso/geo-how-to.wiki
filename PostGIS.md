@@ -15,6 +15,8 @@ _Schuyler says: Follow Dane's setup below once, then:_
 
 _From Dane. Assumes Linux and Mac OS X, for Windows see SOURCE link below._
 
+_Instructions: Run all these on the command line, even the ones that don't look like commands. Copy, paste is your friend._
+
 1. First, become the postgres user:
 
 	    sudo su - postgres
@@ -22,9 +24,8 @@ _From Dane. Assumes Linux and Mac OS X, for Windows see SOURCE link below._
 2.  Then allow yourself to connect to postgres:
 
 	    # allow your unix user to connect to postgres
-	    createuser osm # or your username
-	    # prompt: "Shall the new role be a superuser? (y/n)"
-	    y
+	    createuser osm                                              # or your project specific username
+	    # prompt: "Shall the new role be a superuser? (y/n)" y
    
 3. Then create the template_postgis:
 
@@ -61,13 +62,6 @@ SOURCE: [Dane's tips, plus Windows »](http://dbsgeo.com/foss4g2010/html/configu
 
 Other sources, less helpful, only for debugging: [Aaron's tips here »](https://github.com/straup/postgis-tools) also [Tokumine's tips »](http://www.tokumine.com/2009/06/01/install-django-geodjango-postgresql-postgis-on-osx-leopard/)
 
-###Troubleshooting PostGIS databases
-
-If you have a stubborn template_postgis database, [tips on removing »](http://blog.kimiensoftware.com/2011/03/postgresql-dropping-a-template-database-47)
-
-If you can't launch `psql` from the command line, make sure it's in your path: 
-
-	    export PATH=/usr/local/pgsql/bin/:$PATH
     
 #Example workflow
 
@@ -261,6 +255,11 @@ You'd reference them in the Rollcall as follows:
 
 #Troubleshooting
 
+###Adding psql to your path:
+
+If you can't launch `psql` from the command line, make sure it's in your path: 
+
+	    export PATH=/usr/local/pgsql/bin/:$PATH
 
 ###Changing the port Postgres is listening to and the access permissions:
 
@@ -326,3 +325,7 @@ Restart PostgreSQL:
     /etc/init.d/postgresql restart
     
 [Read more »](http://www.psoft.net/HSdocumentation/sysadmin/pgsql_restart.html)
+
+###Stubborn tempalte_postgis databases
+
+If you have a stubborn template_postgis database, [tips on removing »](http://blog.kimiensoftware.com/2011/03/postgresql-dropping-a-template-database-47)
