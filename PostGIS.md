@@ -4,72 +4,114 @@
 
 To initially set up PostGIS we need to create a database called: `template_postgis`. After creating this template, all new databases that need spatial support can be cloned from this one. This one database will add support for special GIS functions as well as CRS coordinate reference systems for supporting a wide range of map projections. Reusing it as a template for each project will get you up to speed faster.
 
-##Linux and Mac OS X
-First, become the postgres user:
+##To create new PostGIS databases:
 
-    sudo su - postgres
+_Schuyler says: Follow Dane's setup below once, then:_
 
-Then allow yourself to connect to postgres:
+    createdb -T template_postgis my_new_postgis_db_name
 
-    # allow your unix user to connect to postgres
-    createuser osm # or your username
-    # prompt: "Shall the new role be a superuser? (y/n)"
-    y
+
+##Initial PostGIS template setup 
+
+_From Dane. Assumes Linux and Mac OS X, for Windows see SOURCE link below._
+
+1. First, become the postgres user:
+
+	    sudo su - postgres
+
+2.  Then allow yourself to connect to postgres:
+
+	    # allow your unix user to connect to postgres
+	    createuser osm # or your username
+	    # prompt: "Shall the new role be a superuser? (y/n)"
+	    y
    
-Then create the template_postgis:
+3. Then create the template_postgis:
 
-    # For PostGIS 1.5:
-    POSTGIS_SQL_PATH=`pg_config --sharedir`/contrib/postgis-1.5
-    
-    # For PostGIS 1.4:
-    POSTGIS_SQL_PATH=`pg_config --sharedir`/contrib/
-    
-    # Creating the template spatial database.
-    createdb -E UTF8 template_postgis
-    createlang -d template_postgis plpgsql # Adding PLPGSQL language support.
-    
-    # Allows non-superusers the ability to create from this template
-    psql -q -d postgres -c "UPDATE pg_database SET datistemplate='true' WHERE datname='template_postgis';"
-    
-    # Loading the PostGIS SQL routines
-    psql -q -d template_postgis -f $POSTGIS_SQL_PATH/postgis.sql
-    psql -q -d template_postgis -f $POSTGIS_SQL_PATH/spatial_ref_sys.sql
-    
-    # Enabling users to alter spatial tables.
-    psql -d template_postgis -c "GRANT ALL ON geometry_columns TO PUBLIC;"
-    psql -d template_postgis -c "GRANT ALL ON spatial_ref_sys TO PUBLIC;"
-    
-    # If running PostGIS 1.5:
-    psql -d template_postgis -c "GRANT ALL ON geography_columns TO PUBLIC;"
-    
-    # now switch back to your normal user
-    exit
+	    # For PostGIS 1.5:
+	    POSTGIS_SQL_PATH=`pg_config --sharedir`/contrib/postgis-1.5
+	    
+	    # For PostGIS 1.4:
+	    POSTGIS_SQL_PATH=`pg_config --sharedir`/contrib/
+	    
+	    # Creating the template spatial database.
+	    createdb -E UTF8 template_postgis
+	    createlang -d template_postgis plpgsql # Adding PLPGSQL language support.
+	    
+	    # Allows non-superusers the ability to create from this template
+	    psql -q -d postgres -c "UPDATE pg_database SET datistemplate='true' WHERE datname='template_postgis';"
+	    
+	    # Loading the PostGIS SQL routines
+	    psql -q -d template_postgis -f $POSTGIS_SQL_PATH/postgis.sql
+	    psql -q -d template_postgis -f $POSTGIS_SQL_PATH/spatial_ref_sys.sql
+	    
+	    # Enabling users to alter spatial tables.
+	    psql -d template_postgis -c "GRANT ALL ON geometry_columns TO PUBLIC;"
+	    psql -d template_postgis -c "GRANT ALL ON spatial_ref_sys TO PUBLIC;"
+	    
+	    # If running PostGIS 1.5:
+	    psql -d template_postgis -c "GRANT ALL ON geography_columns TO PUBLIC;"
+	    
+	    # now switch back to your normal user
+	    exit
 
-[SOURCE: Dane's tips, plus Windows »](http://dbsgeo.com/foss4g2010/html/configuring.html#config-linux-mac)
+SOURCE: [Dane's tips, plus Windows »](http://dbsgeo.com/foss4g2010/html/configuring.html#config-linux-mac)
 
-Schuyler say - Follow Dane's setup once, then:
-
-`createdb -T template_postgis my_new_postgis_db_name`
+###Further technical reading:
 
 Other sources, less helpful, only for debugging: [Aaron's tips here »](https://github.com/straup/postgis-tools) also [Tokumine's tips »](http://www.tokumine.com/2009/06/01/install-django-geodjango-postgresql-postgis-on-osx-leopard/)
 
-Note: If you have a stubborn template_postgis database, [tips on removing »](http://blog.kimiensoftware.com/2011/03/postgresql-dropping-a-template-database-47)
+###Troubleshooting PostGIS databases
 
-Tips for [importing Natural Earth](https://github.com/straup/naturalearth-tools) data into PostGIS.
+If you have a stubborn template_postgis database, [tips on removing »](http://blog.kimiensoftware.com/2011/03/postgresql-dropping-a-template-database-47)
 
-**Get SHPs into PosGIS**
+If you can't launch `psql` from the command line, make sure it's in your path: 
 
-`shp2pgsql -dID -s 900913 countyp020.shp county_geometries | psql -U esquire`
+	    export PATH=/usr/local/pgsql/bin/:$PATH
+    
+#Example workflow
+
+1. **Create a new user account for this project:** _(or use your default user)_
+
+    _As the postgres user, create a new user account. This will require super-user (sudo) access on your machine._
+
+    	sudo -u postgres createuser user_name
+	    Shall the new role be a superuser? (y/n) n
+   	    Shall the new role be allowed to create databases? (y/n) n
+        Shall the new role be allowed to create more new roles? (y/n) n
+
+2. Create a new project database using the PostGIS template database.
+
+     _Assumes you've followed the instructions above for setting up the `template_postgis` database._
+
+    	createdb -T template_postgis my_new_postgis_db_name
+
+3. Import spatial data into that project database as a new table.
+
+     _Pro tip: Make sure your data is already in web Mercator projection (900913) before importing._
+     
+        shp2pgsql -dID -s 900913 countyp020.shp countryp020 | psql -U username -d my_new_postgis_db_name
+
+
+#Importing data into PostGIS
+
+###Loading OSM data
+
+[Read more »](https://github.com/nvkelso/geo-how-to/wiki/osm2pgsql)
+
+    osm2pgsql -smucK london.osm.bz2  -S default.style -U osm -d planet_osm
+
+###Loading Natural Earth data:
+
+[Read more at importing Natural Earth »](https://github.com/straup/naturalearth-tools)
+
+###Load shapefiles (SHP) into PosGIS using SHP2PGSQL:
+
+    shp2pgsql -dID -s 900913 countyp020.shp destination_table_name | psql -U psql_username -d psql_databasename
 
 Note: 4326 is geographic. 900913 is web mercator. This the the input (existing) projection of the data.
 
-**Exporting PostGIS geometries out to SHP shapefile format**
-
-`pgsql2shp -u user_name -f path_to_shapefile_to_import.shp db_name destination_table`
-
-**shp2pgsql HINTS**
-
-[Further reading »](http://postgis.refractions.net/docs/ch04.html)
+**shp2pgsql HINTS** | [Further reading »](http://postgis.refractions.net/docs/ch04.html)
 
 * -d drops the database table before creating a new one.
 * -I creates a GiST index on the geometry column.
@@ -77,298 +119,135 @@ Note: 4326 is geographic. 900913 is web mercator. This the the input (existing) 
 * -s creates and populates the geometry tables with the specified SRID.
 * -W Specify encoding of the input data (dbf file). When used, all attributes of the dbf are converted from the specified encoding to UTF8.
 
-**psql HINTS**
+##Exporting data from PostGIS
+
+###pgsql2shp
+
+_Useful for sharing the results of your analysis with non-PostGIS users, or visualizing results in another application._
+
+    pgsql2shp -U user_name -f path_to_shapefile_to_export.shp source_database_name source_table_name
+
+###Dumping databases
+
+_Useful for backing up PostGIS databases or moving PostGIS databases between machines._
+
+    pg_dump -C -v -U osm toner > toner_dump.sql
+
+**pg_dump HINTS** | [Further reading »](http://www.postgresql.org/docs/8.1/static/app-pgdump.html)
+
+* -C = create new copy of DB on the other end (might not be a good idea since this is PostGIS
+* -v = verbose to track progress since these are big databases
+* -U = username
+* toner = database name
+* \> = pipe result
+* toner_dump.sql = name of file to save the dump in
+
+###Restoring databases
+
+_Paired with dumping, see above._
+
+    psql -d toner -U osm < toner_dump.sql
+
+This is confusing. I think you can just pipe the dump back in, as shown in the code snippit above. pgRestore seems to be something else beyond this.
+
+**pgrestore HINTS** | [Further reading »](http://www.postgresql.org/docs/8.1/static/app-pgrestore.html)
+
+#PSQL hints
 
 [Further reading »](http://www.postgresql.org/docs/8.1/static/app-psql.html)
 
-* -d Specifies the name of the database to connect to. This is equivalent to specifying dbname as the first non-option argument on the command line.
-* -U Connect to the database as the user username instead of the default.
+### Connecting as a user
 
-**Rename the columns:**
+_Helpful when your project's psql user is different than your unix account user name._
+
+-U Connect to the database as the user username instead of the default.
+
+### Connecting to a specifc database
+
+-d Specifies the name of the database to connect to. This is equivalent to specifying dbname as the first non-option argument on the command line.
+
+###Rename columns in a database table
 
     ALTER TABLE tablename RENAME TO newtablename;
 
-**RegEx for PostSQL quick prep insert**
+###RegEx for PostSQL quick prep insert
 
 Find (with GREP turned on in BBEdit):
 
-`^(\d+)\t.+\t.+\t(.+)$`
+    ^(\d+)\t.+\t.+\t(.+)$
 
 Replace:
 
-`UPDATE planet_osm_point SET country='\2' WHERE osm_id=\1;`
+    UPDATE planet_osm_point SET country='\2' WHERE osm_id=\1;
 
 Then upload that file to Geo
 
 Get into that database
 
-`psql -U user_name`
+    psql -U user_name
 
-_Describe the schema of that DB_
+###Describe the schema of a database (list the tables)
 
-`\d+` Note: the plus gives the size of the table in KB.
+	    \d+    # Note: the plus gives the size of the table in KB.
+	
+	    \d
+	    
+	                         List of relations
+	     Schema |             Name              |   Type   | Owner 
+	    --------+-------------------------------+----------+-------
+	     public | coastline                     | table    | vpro
+	     public | coastline_gid_seq             | sequence | vpro
+	     public | geometry_columns              | table    | vpro
+	     public | planet_osm_line               | table    | vpro
+	     public | planet_osm_line_z10           | view     | vpro
+	     public | planet_osm_line_z11           | view     | vpro
+	     public | planet_osm_line_z12           | view     | vpro
+	     public | planet_osm_line_z13           | view     | vpro
+	     public | planet_osm_line_z14           | view     | vpro
+	     public | planet_osm_line_z15plus       | view     | vpro
+	     public | planet_osm_line_z15plus_big   | view     | vpro
+	     public | planet_osm_line_z15plus_small | view     | vpro
+	     public | planet_osm_nodes              | table    | vpro
+	     public | planet_osm_point              | table    | vpro
+	     public | planet_osm_polygon            | table    | vpro
+	     public | planet_osm_rels               | table    | vpro
+	     public | planet_osm_roads              | table    | vpro
+	     public | planet_osm_ways               | table    | vpro
+	     public | spatial_ref_sys               | table    | vpro
+	    (19 rows)
 
-`\d`
-                     List of relations
- Schema |             Name              |   Type   | Owner 
---------+-------------------------------+----------+-------
- public | coastline                     | table    | vpro
- public | coastline_gid_seq             | sequence | vpro
- public | geometry_columns              | table    | vpro
- public | planet_osm_line               | table    | vpro
- public | planet_osm_line_z10           | view     | vpro
- public | planet_osm_line_z11           | view     | vpro
- public | planet_osm_line_z12           | view     | vpro
- public | planet_osm_line_z13           | view     | vpro
- public | planet_osm_line_z14           | view     | vpro
- public | planet_osm_line_z15plus       | view     | vpro
- public | planet_osm_line_z15plus_big   | view     | vpro
- public | planet_osm_line_z15plus_small | view     | vpro
- public | planet_osm_nodes              | table    | vpro
- public | planet_osm_point              | table    | vpro
- public | planet_osm_polygon            | table    | vpro
- public | planet_osm_rels               | table    | vpro
- public | planet_osm_roads              | table    | vpro
- public | planet_osm_ways               | table    | vpro
- public | spatial_ref_sys               | table    | vpro
-(19 rows)
+###Describe the schema of a specific table in a database:
 
-_Target a table?_
+    \d planet_osm_point;
 
-`\d planet_osm_point;`
+###Add a column (field) in table:
 
-`alter table planet_osm_point  add column country varchar(16);`
+    alter table planet_osm_point  add column country varchar(16);
 
-_Test a couple_
+###More complicated example:
 
-`db_name=> UPDATE planet_osm_point SET country='Elsewhere' WHERE osm_id=1133916606;`
+    db_name=> UPDATE planet_osm_point SET country='Elsewhere' WHERE osm_id=1133916606;
 
-UPDATE 1
+    UPDATE 1
 
-# Now run the big file:
+Now run the big file:
 
-`\i ~/osm_places_netherlands.pgsql `
+    \i ~/osm_places_netherlands.pgsql
 
 A lot of update statements whirl by.
 
-# Test result:
+Test result:
 
-`select country, count(osm_id) from planet_osm_point group by country;`
+    select country, count(osm_id) from planet_osm_point group by country;
 
-   country   |  count  
--------------+---------
-             | 1110038
- Elsewhere   |   41961
- Netherlands |    6152
-(3 rows)
+    country   |  count  
+    -------------+---------
+                  | 1110038
+     Elsewhere   |   41961
+     Netherlands |    6152
+      (3 rows)
 
-
-
-
-
-# To setup a new PostGIS database:
-
-`sudo -u postgres createuser user_name`
-
-Shall the new role be a superuser? (y/n) n
-
-Shall the new role be allowed to create databases? (y/n) n
-
-Shall the new role be allowed to create more new roles? (y/n) n
-
-`sudo -u postgres createdb -O !$ !$`
-
-`sudo -u postgres createdb -O db_name db_user`
-
-# let’s see if everything worked...
-
-`psql -U friendfinder`
-
-Welcome to psql 8.3.10, the PostgreSQL interactive terminal.
-
-`db_name=> \d`
-
-No relations found.
-
-`db_name=> \q`
-
-`sudo -u postgres createlang plpgsql db_name`
-
-`cd /usr/share/po`
-
-po-debconf/             polkit-1/               popularity-contest/     postgresql/             postgresql-8.3-postgis/ postgresql-common/      
-
-`cd /usr/share/postgresql-8.3-postgis/utils/`
-
-`ls`
-
-create_undef.pl  postgis_proc_upgrade.pl  postgis_restore.pl  profile_intersects.pl  README  test_estimation.pl  test_joinestimation.pl
-
-`cd ../`
-
-`ls -l`
-
-total 2980
--rw-r--r-- 1 root root  216017 2009-12-23 06:14 lwpostgis.sql
--rw-r--r-- 1 root root  159629 2009-12-23 06:14 lwpostgis_upgrade.sql
--rw-r--r-- 1 root root 2656271 2009-12-23 06:14 spatial_ref_sys.sql
-drwxr-xr-x 2 root root    4096 2010-04-30 17:17 utils
-
-`psql -U postgres friendfinder`
-
-Welcome to psql 8.3.10, the PostgreSQL interactive terminal.
-
-`db_name=# \q`
-
-`psql -U postgres db_name < lwpostgis.sql`
-
-# Lots of stuff streams by, ending in:
-
-CREATE FUNCTION
-
-COMMIT
-
-# we need to run this as -User postgres so the permissions are right
-
-`nate@geo:/usr/share/postgresql-8.3-postgis$ psql -U postgres db_name < spatial_ref_sys.sql`
-
-# Lots of stuff streams by, ending in:
-
-INSERT 0 1
-
-COMMIT
-
-VACUUM
-
-`psql -U postgres db_name`
-
-Welcome to psql 8.3.10, the PostgreSQL interactive terminal.
-
-`db_name=# \d`
-
-              List of relations
- Schema |       Name       | Type  |  Owner   
---------+------------------+-------+----------
- public | geometry_columns | table | postgres
- public | spatial_ref_sys  | table | postgres
-(2 rows)
-
-
-** we need to set this back to friendfinder from -User postgres so the permissions are right going forward.**
-
-`db_name=# alter table geometry_columns owner to user_name;`
-
-ALTER TABLE
-
-`db_name=# alter table spatial_ref_sys owner to user_name;`
-
-ALTER TABLE
-
-**# did we do it right?**
-
-`db_name=# \d`
-
-                List of relations
- Schema |       Name       | Type  |    Owner     
---------+------------------+-------+--------------
- public | geometry_columns | table | user_name
- public | spatial_ref_sys  | table | user_name
-(2 rows)
-
-We're done!
-
-`db_name=# \q`
-
-`cd ../map_data/`
-
-`ls -l`
-
-total 161224
--rw-rw-r-- 1 nate nate 70356630 2011-12-09 16:42 amsterdam.osm.bz2
--rw-rw-r-- 1 nate nate 78284593 2011-12-09 16:57 merged.osm.bz2
--rw-rw-r-- 1 nate nate 16270258 2011-12-09 16:43 san-francisco.osm.bz2
-
-** now import those...**
-
-
-
-
-
-
-
-## General setup for PostGIS
-
-Evilness around PATH issues, and ROLES versus USERS.
-
-First, I can successfully execute:
-
-`sudo su - postgres`
-
-But the next bit: 
-# allow your unix user to connect to postgres
-
-`createuser ohm` # or your username
-
-I can only run that by specifying the full path:
-
-`postgres$ /usr/local/pgsql/bin/createuser osm`
-
-Yes, ubuntu should set this path up for you, but most systems don't so you need to add something like:
-
-export PATH=/usr/local/pgsql/bin/:$PATH
-
-in your ~/.bash_profile
-
-or systemwide in 
-
-/etc/profile
-
-if ~/.bash_profile does not exist you can create it.
-
-Do this for BOTH your unix user and the postgres user.
-
-Or just do each time you switch to the postgres user (should ideally be only once):
-
-`sudo su - postgres`
-
-`export PATH=/usr/local/pgsql/bin/:$PATH`
-
-`createdb ....`
-
-Postgres permissions are quick strict by default, make tutorials quite difficult to write, and first steps with postgres always a big hassle till you get familiar with the errors (ugh). but security comes first.
-
-Yes, should just work as copy and paste once you get your PATH configured.
-
-That seems to kinda work, but... to run commands like "createdb" I have to wrap it in the same:
-
-`postgres$  /usr/local/pgsql/bin/createdb -E UTF8 template_postgis`
-
-yep, that works just as well.
-
-Good to that point. But then totally bail on:
-
-# Loading the PostGIS SQL routines
-`psql -q -d template_postgis -f $POSTGIS_SQL_PATH/postgis.sql`
-
-I end up in a > prompt that I have to Cnt-C out of. And that doesn't really work.
-
-hmmm, not good.
-
-Declaring the POSTGIS_SQL_PATH variable didn't seem to take.
-
-try the full path rather then setting that variable:
-
-Something like:
-
-`psql -q -d template_postgis -f  /usr/local/pgsql/share/contrib/postgis.sql`
-
-OR with more recent versions: 
-
-`psql -q -d template_postgis -f  /usr/local/pgsql/share/contrib/postgis-1.5/postgis.sql`
-
-`psql -q -d template_postgis -f  /usr/local/pgsql/share/contrib/postgis-1.5/postgis.sql > ah_shit.txt`
-
-then look at the top of "ah_shit.txt" to see the problem
+#Advanced
 
 ## Creating Indexes
 
@@ -380,43 +259,59 @@ You'd reference them in the Rollcall as follows:
 
     "(SELECT ('county:'||geoid) AS id, the_geom AS geometry, COALESCE(ltv, -9999) AS ltv FROM counties LEFT OUTER JOIN client_data ON client_data.uniquekey = counties.geoid) AS stuff": "4-8",
 
-##Loading OSM data
-
-Example:
-
-    osm2pgsql -smucK london.osm.bz2  -S default.style -U osm -d planet_osm
-
-[Read more »](https://github.com/nvkelso/geo-how-to/wiki/osm2pgsql)
+#Troubleshooting
 
 
-##Dumping, Restoring databases
+###Changing the port Postgres is listening to and the access permissions:
 
-_Useful for backing up or moving between machines._
+The default port for Postgres should be 5432. You'll also need to make sure it has the right access permissions.
 
-* [pgdump](http://www.postgresql.org/docs/8.1/static/app-pgdump.html)
+Sometimes when you access Postgres, you'll get an error like:
 
-`pg_dump -C -v -U osm toner > toner_dump.sql`
+	psql: could not connect to server: Permission denied
 
-    -C = create new copy of DB on the other end (might not be a good idea since this is PostGIS
-    -v = verbose to track progress since these are big databases
-    -U = username
-    toner = database name
-    > = pipe result
-    toner_dump.sql = name of file to save the dump in
+or:
+	
+	psql: FATAL: Ident authentication failed for user "username"
+	
+In that case, we'll want to edit our configuration file:
 
-* [pgrestore](http://www.postgresql.org/docs/8.1/static/app-pgrestore.html)
+    sudo pico /var/lib/pgsql/data/pg_hba.conf
+    
+This file controls:
 
-`psql -d toner -U osm < toner_dump.sql`
+1. Which hosts are allowed to connect
+2. How clients are authenticated
+3. Which PostgreSQL user names they can use
+4. Which databases they can access 
 
-#Changing the port Postgres is listening to:
+By default Postgresql uses IDENT-based authentication. All you have to do is allow username and password based authentication for your network or webserver. IDENT will never allow you to login via -U and -W options. Append following to allow login via localhost only:
 
-http://stackoverflow.com/questions/9354122/how-to-install-postgresql-9-1-on-osx-lion
+	local	all	all	    trust
+	host	all	127.0.0.1/32	trust
+        
+Save and close the file. Restart Postgresql server:
+
+    service postgresql restart
+
+Now, you should able to login using following command:
+
+    psql -d myDb -U username -W
+
+If your PostGres user is borked, edit:
 
     sudo pico /etc/postgresql/8.4/main/postgresql.conf
+    
+_Note: The location of this file will change depending on your version of Postgres, mine is 8.4 above._
 
-#Restarting Postgres
+Use the settings referenced here:
+    
+* http://archives.postgresql.org/pgsql-novice/2008-11/msg00000.php
+* http://www.cyberciti.biz/faq/psql-fatal-ident-authentication-failed-for-user/  
 
-http://www.psoft.net/HSdocumentation/sysadmin/pgsql_restart.html
+[Read more »](http://stackoverflow.com/questions/9354122/how-to-install-postgresql-9-1-on-osx-lion)
+
+###Restarting Postgres
 
 Start PostgreSQL server:
 
@@ -429,8 +324,5 @@ Stop PostgreSQL:
 Restart PostgreSQL:
 
     /etc/init.d/postgresql restart
-
-#Make sure Postgres is on the 5432 port and has the right access permissions:
-
-* http://archives.postgresql.org/pgsql-novice/2008-11/msg00000.php
-* http://www.cyberciti.biz/faq/psql-fatal-ident-authentication-failed-for-user/
+    
+[Read more »](http://www.psoft.net/HSdocumentation/sysadmin/pgsql_restart.html)
