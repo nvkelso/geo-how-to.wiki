@@ -16,6 +16,8 @@ If you don't have binutils, `sudo apt-get install binutils`
 
 Install the KyngChaos [GDAL frameworks](http://www.kyngchaos.com/software/frameworks) for your version of Mac OS X.
 
+#OGR
+
 ## Usage
 
 **VPRO reprojection:**
@@ -105,3 +107,80 @@ Want the power of OGR in Python? Try this other tools: [Fiona](http://github.com
 ## Gotcha's
 
 Ogr2Ogr turns KML into Polyline MZ files instead of simple Polylines. In ArcMap, you'll need to convert it down to do topology and other analysis operations: http://forums.esri.com/Thread.asp?c=93&f=993&t=228662
+
+
+#GDAL
+
+http://trac.osgeo.org/gdal/wiki/FAQRaster
+
+###How to make GeoTIFF from non-geospatial raster?
+
+One option is to use  gdal_translate to assign the geo-referenced bounds and generate  .tfw file:
+
+    gdal_translate -a_ullr ulx uly lrx lry src_dataset dst_dataset
+
+or with SRS assignment:
+
+    gdal_translate -a_srs EPSG:4326 -a_ullr ulx uly lrx lry src_dataset dst_dataset
+
+###How do I use gdal_translate to extract or clip a sub-section of a raster?
+
+Gdal_translate is designed to convert to and from a variety of raster formats, but it can also perform helpful geoprocessing operations during conversion.
+
+If you would like to extract a sub-section of a raster you can use the -srcwin or -projwin options. In gdal terminology these are "subsetting" operations that allow you to select a "subwindow" to copy from the source dataset into the destination dataset.
+
+Here is an example of using gdal_translate on NAIP orthophotography in sid format to select a small subwindow that shows Blakely Island, WA:
+
+	gdal_translate -projwin 510286 5385025 518708 5373405 ortho_1-1_1n_s_wa055_2006_1.sid naip_ortho_blakely_island.tif
+
+This example uses the -projwin option which accepts the bounding coordinates in the projected coordinates rather than in pixels (-srcwin). Gdal_translate -projwin needs the upper left x coordinate, the upper left y coordinate, the lower right x coordinate, and the lower right y coordinate. The naip imagery in this example is in NAD 83 Utm 10, so to get these bounding coordinates I simply loaded up the index shapefile that comes packaged with naip imagery in Quantum GIS and read the screen coordinates to form my extent.
+
+_Note: Currently, clipping raster images using vector extent polygons is not supported but is under discussion (see http://trac.osgeo.org/gdal/ticket/1599). However it is fairly easy to get the extents of a given shapefile and convert those coordinate pairs into the format needed by gdal_translate without manually reading the extents from another application like qgis. Say you have a shapefile named clipping_mask.shp use ogrinfo to get the extents:_
+
+note the use of the pipe and grep command is optional(| grep Extent), but is a slick way to limit the info reported by ogrinfo to just what you need in this case
+
+	ogrinfo clipping_mask.shp -so -al | grep Extent
+	
+	# which gives the extent as xMin,yMin, xMax, yMax:
+	Extent: (268596, 5362330) - (278396, 5376592)
+	# which is (xMin,yMin) - (xMax,yMax)
+
+Then copy and paste that text to create your gdal_translate clipping command:
+
+	# -projwin's ulx uly lrx lry is equivalent to xMin, yMax, xMax, yMin so just switch the Y coordinates
+	# For the above Extent that would turn into:
+	
+	gdal_translate -projwin 268596 5376592 278396 5362330 src_dataset dst_dataset
+
+###How to create or modify an image color table ?
+
+The easiest non-scripting way to create or modify a color palette is to translate your file to VRT (XML) format, and edit the color table in the XML file.
+
+	# create the vrt
+	gdal_translate -of VRT your.tif your.vrt
+	
+	## --- edit colour table here ---
+	
+	# create final fixed image
+	gdal_translate your.vrt your_fixedup.tif
+
+The .vrt file doesn't actually include the image data, it just references back to your.tif (or other supported format). This general approach can be used to modify metadata, color tables, gcps and other things for which there is no easy to do set them with gdal_translate. There are other mechanisms to do this via scripting or c/c++ programming.
+
+Here is an example for  USGS DRGs, see  Virtual Format Tutorial for detailed syntax options. The entries are in palette order and correspond to red, green, blue & alpha channels.
+
+	<ColorInterp>Palette</ColorInterp>
+	<ColorTable>
+		<Entry c1="0" c2="0" c3="0" c4="255"/>
+		<Entry c1="255" c2="255" c3="255" c4="255"/>
+		<Entry c1="0" c2="151" c3="164" c4="255"/>
+		<Entry c1="203" c2="0" c3="23" c4="255"/>
+		<Entry c1="131" c2="66" c3="37" c4="255"/>
+		<Entry c1="201" c2="234" c3="157" c4="255"/>
+		<Entry c1="137" c2="51" c3="128" c4="255"/>
+		<Entry c1="255" c2="234" c3="0" c4="255"/>
+		<Entry c1="167" c2="226" c3="226" c4="255"/>
+		<Entry c1="255" c2="184" c3="184" c4="255"/>
+		<Entry c1="218" c2="179" c3="214" c4="255"/>
+		<Entry c1="209" c2="209" c3="209" c4="255"/>
+		<Entry c1="207" c2="164" c3="142" c4="255"/>
+	</ColorTable>
