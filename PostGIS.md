@@ -2,17 +2,53 @@
 
 > _Setting up PostGIS always makes me want to hurt someone._ -- Aaron
 
-[See Dane's tips here »](http://dbsgeo.com/foss4g2010/html/configuring.html#config-linux-mac)
+Linux and Mac OS X
+First, become the postgres user:
+
+sudo su - postgres
+Then allow yourself to connect to postgres:
+
+# allow your unix user to connect to postgres
+createuser osm # or your username
+# prompt: "Shall the new role be a superuser? (y/n)"
+y
+Then create the template_postgis:
+
+# For PostGIS 1.5:
+POSTGIS_SQL_PATH=`pg_config --sharedir`/contrib/postgis-1.5
+
+# For PostGIS 1.4:
+POSTGIS_SQL_PATH=`pg_config --sharedir`/contrib/
+
+
+# Creating the template spatial database.
+createdb -E UTF8 template_postgis
+createlang -d template_postgis plpgsql # Adding PLPGSQL language support.
+
+# Allows non-superusers the ability to create from this template
+psql -q -d postgres -c "UPDATE pg_database SET datistemplate='true' WHERE datname='template_postgis';"
+
+# Loading the PostGIS SQL routines
+psql -q -d template_postgis -f $POSTGIS_SQL_PATH/postgis.sql
+psql -q -d template_postgis -f $POSTGIS_SQL_PATH/spatial_ref_sys.sql
+
+# Enabling users to alter spatial tables.
+psql -d template_postgis -c "GRANT ALL ON geometry_columns TO PUBLIC;"
+psql -d template_postgis -c "GRANT ALL ON spatial_ref_sys TO PUBLIC;"
+
+# If running PostGIS 1.5:
+psql -d template_postgis -c "GRANT ALL ON geography_columns TO PUBLIC;"
+
+# now switch back to your normal user
+exit
+
+[SOURCE: Dane's tips, plus Windows »](http://dbsgeo.com/foss4g2010/html/configuring.html#config-linux-mac)
 
 Schuyler say - Follow Dane's setup once, then:
 
 `createdb -T template_postgis my_new_postgis_db_name`
 
-These are less helpful:
-
-[See Aaron's tips here »](https://github.com/straup/postgis-tools)
-
-[See Tokumine's tips here »](http://www.tokumine.com/2009/06/01/install-django-geodjango-postgresql-postgis-on-osx-leopard/)
+Other sources, less helpful, only for debugging: [Aaron's tips here »](https://github.com/straup/postgis-tools) also [Tokumine's tips »](http://www.tokumine.com/2009/06/01/install-django-geodjango-postgresql-postgis-on-osx-leopard/)
 
 Note: If you have a stubborn template_postgis database, [tips on removing »](http://blog.kimiensoftware.com/2011/03/postgresql-dropping-a-template-database-47)
 
