@@ -2,6 +2,8 @@
 
 > _Setting up PostGIS always makes me want to hurt someone._ -- Aaron
 
+To initially set up PostGIS we need to create a database called: `template_postgis`. After creating this template, all new databases that need spatial support can be cloned from this one. This one database will add support for special GIS functions as well as CRS coordinate reference systems for supporting a wide range of map projections. Reusing it as a template for each project will get you up to speed faster.
+
 ##Linux and Mac OS X
 First, become the postgres user:
 
