@@ -14,6 +14,8 @@ These are less helpful:
 
 [See Tokumine's tips here »](http://www.tokumine.com/2009/06/01/install-django-geodjango-postgresql-postgis-on-osx-leopard/)
 
+Note: If you have a stubborn template_postgis database, [tips on removing »](http://blog.kimiensoftware.com/2011/03/postgresql-dropping-a-template-database-47)
+
 Tips for [importing Natural Earth](https://github.com/straup/naturalearth-tools) data into PostGIS.
 
 **Get SHPs into PosGIS**
