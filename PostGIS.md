@@ -76,9 +76,9 @@ Other sources, less helpful, only for debugging: [Aaron's tips here »](https://
 
 2. Create a new project database using the PostGIS template database.
 
-     _Assumes you've followed the instructions above for setting up the `template_postgis` database._
+     _Assumes you've followed the instructions above for setting up the `template_postgis` database, using your `user_name` created in step 1._
 
-    	createdb -T template_postgis my_new_postgis_db_name
+    	createdb -T template_postgis my_new_postgis_db_name -U user_name
 
 3. Import spatial data into that project database as a new table.
 
