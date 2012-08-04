@@ -115,6 +115,12 @@ Note: 4326 is geographic. 900913 is web mercator. This the the input (existing) 
 * -s creates and populates the geometry tables with the specified SRID.
 * -W Specify encoding of the input data (dbf file). When used, all attributes of the dbf are converted from the specified encoding to UTF8.
 
+###Loading CSV point data into PostGIS
+
+* [Mapbox has a tutorial »](http://mapbox.com/tilemill/docs/guides/postgis-work/)
+
+* [Another good tutorial from KevFoo »](http://www.kevfoo.com/2012/01/Importing-CSV-to-PostGIS/)
+
 ##Exporting data from PostGIS
 
 ###pgsql2shp
