@@ -121,12 +121,23 @@ Note: 4326 is geographic. 900913 is web mercator. This the the input (existing) 
 
 * [Another good tutorial from KevFoo »](http://www.kevfoo.com/2012/01/Importing-CSV-to-PostGIS/)
 		
+        # launch psql
+        psql
+        
+        #let's create a new table to store our data; assumes you've already got a database
+        #CREATE TABLE photos (lat float, long float, date varchar(10), unixdate integer);
+
+        #import the text file (this file doesn't have a header) into that table
+        \copy photos from 'imagecoordinates.csv' with delimiter as ','
+        
+        #create a bonifide geometry column instead of loose geom in two columns
 		#http://postgis.org/docs/AddGeometryColumn.html
 		SELECT AddGeometryColumn('smugmug', 'photo_geom', 4326, 'POINT', 2, true);
 		
-		#Create a point, in geographic projection
+		#Populate that new field with POINT, in geographic projection
 		UPDATE photos SET photo_geom = ST_SetSRID(ST_MakePoint(long, lat),4326);
 		
+		#Make it fast
 		#http://postgis.refractions.net/documentation/manual-1.5/ch04.html#id2670643
 		CREATE INDEX photo_index ON photos USING GIST ( photo_geom );
 
