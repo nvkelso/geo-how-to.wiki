@@ -8,7 +8,7 @@ To initially set up PostGIS we need to create a database called: `template_postg
 
 _Schuyler says: Follow Dane's setup below once, then:_
 
-    createdb -T template_postgis my_new_postgis_db_name
+    createdb -U postgres -O <user_name> -T template_postgis <my_new_postgis_db_name>
 
 
 ##Initial PostGIS template setup 
@@ -76,9 +76,9 @@ Other sources, less helpful, only for debugging: [Aaron's tips here »](https://
 
 2. Create a new project database using the PostGIS template database.
 
-     _Assumes you've followed the instructions above for setting up the `template_postgis` database, using your `user_name` created in step 1._
+     _Assumes you've followed the instructions above for setting up the `template_postgis` database owned by your `user_name` created in step 1, created as the postgres -U user._
 
-    	createdb -T template_postgis my_new_postgis_db_name -U user_name
+		createdb -U postgres -O <user_name> -T template_postgis <my_new_db_name>
 
 3. Import spatial data into that project database as a new table.
 
@@ -86,7 +86,7 @@ Other sources, less helpful, only for debugging: [Aaron's tips here »](https://
      
      _Need help reprojecting your data? See []OGR guide »](https://github.com/nvkelso/geo-how-to/wiki/OGR-to-reproject,-modify-Shapefiles)_
      
-        shp2pgsql -dID -s 900913 countyp020.shp countryp020 | psql -U username -d my_new_postgis_db_name
+        shp2pgsql -dID -s 900913 import.shp <destination_table> | psql -U <username> -d <my_new_db_name>
 
 
 #Importing data into PostGIS
