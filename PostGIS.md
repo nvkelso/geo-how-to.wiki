@@ -120,6 +120,15 @@ Note: 4326 is geographic. 900913 is web mercator. This the the input (existing) 
 * [Mapbox has a tutorial »](http://mapbox.com/tilemill/docs/guides/postgis-work/)
 
 * [Another good tutorial from KevFoo »](http://www.kevfoo.com/2012/01/Importing-CSV-to-PostGIS/)
+		
+		#http://postgis.org/docs/AddGeometryColumn.html
+		SELECT AddGeometryColumn('smugmug', 'photo_geom', 4326, 'POINT', 2, true);
+		
+		#Create a point, in geographic projection
+		UPDATE photos SET photo_geom = ST_SetSRID(ST_MakePoint(long, lat),4326);
+		
+		#http://postgis.refractions.net/documentation/manual-1.5/ch04.html#id2670643
+		CREATE INDEX photo_index ON photos USING GIST ( photo_geom );
 
 ##Exporting data from PostGIS
 
