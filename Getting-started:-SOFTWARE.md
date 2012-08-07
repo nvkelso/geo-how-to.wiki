@@ -21,6 +21,8 @@ If you don't have PostGIS or the rest of the open gis stack installed, check out
 
 * [QGIS](http://qgis.org/) - 2nd generation of open source cartography tools. Like ArcMap. They win an award for worst download page ever. Sorry.
 
+* [GIS Look for Mac](http://cartography.oregonstate.edu/gislook/) - GISLook and GISMeta are plugins for Mac OS X 10.5 and higher that show GIS data in the Finder and other applications. Including vector data like SHP, e00, adf, BIL, Essi ASCII grid (.asc), binary grid (.fld with .hdr file), PGM, SRTM (.hgt and .dem), Surfer Grid (.grd), and USGS DEM (.dem).
+
 ###Tutorials:
 
 * [http://www.bostongis.com/pgsql2shp_shp2pgsql_quickguide.bqg](http://www.bostongis.com/pgsql2shp_shp2pgsql_quickguide.bqg)
