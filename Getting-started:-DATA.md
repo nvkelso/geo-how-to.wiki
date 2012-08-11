@@ -64,3 +64,4 @@ Often data is pre-process to prepare it for rendering. Sometimes to make it look
 ##Other data
 
 * Often you can get GIS map data from your local or state government.
+* [From PDF data to map »](http://sproke.blogspot.com/2012/07/from-pdf-to-map.html?spref=tw)
