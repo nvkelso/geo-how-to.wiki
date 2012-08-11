@@ -37,4 +37,6 @@ Building your own maps is complicated but can be rewarding.
 
 * [Switch2OSM Guide from OSM](http://www.Switch2OSM.org)
 
-Some text here adapted from a ICA Commission on Neocartography [blog post](http://neocartography.icaci.org/2012/01/year-of-the-open-map/).
+* [How much do you need those Google Maps API features anyway? (chart)](http://fuzzytolerance.info/how-much-do-you-need-those-google-maps-api-features-anyway/)
+
+CREDIT: Some text here adapted from a ICA Commission on Neocartography [blog post](http://neocartography.icaci.org/2012/01/year-of-the-open-map/).
