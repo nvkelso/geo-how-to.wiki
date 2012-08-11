@@ -1,6 +1,7 @@
 The open source alternative to ArcMap, but not as industrial strength. It's a GUI for composing maps and doing simple analysis.
 
 [General tutorials »](http://qgis.spatialthoughts.com/)
+
 [More "How do I do that in QGIS" tutorials »](http://hub.qgis.org/projects/quantum-gis/wiki/How_do_I_do_that_in_QGIS)
 
 **How to:**
