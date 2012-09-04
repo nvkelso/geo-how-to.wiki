@@ -6,6 +6,8 @@ Looking instead for a general overview of charting, mapping, and other data viz 
 
 If you don't have PostGIS or the rest of the open gis stack installed, check out [ultimate osx geo install guide](http://kelso.it/x/144) by @tokumine. For the Mac, you'll want to download most packages from [KingChaos](http://www.kyngchaos.com/software:frameworks).
 
+See also: [Don’t Panic: An Absolute Beginner’s Guide to Building a Map Server](http://www.axismaps.com/blog/2012/01/dont-panic-an-absolute-beginners-guide-to-building-a-map-server/) - targeting Ubuntu on Rackspace Cloud Server. PostGIS, Mapnik, and TileStache are covered.
+
 * Python 2.6+ (might need to upgrade the default version that ships with Mac OS X)
 * PostGIS (a nasty install process, required to give TileStache a shapefile after “importing” it into PostGIS).
 * TileStache (has some dependencies)
