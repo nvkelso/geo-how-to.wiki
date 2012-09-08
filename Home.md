@@ -36,6 +36,7 @@ _MapBox's TileMill site has some great general open source [mapping guides](http
 
 * [Hosting Tiles](https://github.com/nvkelso/geo-how-to/wiki/Hosting tiles) - Publish your tiles so others can see them. Amazon S3, EC2, CloudFront, your own server, MapBox.com, etc.
 
+* [Troubleshooting geo-data](https://github.com/nvkelso/geo-how-to/wiki/Troubleshooting geo-data) - Ever wonder what the SHX in a shapefile was? Ever had it go missing? And other fixes.
 
 ### Upping your game:
 
