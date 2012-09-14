@@ -51,7 +51,7 @@ Often data is pre-process to prepare it for rendering. Sometimes to make it look
 
 ###OSM Data Dictionary
 
-* [https://github.com/nvkelso/geo-how-to/wiki/OpenStreetMap] - Links to general how-tos for OSM.
+* https://github.com/nvkelso/geo-how-to/wiki/OpenStreetMap - Links to general how-tos for OSM.
 
 ### Gotcha's
 
