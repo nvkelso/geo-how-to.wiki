@@ -49,6 +49,10 @@ Often data is pre-process to prepare it for rendering. Sometimes to make it look
 
 * [High Road](https://github.com/nvkelso/HighRoad) - Add views into the data, grouping ways into large, medium, and small roads per zoom. 
 
+###OSM Data Dictionary
+
+* [https://github.com/nvkelso/geo-how-to/wiki/OpenStreetMap] - Links to general how-tos for OSM.
+
 ### Gotcha's
 
 * [High Road](https://github.com/nvkelso/HighRoad) - Important to drop and then readd this on each OSM import. Details on the High Road page.
