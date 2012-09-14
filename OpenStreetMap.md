@@ -40,6 +40,10 @@ Use the + on the right side of the OSM.org map viewer. Then check the Data box. 
 * [Boundary example on the OSM wiki](http://wiki.openstreetmap.org/wiki/Boundaries)
 * [Tag:boundary_maritime on OSM wiki](http://wiki.openstreetmap.org/wiki/Tag:boundary%3Dmaritime)
 
+###OSM Data Dictionary:
+
+* [Geofabrik OSM - GIS Guide](http://www.geofabrik.de/data/geofabrik-osm-gis-standard-0.6.pdf) (pdf) - What's actual in there?
+
 ###Editing OSM:
 
 Is a bitch. Potlatch 1 is more useful for editing roads and such. Hover over the Edit tab until you see that option, click on the appropriate link.
