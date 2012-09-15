@@ -123,3 +123,5 @@ _MapBox's TileMill site has some great general open source [mapping guides](http
 ## Other
 
 * [Markdown is the devil](https://github.com/nvkelso/geo-how-to/wiki/Markdown-is-evil) - Yet another random raw text formatting style without a GUI.
+
+* [BBedit tips](https://github.com/nvkelso/geo-how-to/wiki/BBedit-tips) - Vim style color coded DIFFs to changing text case and going ASCII.
