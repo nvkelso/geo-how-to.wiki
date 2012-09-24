@@ -6,8 +6,6 @@ Presentation cartography and basic inventory mapping is the focus here. Spatial 
 
 _Looking for an overview of OSM instead? Check out the [Switch2osm](http://switch2osm.org/) site._
 
-_MapBox's TileMill site has some great general open source [mapping guides](http://mapbox.com/tilemill/docs/), as well._
-
 
 ## Getting started
 
@@ -36,7 +34,6 @@ _MapBox's TileMill site has some great general open source [mapping guides](http
 
 * [Hosting Tiles](https://github.com/nvkelso/geo-how-to/wiki/Hosting tiles) - Publish your tiles so others can see them. Amazon S3, EC2, CloudFront, your own server, MapBox.com, etc.
 
-* [Troubleshooting geo-data](https://github.com/nvkelso/geo-how-to/wiki/Troubleshooting geo-data) - Ever wonder what the SHX in a shapefile was? Ever had it go missing? And other fixes.
 
 ### Upping your game:
 
@@ -54,7 +51,6 @@ _MapBox's TileMill site has some great general open source [mapping guides](http
 
 * [Generalize your data](https://github.com/nvkelso/geo-how-to/wiki/Generalize your data) - Seriously. Your maps will look better and load faster.
 
-* [Map Projections](https://github.com/nvkelso/geo-how-to/wiki/Map projections) - Using custom projections with TileCache, Mapnik and Leaflet.
 
 ### Tools of the trade:
 
@@ -74,7 +70,9 @@ _MapBox's TileMill site has some great general open source [mapping guides](http
 
 * [Shapely](https://github.com/nvkelso/geo-how-to/wiki/Shapely) - Python library for geometric objects, predicates, and operations without requiring PostGIS.
 
-* [pprepair](http://tudelft-gist.github.com/pprepair/) - Validate and automatically repair planar partitions
+* [pprepair](http://tudelft-gist.github.com/pprepair/) - Validate and automatically repair planar partitions.
+
+* [Merge SHPs, GeoJSON, and more into single files](https://gist.github.com/3759113) - Good tool from Dane. [Alternative](https://gist.github.com/3759608) from Mike.
 
 * [GeoJSON](https://github.com/nvkelso/geo-how-to/wiki/GeoJSON) - Make it smaller. Giving your data the precision it's accuracy deserves.
 
@@ -125,5 +123,3 @@ _MapBox's TileMill site has some great general open source [mapping guides](http
 ## Other
 
 * [Markdown is the devil](https://github.com/nvkelso/geo-how-to/wiki/Markdown-is-evil) - Yet another random raw text formatting style without a GUI.
-
-* [BBedit tips](https://github.com/nvkelso/geo-how-to/wiki/BBedit-tips) - Vim style color coded DIFFs to changing text case and going ASCII.
