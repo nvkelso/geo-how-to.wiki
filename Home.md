@@ -74,6 +74,8 @@ _MapBox's TileMill site has some great general open source [mapping guides](http
 
 * [Shapely](https://github.com/nvkelso/geo-how-to/wiki/Shapely) - Python library for geometric objects, predicates, and operations without requiring PostGIS.
 
+* [pprepair](http://tudelft-gist.github.com/pprepair/) - Validate and automatically repair planar partitions
+
 * [GeoJSON](https://github.com/nvkelso/geo-how-to/wiki/GeoJSON) - Make it smaller. Giving your data the precision it's accuracy deserves.
 
 * [D3.js](http://www.smartjava.org/content/using-d3js-visualize-gis) - A robust data visualization library with built in geography support.
