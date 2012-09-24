@@ -190,3 +190,7 @@ Here is an example for  USGS DRGs, see  Virtual Format Tutorial for detailed syn
 		<Entry c1="209" c2="209" c3="209" c4="255"/>
 		<Entry c1="207" c2="164" c3="142" c4="255"/>
 	</ColorTable>
+
+###Import into PostGIS directly, using Python bindings
+
+See this Gist from @migurski: https://gist.github.com/3778300
