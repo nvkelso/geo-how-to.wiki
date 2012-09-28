@@ -45,6 +45,8 @@ Often data is pre-process to prepare it for rendering. Sometimes to make it look
 
 * [impOSM](http://imposm.org/docs/imposm/latest/install.html) - Optimize your OSM files per zoom for faster, for performant rendering.
 
+        imposm -m imposm-mapping.py -U projectuser -d projectdatabase --proj=EPSG:900913 -c 4 --read --write --deploy-production-tables osm-planet-test-areas.pbf
+
 * [osmfilter](https://github.com/nvkelso/geo-how-to/wiki/Osmfilter) - Similar.
 
 * [osm2pgsql](https://github.com/nvkelso/geo-how-to/wiki/osm2pgsql) - Get raw OSM files into PostGIS databases.
