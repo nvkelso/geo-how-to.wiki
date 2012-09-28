@@ -58,6 +58,15 @@ _Instructions: Run all these on the command line, even the ones that don't look 
 	    # now switch back to your normal user
 	    exit
 
+TROUBLESHOOTING: If you still are getting permission errors around table ownerships, try this:
+
+	    psql -U postgres [databasename]
+	    smugmug=# alter table geometry_columns owner to [projectuser];
+	    ALTER TABLE
+	    smugmug=# alter table spatial_ref_sys owner to [projectuser];
+	    ALTER TABLE
+	    \q
+
 SOURCE: [Dane's tips, plus Windows »](http://dbsgeo.com/foss4g2010/html/configuring.html#config-linux-mac)
 
 ###Further technical reading:
