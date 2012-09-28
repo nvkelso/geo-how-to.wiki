@@ -19,11 +19,12 @@ CONFIGURE THE EC2 INSTANCE
 
 9. sudo apt-get update
 
-10. sudo apt-get upgrade --fix-missing
+10. `sudo apt-get upgrade --fix-missing`
 
-11. sudo apt-get install git --fix-missing
+11. `sudo apt-get install git --fix-missing`
 
-12. Get package tools: sudo apt-get install python-pip
+12. Get package tools: 
+	sudo apt-get install python-pip
 
 INSTALLING MAPNIK
 
