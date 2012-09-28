@@ -43,6 +43,8 @@ Often data is pre-process to prepare it for rendering. Sometimes to make it look
 
 * [Osmosis](https://github.com/nvkelso/geo-how-to/wiki/Osmosis) - Parsing and merging large Planet or other XML and binary OpenStreetMap data files.
 
+* [impOSM](http://imposm.org/docs/imposm/latest/install.html) - Optimize your OSM files per zoom for faster, for performant rendering.
+
 * [osmfilter](https://github.com/nvkelso/geo-how-to/wiki/Osmfilter) - Similar.
 
 * [osm2pgsql](https://github.com/nvkelso/geo-how-to/wiki/osm2pgsql) - Get raw OSM files into PostGIS databases.
