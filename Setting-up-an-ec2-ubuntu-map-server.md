@@ -8,8 +8,7 @@ SETTING UP UBUNTU 11.10 (Oneiric) EC2 INSTANCE
 
 4. Choose your keypair.
 
-6. Create a security group called [clientname].
-	- We have opened ports 80, 22, 443, and 8133.
+6. Create a security group called [clientname]. Open ports: 80, 22, 443, and 8133.
 
 7. Launch your instance
 
