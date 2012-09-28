@@ -15,40 +15,41 @@ SETTING UP UBUNTU 11.10 (Oneiric) EC2 INSTANCE
 
 CONFIGURE THE EC2 INSTANCE
 
-8. Log into the server with ssh -i your-keypair ubuntu@public-dns (Make sure your in the .ssh directory)
+8. Log into the server with `ssh -i your-keypair-full-path ubuntu@public-dns`
 
-9. sudo apt-get update
+9. `sudo apt-get update`
 
 10. `sudo apt-get upgrade --fix-missing`
 
 11. `sudo apt-get install git --fix-missing`
 
 12. Get package tools: 
-	sudo apt-get install python-pip
+	`sudo apt-get install python-pip`
 
 INSTALLING MAPNIK
 
-13. sudo apt-get update
+13. `sudo apt-get update`
 
 14. Go to https://github.com/mapnik/mapnik/wiki/UbuntuInstallation
-
-		- To install the stable version of Mapnik 2.x:
-			- sudo add-apt-repository ppa:mapnik/nightly-2.1
-			- sudo apt-get update
-			- sudo apt-get install libmapnik mapnik-utils python-mapnik
+    
+    To install the stable version of Mapnik 2.x:
+	- `sudo add-apt-repository ppa:mapnik/nightly-2.1`
+	- `sudo apt-get update`
+	- `sudo apt-get install libmapnik mapnik-utils python-mapnik`
 
 15. Get TileStache set up:
-		- sudo easy_install -U gunicorn		
-		- sudo apt-get install python-imaging
-		- sudo pip install -U modestmaps
-		- sudo pip install -U tilestache
-		- sudo pip install -U cssutils
-		- `sudo pip install -U cascadenik`
-		- `sudo apt-get install python-psycopg2 python-shapely`
+
+	- `sudo easy_install -U gunicorn`
+	- `sudo apt-get install python-imaging`
+	- `sudo pip install -U modestmaps`
+	- `sudo pip install -U tilestache`
+	- `sudo pip install -U cssutils`
+	- `sudo pip install -U cascadenik`
+	- `sudo apt-get install python-psycopg2 python-shapely`
 		
 INSTALLING AND SETTING UP A POSTGIS-ENABLED POSTGRES DATABASE
 	
-16.	`sudo apt-get install postgresql-9.1 postgresql-server-dev-9.1 postgresql-contrib-9.1 postgresql-9.1-postgis`
+16. `sudo apt-get install postgresql-9.1 postgresql-server-dev-9.1 postgresql-contrib-9.1 postgresql-9.1-postgis`
 
 17. Configure the Postgres database:
 	
@@ -63,21 +64,21 @@ INSTALLING AND SETTING UP A POSTGIS-ENABLED POSTGRES DATABASE
 	
 	Made this section all have `trust` at the line ends:
 
-        # Database administrative login by Unix domain socket
-        local   all             postgres                                trust
-        
-        # TYPE  DATABASE        USER            ADDRESS                 METHOD
-        
-        # "local" is for Unix domain socket connections only
-        local   all             all                                     trust
-        # IPv4 local connections:
-        host    all             all             127.0.0.1/32            trust
-        # IPv6 local connections:
-        host    all             all             ::1/128                 trust
-        # Allow replication connections from localhost, by a user with the
+            # Database administrative login by Unix domain socket
+            local   all             postgres                                trust
+            
+            # TYPE  DATABASE        USER            ADDRESS                 METHOD
+            
+            # "local" is for Unix domain socket connections only
+            local   all             all                                     trust
+            # IPv4 local connections:
+            host    all             all             127.0.0.1/32            trust
+            # IPv6 local connections:
+            host    all             all             ::1/128                 trust
+            # Allow replication connections from localhost, by a user with the
     
     Then restart Postgrest so that takes effect:
-        sudo /etc/init.d/postgresql restart
+        `sudo /etc/init.d/postgresql restart`
 
 18. Set up your PostGIS template
 
