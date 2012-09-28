@@ -58,7 +58,7 @@ _Instructions: Run all these on the command line, even the ones that don't look 
 	    # now switch back to your normal user
 	    exit
 
-TROUBLESHOOTING: If you still are getting permission errors around table ownerships, try this:
+    TROUBLESHOOTING: If you still are getting permission errors around table ownerships, try this:
 
 	    psql -U postgres [databasename]
 	    smugmug=# alter table geometry_columns owner to [projectuser];
