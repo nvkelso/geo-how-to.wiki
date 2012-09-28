@@ -47,3 +47,7 @@
 **Auto-complete in Bash sheell**
 
 * http://embraceubuntu.com/2006/01/28/turn-on-bash-smart-completion/
+
+**How to make a file executable (chmod 755):**
+
+`chmod 755 filename`
