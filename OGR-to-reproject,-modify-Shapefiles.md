@@ -12,6 +12,8 @@ If you don't have binutils, `sudo apt-get install binutils`
 
 `sudo apt-get install libproj-dev`
 
+[Upgrading to new versions »](http://gis.stackexchange.com/questions/21728/how-can-i-install-gdal-1-9-0-on-my-linux-ubuntu-server-10-04)
+
 **Mac OS X**
 
 Install the KyngChaos [GDAL frameworks](http://www.kyngchaos.com/software/frameworks) for your version of Mac OS X.
