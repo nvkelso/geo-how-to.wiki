@@ -33,19 +33,19 @@ INSTALLING MAPNIK
 14. Go to https://github.com/mapnik/mapnik/wiki/UbuntuInstallation
     
     To install the stable version of Mapnik 2.x:
-	- `sudo add-apt-repository ppa:mapnik/nightly-2.1`
-	- `sudo apt-get update`
-	- `sudo apt-get install libmapnik mapnik-utils python-mapnik`
+	sudo add-apt-repository ppa:mapnik/nightly-2.1
+	sudo apt-get update
+	sudo apt-get install libmapnik mapnik-utils python-mapnik
 
 15. Get TileStache set up:
 
-	- `sudo easy_install -U gunicorn`
-	- `sudo apt-get install python-imaging`
-	- `sudo pip install -U modestmaps`
-	- `sudo pip install -U tilestache`
-	- `sudo pip install -U cssutils`
-	- `sudo pip install -U cascadenik`
-	- `sudo apt-get install python-psycopg2 python-shapely`
+	sudo easy_install -U gunicorn
+	sudo apt-get install python-imaging
+	sudo pip install -U modestmaps
+	sudo pip install -U tilestache
+	sudo pip install -U cssutils
+	sudo pip install -U cascadenik
+	sudo apt-get install python-psycopg2 python-shapely
 		
 INSTALLING AND SETTING UP A POSTGIS-ENABLED POSTGRES DATABASE
 	
