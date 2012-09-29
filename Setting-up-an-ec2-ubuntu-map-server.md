@@ -92,3 +92,13 @@ INSTALLING AND SETTING UP A POSTGIS-ENABLED POSTGRES DATABASE
     
     Alternatively:
 	    http://wygoda.net/blog/postgis-template-database-ubuntu-1110/
+
+VIEW ON THE INTERNETS!
+
+19: sudo apt-get install apache2-mpm-prefork
+
+20. sudo a2enmod userdir
+
+    Note: "a2enmod" == "apache2 enable module"
+
+21. Make sure you have a public_html dir inside your usr dir.
