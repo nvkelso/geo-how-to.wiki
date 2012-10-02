@@ -6,6 +6,8 @@
 
 * [Map Label Style Manual](https://github.com/nvkelso/map-label-style-manual) - Abbreviations, nicknames, foreign terms, translations, transliterations, diacritical marks, suggested placements, and more
 
+* [Project „Multilingual Maps“ Design Documentation](http://wiki.openstreetmap.org/w/images/9/9e/Mlm-designdoc.pdf) - By Jochen Topf and Tim Alder, via OSM.
+
 ## Tips in Cascadenik
 
 tk tk tk
