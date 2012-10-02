@@ -196,3 +196,7 @@ Here is an example for  USGS DRGs, see  Virtual Format Tutorial for detailed syn
 ###Import into PostGIS directly, using Python bindings
 
 See this Gist from @migurski: https://gist.github.com/3778300
+
+###Use Python ORG bindings for direct import into PostGIS
+
+http://www.gdal.org/ogr/drv_pg.html
