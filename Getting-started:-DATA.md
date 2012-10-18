@@ -82,7 +82,10 @@ _Encoding conversion will *only work* as of GDAL 1.9.x._
 
     ogr2ogr \
         --config OGR_ENABLE_PARTIAL_REPROJECTION TRUE --config SHAPE_ENCODING WINDOWS-1252 \
-        -t_srs "+proj=merc +a=6378137 +b=6378137 +lat_ts=0.0 +lon_0=0.0 +x_0=0.0 +y_0=0 +k=1.0 +units=m     +nadgrids=@null +no_defs" -lco ENCODING=UTF-8 -clipsrc -180 -85.05112878 180 85.05112878 -segmentize 1 -skipfailures outfile.shp infile.shp
+        -t_srs "+proj=merc +a=6378137 +b=6378137 +lat_ts=0.0 +lon_0=0.0 +x_0=0.0 +y_0=0 +k=1.0 \
+        +units=m +nadgrids=@null +no_defs" -lco ENCODING=UTF-8 \
+        -clipsrc -180 -85.05112878 180 85.05112878 -segmentize 1 -skipfailures \
+        outfile.shp infile.shp
 
 ##Other data
 
