@@ -76,9 +76,7 @@ _Spherical mercator extent and projection ([ref](http://proj.maptools.org/faq.ht
     EXTENT="-180 -85.05112878 180 85.05112878"
     P900913="+proj=merc +a=6378137 +b=6378137 +lat_ts=0.0 +lon_0=0.0 +x_0=0.0 +y_0=0 +k=1.0 +units=m +nadgrids=@null +no_defs"
 
-_Use http://trac.osgeo.org/gdal/wiki/ConfigOptions#OGR_ENABLE_PARTIAL_REPROJECTION_
-_and clip source to include only data within spherical mercator world square._
-_Encoding conversion will *only work* as of GDAL 1.9.x._
+_Use http://trac.osgeo.org/gdal/wiki/ConfigOptions#OGR_ENABLE_PARTIAL_REPROJECTION and clip source to include only data within spherical mercator world square. Encoding conversion will *only work* as of GDAL 1.9.x. Also note -segmentize 1 adds vertex every 1 degree distance on lines for better reprojection fidelity._
 
     ogr2ogr \
         --config OGR_ENABLE_PARTIAL_REPROJECTION TRUE --config SHAPE_ENCODING WINDOWS-1252 \
