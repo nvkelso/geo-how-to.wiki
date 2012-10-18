@@ -25,7 +25,7 @@ Often data is pre-process to prepare it for rendering. Sometimes to make it look
 
 ###Small areas
 
-* **[Metro Extracts](http://metro.teczno.com/)** - Get OSM data extracts for big cities world wide in small chunks (mb instead of gb). Updated monthly.
+* **[Metro Extracts](http://metro.teczno.com/)** - Get OSM data extracts for big cities world wide in small chunks (mb instead of gb). Formats include XML, PBF, and osm2pgsql + imposm shapefiles. Includes coastline shapefile option. Updated monthly.  
 
 * **[BBBike extracts](http://extract.bbbike.org/)** - Allows you to extracts areas from Planet.osm in OSM, PBF, Garmin, Osmand or ESRI shapefile format. The maximum area size is 16,000,000 square km, or 768MB file size. It takes between 10-30 minutes to extract an area. You will be notified by e-mail if your extract is ready for download.
 
