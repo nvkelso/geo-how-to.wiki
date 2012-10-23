@@ -158,11 +158,10 @@ Commit as usual during the project:
 
 When you've made a local change, it's one step:
 
-8. `git svn dcommit` # push your local changes to SVN
+8. `git stash save && git svn dcommit && git stash pop` # push your local changes to SVN
 
 To get someone else's changes:
 
-9. `git svn fetch`
-10. `git svn rebase`
+9. git stash save && git svn fetch && git svn rebase && git stash pop
 
 Now the everything should be back in sync. 
