@@ -162,6 +162,6 @@ When you've made a local change, it's one step:
 
 To get someone else's changes:
 
-9. git stash save && git svn fetch && git svn rebase && git stash pop
+9. `git stash save && git svn fetch && git svn rebase && git stash pop`
 
 Now the everything should be back in sync. 
