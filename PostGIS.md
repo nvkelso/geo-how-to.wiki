@@ -97,8 +97,8 @@ Other sources, less helpful, only for debugging: [Aaron's tips here »](https://
      
      _Need help reprojecting your data? See [OGR guide »](https://github.com/nvkelso/geo-how-to/wiki/OGR-to-reproject,-modify-Shapefiles)_
      
-**OUTDATED, use ogr2ogr instead**
-    shp2pgsql -dID -s 900913 import.shp <destination_table> | psql -U <username> -d <my_new_db_name>
+**OUTDATED, use ogr2ogr instead!** 
+        shp2pgsql -dID -s 900913 import.shp <destination_table> | psql -U <username> -d <my_new_db_name>
 
 
 #Importing data into PostGIS
