@@ -126,7 +126,7 @@ Other sources, less helpful, only for debugging: [Aaron's tips here »](https://
       PG:"dbname='<db_name>' user='<user_name>'" \
       infile_path_name
 
-    **outdated**
+**outdated**
     shp2pgsql -dID -s 900913 countyp020.shp destination_table_name | psql -U psql_username -d psql_databasename
 
 Note: 4326 is geographic. 900913 is web mercator. This the the input (existing) projection of the data.
