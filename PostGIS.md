@@ -123,7 +123,7 @@ Other sources, less helpful, only for debugging: [Aaron's tips here »](https://
       -clipsrc -180 -85.05112878 180 85.05112878 \
       -nlt MULTILINESTRING \
       -nln <destination_table> \
-      PG:"dbname='<dbname>' user='<username>'" \
+      PG:"dbname='<db_name>' user='<user_name>'" \
       infile_path_name
 
     **outdated**
