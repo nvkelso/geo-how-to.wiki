@@ -115,8 +115,8 @@ Other sources, less helpful, only for debugging: [Aaron's tips here »](https://
 
 ###Load shapefiles (SHP) into PosGIS using SHP2PGSQL:
 
-    [Gist demoing SHP > PostGIS using OGR bindings »](https://gist.github.com/3949335)
-    Importing SHPs of Windows 1252 into UTF PostGIS using ORG's PostGIS driver (not shp2pgsql)
+[Gist demoing SHP > PostGIS using OGR bindings »](https://gist.github.com/3949335)
+Importing SHPs of Windows 1252 into UTF PostGIS using ORG's PostGIS driver (not shp2pgsql)
 
     **outdated**
     shp2pgsql -dID -s 900913 countyp020.shp destination_table_name | psql -U psql_username -d psql_databasename
