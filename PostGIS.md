@@ -122,8 +122,8 @@ Other sources, less helpful, only for debugging: [Aaron's tips here »](https://
       -lco GEOMETRY_NAME=geometry -lco ENCODING="Windows 1252" \
       -clipsrc -180 -85.05112878 180 85.05112878 \
       -nlt MULTILINESTRING \
-      -nln target_table_name \
-      PG:"dbname='smugmug' user='smugmug'" \
+      -nln <destination_table> \
+      PG:"dbname='<dbname>' user='<username>'" \
       infile_path_name
 
     **outdated**
