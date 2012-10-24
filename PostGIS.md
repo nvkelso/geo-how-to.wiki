@@ -115,8 +115,16 @@ Other sources, less helpful, only for debugging: [Aaron's tips here »](https://
 
 ###Load shapefiles (SHP) into PosGIS using SHP2PGSQL:
 
-[Gist demoing SHP > PostGIS using OGR bindings »](https://gist.github.com/3949335)
-Importing SHPs of Windows 1252 into UTF PostGIS using ORG's PostGIS driver (not shp2pgsql)
+[Gist demoing SHP > PostGIS using OGR bindings »](https://gist.github.com/3949335) Importing SHPs of Windows 1252 into UTF PostGIS using ORG's PostGIS driver (not shp2pgsql). Assumes web Mercator. If not web Mercator, then use `-t_srs "EPSG:4326"` and remove `-clipsrc -180 -85.05112878 180 85.05112878`.
+
+    ogr2ogr -t_srs EPSG:900913 -f PostgreSQL \
+      -overwrite \
+      -lco GEOMETRY_NAME=geometry -lco ENCODING="Windows 1252" \
+      -clipsrc -180 -85.05112878 180 85.05112878 \
+      -nlt MULTILINESTRING \
+      -nln target_table_name \
+      PG:"dbname='smugmug' user='smugmug'" \
+      infile_path_name
 
     **outdated**
     shp2pgsql -dID -s 900913 countyp020.shp destination_table_name | psql -U psql_username -d psql_databasename
