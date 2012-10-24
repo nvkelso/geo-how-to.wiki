@@ -97,6 +97,7 @@ Other sources, less helpful, only for debugging: [Aaron's tips here »](https://
      
      _Need help reprojecting your data? See []OGR guide »](https://github.com/nvkelso/geo-how-to/wiki/OGR-to-reproject,-modify-Shapefiles)_
      
+     **OUTDATED, use ogr2ogr instead**
         shp2pgsql -dID -s 900913 import.shp <destination_table> | psql -U <username> -d <my_new_db_name>
 
 
@@ -114,6 +115,10 @@ Other sources, less helpful, only for debugging: [Aaron's tips here »](https://
 
 ###Load shapefiles (SHP) into PosGIS using SHP2PGSQL:
 
+    [Gist demoing SHP > PostGIS using OGR bindings »](https://gist.github.com/3949335)
+    Importing SHPs of Windows 1252 into UTF PostGIS using ORG's PostGIS driver (not shp2pgsql)
+
+    **outdated**
     shp2pgsql -dID -s 900913 countyp020.shp destination_table_name | psql -U psql_username -d psql_databasename
 
 Note: 4326 is geographic. 900913 is web mercator. This the the input (existing) projection of the data.
