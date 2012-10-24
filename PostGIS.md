@@ -95,7 +95,7 @@ Other sources, less helpful, only for debugging: [Aaron's tips here »](https://
 
      _Pro tip: Make sure your data is already in web Mercator projection (900913) before importing._
      
-     _Need help reprojecting your data? See []OGR guide »](https://github.com/nvkelso/geo-how-to/wiki/OGR-to-reproject,-modify-Shapefiles)_
+     _Need help reprojecting your data? See [OGR guide »](https://github.com/nvkelso/geo-how-to/wiki/OGR-to-reproject,-modify-Shapefiles)_
      
 **OUTDATED, use ogr2ogr instead**
     shp2pgsql -dID -s 900913 import.shp <destination_table> | psql -U <username> -d <my_new_db_name>
