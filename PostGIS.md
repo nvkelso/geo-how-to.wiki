@@ -390,3 +390,11 @@ Restart PostgreSQL:
 ###Stubborn tempalte_postgis databases
 
 If you have a stubborn template_postgis database, [tips on removing »](http://blog.kimiensoftware.com/2011/03/postgresql-dropping-a-template-database-47)
+
+###Comments in SQL
+
+Begin a line with `--` is the same as `//` in JS. No need to terminate the comment, applies to entire line
+
+###Continuing SQL onto a new line
+
+End a line with `\`
