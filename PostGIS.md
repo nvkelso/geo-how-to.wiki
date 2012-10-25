@@ -172,7 +172,7 @@ _Useful for sharing the results of your analysis with non-PostGIS users, or visu
 
     pgsql2shp -U user_name -f path_to_shapefile_to_export.shp source_database_name source_table_name
 
-###Dumping databases
+###Dumping entire databases
 
 _Useful for backing up PostGIS databases or moving PostGIS databases between machines._
 
@@ -187,11 +187,17 @@ _Useful for backing up PostGIS databases or moving PostGIS databases between mac
 * \> = pipe result
 * toner_dump.sql = name of file to save the dump in
 
+###Dumping just a table from the database
+
+_Useful for backing up PostGIS databases or moving PostGIS databases between machines._
+
+    pg_dump -C -v -U <user_name> -d <db_name> -t <table_name> > db_table_dump.sql
+
 ###Restoring databases
 
 _Paired with dumping, see above._
 
-    psql -d toner -U osm < toner_dump.sql
+    psql -U <user_name> -d <db_name> < db_table_dump.sql
 
 This is confusing. I think you can just pipe the dump back in, as shown in the code snippit above. pgRestore seems to be something else beyond this.
 
