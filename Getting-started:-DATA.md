@@ -51,7 +51,7 @@ Often data is pre-process to prepare it for rendering. Sometimes to make it look
 
 Another:
 
-        imposm -c 3 -U <user_name> -d <db_name> -m <mapping_file.py> --overwrite-cache --read --write osm-planet-test-areas.pbf
+        imposm -c 3 -U <user_name> -d <db_name> -m <mapping_file.py> --overwrite-cache --read --write --deploy-production-tables osm-planet-test-areas.pbf osm-planet-test-areas.pbf
 
 * [osmfilter](https://github.com/nvkelso/geo-how-to/wiki/Osmfilter) - Similar.
 
