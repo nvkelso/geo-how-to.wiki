@@ -215,6 +215,10 @@ _Helpful when your project's psql user is different than your unix account user 
 
     ALTER TABLE tablename RENAME TO newtablename;
 
+###Delete a table:
+
+    DROP TABLE tablename;
+
 ###RegEx for PostSQL quick prep insert
 
 Find (with GREP turned on in BBEdit):
