@@ -176,7 +176,7 @@ _Useful for sharing the results of your analysis with non-PostGIS users, or visu
 
 _Useful for backing up PostGIS databases or moving PostGIS databases between machines._
 
-    pg_dump -C -v -U osm toner > toner_dump.sql
+    pg_dump -C -v -U <user_name> <db_name> > db_dump.sql
 
 **pg_dump HINTS** | [Further reading »](http://www.postgresql.org/docs/8.1/static/app-pgdump.html)
 
@@ -191,7 +191,7 @@ _Useful for backing up PostGIS databases or moving PostGIS databases between mac
 
 _Useful for backing up PostGIS databases or moving PostGIS databases between machines._
 
-    pg_dump -C -v -U <user_name> -d <db_name> -t <table_name> > db_table_dump.sql
+    pg_dump -C -v -U <user_name> <db_name> -t <table_name> > db_table_dump.sql
 
 ###Restoring databases
 
