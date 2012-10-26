@@ -175,3 +175,8 @@ Aerial
 photos
 
 *Approximate real width on ground of a pencil line on a map – harder pencils give a finer line
+
+#Map Projections
+
+https://github.com/Citytracking/CountyOSM/blob/sketch-county-papers/state-planes.txt
+https://github.com/Citytracking/CountyOSM/blob/sketch-county-papers/counties-06-california.sh
