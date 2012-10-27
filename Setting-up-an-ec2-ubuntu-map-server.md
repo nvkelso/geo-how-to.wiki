@@ -1,4 +1,5 @@
 SETTING UP UBUNTU 11.10 (Oneiric) EC2 INSTANCE
+----------------------------------------------
 
 1. Log in at [console.aws.amazon.com][1]
 
@@ -29,6 +30,7 @@ CONFIGURE THE EC2 INSTANCE
 	    sudo apt-get install python-pip
 
 INSTALLING MAPNIK
+-----------------
 
 13. `sudo apt-get update`
 
@@ -94,8 +96,9 @@ INSTALLING AND SETTING UP A POSTGIS-ENABLED POSTGRES DATABASE
 	http://wygoda.net/blog/postgis-template-database-ubuntu-1110/
 
 VIEW ON THE INTERNETS!
+----------------------
 
-19: `sudo apt-get install apache2-mpm-prefork`
+19. `sudo apt-get install apache2-mpm-prefork`
 
 20. `sudo a2enmod userdir`
 
@@ -104,4 +107,4 @@ VIEW ON THE INTERNETS!
 21. Make sure you have a public_html dir inside your usr dir.
 
 [1]: http://console.aws.amazon.com
-[2]: alestic.com
+[2]: http://alestic.com
