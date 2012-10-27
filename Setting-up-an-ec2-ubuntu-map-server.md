@@ -1,8 +1,8 @@
 SETTING UP UBUNTU 11.10 (Oneiric) EC2 INSTANCE
 
-1. Log in at console.aws.amazon.com
+1. Log in at [console.aws.amazon.com][1]
 
-2. Go to alestic.com and choose Ubuntu 11.10 Oneiric EBS boot (us-east-1)
+2. Go to [alestic.com][2] and choose Ubuntu 11.10 Oneiric EBS boot (us-east-1)
 
 3. Choose instance type Medium and availability zone us-east-1d.
 
@@ -91,14 +91,17 @@ INSTALLING AND SETTING UP A POSTGIS-ENABLED POSTGRES DATABASE
         https://github.com/nvkelso/geo-how-to/wiki/PostGIS
     
     Alternatively:
-	    http://wygoda.net/blog/postgis-template-database-ubuntu-1110/
+	http://wygoda.net/blog/postgis-template-database-ubuntu-1110/
 
 VIEW ON THE INTERNETS!
 
-19: sudo apt-get install apache2-mpm-prefork
+19: `sudo apt-get install apache2-mpm-prefork`
 
-20. sudo a2enmod userdir
+20. `sudo a2enmod userdir`
 
     Note: "a2enmod" == "apache2 enable module"
 
 21. Make sure you have a public_html dir inside your usr dir.
+
+[1]: http://console.aws.amazon.com
+[2]: alestic.com
