@@ -14,6 +14,7 @@ SETTING UP UBUNTU 11.10 (Oneiric) EC2 INSTANCE
 7. Launch your instance
 
 CONFIGURE THE EC2 INSTANCE
+--------------------------
 
 8. Log into the server with: 
 
@@ -52,6 +53,7 @@ INSTALLING MAPNIK
     	sudo apt-get install python-psycopg2 python-shapely
 		
 INSTALLING AND SETTING UP A POSTGIS-ENABLED POSTGRES DATABASE
+-------------------------------------------------------------
 	
 16. `sudo apt-get install postgresql-9.1 postgresql-server-dev-9.1 postgresql-contrib-9.1 postgresql-9.1-postgis`
 
