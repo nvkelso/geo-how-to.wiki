@@ -398,3 +398,24 @@ Begin a line with `--` is the same as `//` in JS. No need to terminate the comme
 ###Continuing SQL onto a new line
 
 End a line with `\`
+
+###Fixing a bad spatial reference id (projection) on a table
+
+This is hopefully fixed in PostGIS 2.0?!?
+
+    \d geometry_columns;
+    insert into geometry_columns (f_table_catalog, f_table_schema, f_table_name, f_geometry_column, coord_dimension, srid, type) values ('', 'public', 'roads_skeletron', 'geometry', 2, 900914, 'MULTILINESTRING');
+    select * from geometry_columns;
+    UPDATE geometry_columns SET srid = 900913 WHERE srid = 900914;
+    
+    select addgeometrycolumn('ne_10m_admin_1_states_provinces_lines_shp', 'tmp_geom', 900913, 'MULTILINESTRING', 2);
+    update ne_10m_admin_1_states_provinces_lines_shp  set tmp_geom  = SetSRID(geometry, 900913); 
+    alter table ne_10m_admin_1_states_provinces_lines_shp rename column geometry to old_geometry;
+    \d ne_10m_admin_1_states_provinces_lines_shp 
+    alter table ne_10m_admin_1_states_provinces_lines_shp rename column tmp_geom to geometry;
+    select * from geometry_columns where f_table_name = 'ne_10m_admin_1_states_provinces_lines_shp';
+    update geometry_columns set f_table_name ='old_geometry' where f_table_name ='geometry';
+    update geometry_columns set f_table_name ='geometry' where f_table_name ='tmp_geom';
+    select * from geometry_columns where f_table_name = 'ne_10m_admin_1_states_provinces_lines_shp';
+    
+    alter table ne_10m_admin_1_states_provinces_lines_shp drop column old_geometry;
