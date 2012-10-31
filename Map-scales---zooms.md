@@ -178,5 +178,6 @@ photos
 
 #Map Projections
 
-https://github.com/Citytracking/CountyOSM/blob/sketch-county-papers/state-planes.txt
-https://github.com/Citytracking/CountyOSM/blob/sketch-county-papers/counties-06-california.sh
+* [EPSG Projection Extent Polygons](http://info.ogp.org.uk/geomatics/polygons/main.html) - For coordinate reference systems and for coordinate transformations in the EPSG Dataset, the geographic extent of the area of applicability is described. In a mapping application, using the polygons will greatly reduce the risk of inappropriate CRS selection. It will also minimise the risk of applying the geodetic data to inappropriate areas.
+* [USA State Planes](https://github.com/Citytracking/CountyOSM/blob/sketch-county-papers/state-planes.txt)
+* [California counties](https://github.com/Citytracking/CountyOSM/blob/sketch-county-papers/counties-06-california.sh)
