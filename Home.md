@@ -48,7 +48,7 @@ _Looking for an overview of OSM instead? Check out the [Switch2osm](http://switc
 
 * [Viewing map tiles in desktop GIS apps](https://github.com/nvkelso/geo-how-to/wiki/Viewing map tiles in desktop GIS apps) - For QGIS, ArcGIS, and Manifold.
 
-* [Map scales/zooms, coordinate systems](https://github.com/nvkelso/geo-how-to/wiki/Map-scales---zooms) - Web maps have 20 preset scales, learn these “zoom” levels and their natural scale equivelents.
+* [Map scales/zooms, coordinate systems](https://github.com/nvkelso/geo-how-to/wiki/Map-scales---zooms) - Web maps have 20 preset scales, learn these “zoom” levels and their natural scale equivelents. Also more general map projections.
 
 * [Generalize your data](https://github.com/nvkelso/geo-how-to/wiki/Generalize your data) - Seriously. Your maps will look better and load faster.
 
