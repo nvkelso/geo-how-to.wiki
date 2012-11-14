@@ -419,3 +419,7 @@ This is hopefully fixed in PostGIS 2.0?!?
     select * from geometry_columns where f_table_name = 'ne_10m_admin_1_states_provinces_lines_shp';
     
     alter table ne_10m_admin_1_states_provinces_lines_shp drop column old_geometry;
+
+#Where does PostGIS install itself on Macs?
+
+* [postgresql Mac installers wiki »](https://wiki.postgresql.org/wiki/Installers/Mac_OS_X)
