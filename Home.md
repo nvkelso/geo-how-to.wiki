@@ -23,6 +23,7 @@ _Looking for an overview of OSM instead? Check out the [Switch2osm](http://switc
 
 * [When tiles aren't enough](https://github.com/nvkelso/geo-how-to/wiki/Print-and-big-map-images) - Use your web map stylesheet to render larger raster images and export to PDF, EPS, and SVG.
 
+* [Tutorials](http://github.com/nvkelso/geo-how-to/wiki/Tutorials) - From Dymo, PostGIS, to Imposm.
 
 ## Mapping
 
