@@ -1,1 +1,2 @@
 * [Installing Imposm Using Postgres.app and osm-bright from MapBox](https://github.com/nvkelso/geo-how-to/wiki/Installing Imposm Using Postgres.app and osm-bright from MapBox) - By Nate Irwin and Mamata Akella, National Park Service.
+* [Improving Park Label Placement with Dymo and TileMill](http://www.nps.gov/npmap/blog/improving-park-label-placement-with-dymo-and-tilemill.html) - By Mamata Akella, National Park Service.
