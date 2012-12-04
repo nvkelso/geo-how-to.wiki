@@ -12,6 +12,8 @@ Mike Bostock has a great demo showing this visually: http://bost.ocks.org/mike/s
 
 * [Bloch](https://github.com/migurski/bloch) - Pyhthon tool for simplifying linework in polygonal geographic datasources. Inspired by MapShaper.org, Bloch can load OGR-compatible data sources and simplify the linework while preserving topology. The simplify() method accepts tolerances in map units, so simplification can be performed by known amounts with predictable outcomes.
 
+* [TopoJSON](https://github.com/mbostock/topojson) - TopoJSON is an extension of GeoJSON that encodes topology. Rather than representing geometries discretely, geometries in TopoJSON files are stitched together from shared line segments called arcs. This technique is similar to Matt Bloch’s MapShaper and the Arc/Info Export format, .e00. TopoJSON is substantially more compact than GeoJSON. A shapefile of U.S. counties is 2.2M as a GeoJSON file, but only 436K as a boundary mesh, a reduction of 80.4% even without simplification. TopoJSON can also be more efficient to render since shared control points need only be projected once.
+
 ##Inkscape
 
 [Inkscape](http://inkscape.org) is an OS app for vector graphics, particularly nice for SVG. Apparently it can generalize SHP files? 
