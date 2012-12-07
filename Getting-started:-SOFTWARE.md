@@ -25,6 +25,8 @@ See also: [Don’t Panic: An Absolute Beginner’s Guide to Building a Map Serve
 
 * [GIS Look for Mac](http://cartography.oregonstate.edu/gislook/) - GISLook and GISMeta are plugins for Mac OS X 10.5 and higher that show GIS data in the Finder and other applications. Including vector data like SHP, e00, adf, BIL, Essi ASCII grid (.asc), binary grid (.fld with .hdr file), PGM, SRTM (.hgt and .dem), Surfer Grid (.grd), and USGS DEM (.dem).
 
+* [Postgres.app for Mac](http://postgresapp.com/) - the `easiest way to run PostgreSQL and PostGIS on the Mac` and supported by Heroku Postgres.
+
 * [ArcGIS-OGR plugin](https://github.com/RBURHUM/arcgis-ogr) - The GDAL/OGR Plugin for ArcMap adds read support to any of the vector formats supported by GDAL/OGR.
 
 ###Tutorials:
