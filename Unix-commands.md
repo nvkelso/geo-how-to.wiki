@@ -51,3 +51,8 @@
 **How to make a file executable (chmod 755):**
 
 `chmod 755 filename`
+
+**Make this directory writeable**
+
+`sudo chgrp -R admin .` << to make sure it's in the right group, not always nec.
+`sudo chmod -R g+w .`
