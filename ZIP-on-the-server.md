@@ -23,4 +23,5 @@ After, use Transmit to copy ZIP to local machine
 ## TAR and BZip
 
 Uncompress / extract files:
+
 `tar -jxvf filename.tar.bz2`
