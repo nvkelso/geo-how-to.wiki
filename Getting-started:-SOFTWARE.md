@@ -8,6 +8,8 @@ If you don't have PostGIS or the rest of the open gis stack installed, check out
 
 See also: [Don’t Panic: An Absolute Beginner’s Guide to Building a Map Server](http://www.axismaps.com/blog/2012/01/dont-panic-an-absolute-beginners-guide-to-building-a-map-server/) - targeting Ubuntu on Rackspace Cloud Server. PostGIS, Mapnik, and TileStache are covered.
 
+[GeoDjango has a good Ubuntu step-thru »](https://code.djangoproject.com/wiki/GeoDjangoUbuntuInstall)
+
 * Python 2.6+ (might need to upgrade the default version that ships with Mac OS X)
 * PostGIS (a nasty install process, required to give TileStache a shapefile after “importing” it into PostGIS).
 * TileStache (has some dependencies)
