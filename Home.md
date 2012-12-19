@@ -86,7 +86,7 @@ _Looking for an overview of OSM instead? Check out the [Switch2osm](http://switc
 
 * [OpenStreetMap](https://github.com/nvkelso/geo-how-to/wiki/OpenStreetMap) - aka OSM. How to import it and explore the tag universe.
 
-* [Geocoding](https://github.com/nvkelso/geo-how-to/wiki/Geocoding) - This is the one hard part about going open source geo.
+* [Geocoding](https://github.com/nvkelso/geo-how-to/wiki/Geocoding) - To geocode is the hardest part about going open source geo.
 
 * [Routing](https://github.com/nvkelso/geo-how-to/wiki/Routing) - The MapQuest Open API returns routing based on OSM data
 
