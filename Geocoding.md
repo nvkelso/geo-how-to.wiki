@@ -1,4 +1,4 @@
-This is the one hard part about going open source geo.
+To geocode is the hardest part about going open source geo.
 
 ### Web services:
 
