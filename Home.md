@@ -56,17 +56,19 @@ _Looking for an overview of OSM instead? Check out the [Switch2osm](http://switc
 
 ### Tools of the trade:
 
+* [D3.js](http://www.smartjava.org/content/using-d3js-visualize-gis) - A robust data visualization library with built in geography support. Bostock has a [great map tutorial](http://bost.ocks.org/mike/map/), too.
+
 * [QGIS](https://github.com/nvkelso/geo-how-to/wiki/QGIS) - The open source alternative to ArcMap, but not as industrial strength. It's a GUI for composing maps and doing simple analysis.
 
 * [PostGIS](https://github.com/nvkelso/geo-how-to/wiki/PostGIS) - Store your geography in a spatial database (kinda the open source version of an Esri GeoDB). Faster than raw SHP files when speed matters. Storage default for OSM data.
 
 * [OGR, GDAL](https://github.com/nvkelso/geo-how-to/wiki/OGR-to-reproject,-modify-Shapefiles) - Reproject, sort, filter and otherwise modify Shapefiles and other vector map data formats. GDAL for raster. These are amazingly powerful.
 
+* [TileMill](http://mapbox.com/tilemill/) - Desktop "web" app with an easy installer, powered by Mapnik and Carto. From Development Seed / MapBox.
+
 * [Mapnik](https://github.com/nvkelso/geo-how-to/wiki/Mapnik) - Draw web map tiles, industrial strength.
 
 * [TileStache](https://github.com/nvkelso/geo-how-to/wiki/TileStache) - Cache web map tiles, from Stamen.
-
-* [TileMill](http://mapbox.com/tilemill/) - Desktop "web" app with an easy installer, powered by Mapnik and Carto. From Development Seed / MapBox.
 
 * [Dymo](https://github.com/nvkelso/geo-how-to/wiki/Dymo) - Create beautiful map labels, from Stamen. Like Annotation from ArcGIS.
 
@@ -77,8 +79,6 @@ _Looking for an overview of OSM instead? Check out the [Switch2osm](http://switc
 * [Merge SHPs, GeoJSON, and more into single files](https://gist.github.com/3759113) - Good tool from Dane. [Alternative](https://gist.github.com/3759608) from Mike.
 
 * [GeoJSON](https://github.com/nvkelso/geo-how-to/wiki/GeoJSON) - Make it smaller. Giving your data the precision it's accuracy deserves.
-
-* [D3.js](http://www.smartjava.org/content/using-d3js-visualize-gis) - A robust data visualization library with built in geography support.
 
 * [Kartograph](http://kartograph.org/) - Kartograph is a new framework for building interactive vector map applications without Google Maps or any other mapping service. It was created with the needs of designers and data journalists in mind. Tons of map projections, gracefully degrades to IE7. Great for thematic maps that are smaller scale than 1:250,000.
 
