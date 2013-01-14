@@ -225,6 +225,10 @@ _Helpful when your project's psql user is different than your unix account user 
 
     DROP TABLE tablename;
 
+###Delete all rows from a table:
+
+    DELETE FROM tablename;
+
 ###RegEx for PostSQL quick prep insert
 
 Find (with GREP turned on in BBEdit):
