@@ -43,11 +43,11 @@ M       high-zoom-cities.html
 
 **Add all the new stuff:**
 
-`svn add `svn st | egrep '^\?' | cut -d ' ' -f 8``
+    `svn add `svn st | egrep '^\?' | cut -d ' ' -f 8``
 
 **Remove all the missing junk:**
 
-`svn rm `svn st | egrep '^\!' | cut -d ' ' -f 8``
+    `svn rm `svn st | egrep '^\!' | cut -d ' ' -f 8``
 
 `svn rm --force renders/mid-zoom-world-*pdf`
 
