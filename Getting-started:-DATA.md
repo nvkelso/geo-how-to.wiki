@@ -96,5 +96,5 @@ _Use http://trac.osgeo.org/gdal/wiki/ConfigOptions#OGR_ENABLE_PARTIAL_REPROJECTI
 
 ##Data conversion between formats
 
-* [OGR/GDAL](http://www.gdal.org/ogr/) is your friend.
+* [OGR/GDAL](http://www.gdal.org/ogr/) is your friend. [Installing](https://github.com/nvkelso/geo-how-to/wiki/Getting-started:-SOFTWARE) tips, [usage](https://github.com/nvkelso/geo-how-to/wiki/OGR-to-reproject,-modify-Shapefiles) tips.
 * [liberating e00 coverages](http://avce00.maptools.org/) - avce00.maptools.org is good.
