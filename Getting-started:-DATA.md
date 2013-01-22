@@ -93,3 +93,8 @@ _Use http://trac.osgeo.org/gdal/wiki/ConfigOptions#OGR_ENABLE_PARTIAL_REPROJECTI
 
 * Often you can get GIS map data from your local or state government.
 * [From PDF data to map »](http://sproke.blogspot.com/2012/07/from-pdf-to-map.html?spref=tw)
+
+##Data conversion between formats
+
+* [OGR/GDAL](http://www.gdal.org/ogr/) is your friend.
+* [liberating e00 coverages](http://avce00.maptools.org/) - avce00.maptools.org is good.
