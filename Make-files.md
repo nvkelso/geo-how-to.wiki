@@ -17,4 +17,4 @@ Note: use the -j4 flag to use four processes (geo only has 4 cores)
 `http://localhost/~me/projectname/index.html`
 
 
-**IBM has a good [manual of basic unix commands](http://publib.boulder.ibm.com/infocenter/pseries/v5r3/index.jsp?topic=/com.ibm.aix.cmds/doc/aixcmds1/basename.htm) in plain English with examples that can be called from Makefiles (like `basename` for referencing file objects).
+**IBM has a good [manual of basic unix commands](http://publib.boulder.ibm.com/infocenter/pseries/v5r3/index.jsp?topic=/com.ibm.aix.cmds/doc/aixcmds1/basename.htm)** in plain English with examples that can be called from Makefiles (like `basename` for referencing file objects).
