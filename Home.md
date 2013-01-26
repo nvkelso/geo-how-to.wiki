@@ -94,6 +94,7 @@ _Looking for an overview of OSM instead? Check out the [Switch2osm](http://switc
 
 * [Land cover](https://github.com/nvkelso/geo-how-to/wiki/Land cover) - set of utilities for processing classified TIF images and colorizing techniques to indicate type (or presence) of vegetation and land use.
 
+* [Wicket](http://geojam.net/static/wicket/doc/) - View WKT geometries on web map.
 
 ## Unix command line
 
