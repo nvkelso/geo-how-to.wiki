@@ -6,6 +6,8 @@ Alternative guide: [Install git, add it to the path](http://superuser.com/questi
 
 [Another GIT reference »](http://gitref.org/index.html)
 
+[When to commit, init commit and readmes](http://arstechnica.com/information-technology/2013/01/when-should-i-make-the-first-commit-to-source-control/)
+
 **To check a project out:**
 
 `git clone git@github.com:Citytracking/toner.git toner`
