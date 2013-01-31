@@ -32,6 +32,15 @@
 
     $ ssh -gvN -L 5433:localhost:5432 geo.stamen
 
+**Kill all active python processes**
+
+sudo killall -9 python
+
+**Kill all active postgres processes**
+
+sudo killall -9 postgres
+
+
 **Screen**
 
 * [Manage Terminal sessions, between restarts](http://www.slac.stanford.edu/grp/cd/soft/epics/extensions/iocConsole/screen.1.html) - 
