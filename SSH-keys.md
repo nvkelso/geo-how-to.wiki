@@ -67,4 +67,4 @@ Add:
 
 ##Agent forwarding
 
-Seutp agent forwarding (either by using `ssh -A` or adding `ForwardAgent yes` to $HOME/.ssh/config) and it will transparently use the keys set up on your local machine.
+Setup agent forwarding (either by using `ssh -A` or adding `ForwardAgent yes` to $HOME/.ssh/config) and it will transparently use the keys set up on your local machine.
