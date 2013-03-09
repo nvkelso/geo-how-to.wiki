@@ -435,3 +435,4 @@ This is hopefully fixed in PostGIS 2.0?!?
 #Optimizing Postgres settings
 
 * [pgtune](https://github.com/gregs1104/pgtune) - Specifically for memory settings based on larger RAM.
+* [setting larger system kernal memory options, on mac](http://www.caktusgroup.com/blog/2009/08/13/setting-postgresqls-shmmax-in-mac-os-x-105-leopard/)
