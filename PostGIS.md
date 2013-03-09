@@ -427,3 +427,7 @@ This is hopefully fixed in PostGIS 2.0?!?
 #Where does PostGIS install itself on Macs?
 
 * [postgresql Mac installers wiki »](https://wiki.postgresql.org/wiki/Installers/Mac_OS_X)
+
+#Recover from bad Postgres shutdown / corrupt logs / server won't start:
+
+`sudo -u postgres pg_resetxlog -f /usr/local/pgsql-9.1/data/`
