@@ -431,3 +431,7 @@ This is hopefully fixed in PostGIS 2.0?!?
 #Recover from bad Postgres shutdown / corrupt logs / server won't start:
 
 `sudo -u postgres pg_resetxlog -f /usr/local/pgsql-9.1/data/`
+
+#Optimizing Postgres settings
+
+* [pgtune](https://github.com/gregs1104/pgtune) - Specifically for memory settings based on larger RAM.
