@@ -7,7 +7,7 @@ Slippy maps on the web have two parts:
 
 You can use your own tiles even if you use the Google Maps API. Mixing and matching image tiles and API frameworks is a-okay.
 
-**Further reading:** Tom McWrite has a [good writeup »](http://macwright.org/2012/05/15/how-web-maps-work.html)
+**Further reading:** Tom MacWright has a [good writeup »](http://macwright.org/2012/05/15/how-web-maps-work.html)
 
 ***
 
