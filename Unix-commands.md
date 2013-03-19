@@ -1,3 +1,5 @@
+[Big list of basic UNIX commands »](http://www.tutorialspoint.com/unix/unix-useful-commands.htm) 
+
 [Another list over there »](http://mmb.pcb.ub.es/~carlesfe/unix/tricks.txt) - Unix tricks
 
 **map ports, useful for MapBox, PostGIS on other machines, etc**
