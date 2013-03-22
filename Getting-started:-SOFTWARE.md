@@ -4,6 +4,10 @@ Looking instead for a general overview of charting, mapping, and other data viz 
 
 ### Command line tools:
 
+[Installing Open Geo Software from Source »](https://github.com/nvkelso/geo-how-to/wiki/Installing-Open-Geo-Software-from-Source)
+
+But if you're just getting started...
+
 If you don't have PostGIS or the rest of the open gis stack installed, check out [ultimate osx geo install guide](http://bit.ly/WLViWc) by @tokumine. For the Mac, you'll want to download most packages from [KingChaos](http://www.kyngchaos.com/software:frameworks).
 
 See also: [Don’t Panic: An Absolute Beginner’s Guide to Building a Map Server](http://www.axismaps.com/blog/2012/01/dont-panic-an-absolute-beginners-guide-to-building-a-map-server/) - targeting Ubuntu on Rackspace Cloud Server. PostGIS, Mapnik, and TileStache are covered.
