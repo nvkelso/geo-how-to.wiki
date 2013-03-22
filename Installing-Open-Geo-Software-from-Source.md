@@ -1,17 +1,18 @@
 (back to [general Software](https://github.com/nvkelso/geo-how-to/wiki/Getting-started:-SOFTWARE) section)
 
-Really this is a revised copy of the general software page stubbed out for Seth to finish!
+Really this is a revised copy of the general software page stubbed out for Seth to finish! Assumes Mac OS X.
 
 #General
 
-* [Homebrew](http://mxcl.github.com/homebrew/) is good for installing general Unix software on the Mac.
-* [PIP](http://www.pip-installer.org/en/latest/) is good for installing Python tools.
+* [XCode](https://developer.apple.com/xcode/): Compiling source code into binary applications. Once XCode is installed, make sure to also install the [command line tools](http://stackoverflow.com/questions/9329243/xcode-4-4-command-line-tools).
+* [Homebrew](http://mxcl.github.com/homebrew/): installing general Unix software on the Mac.
+* [PIP](http://www.pip-installer.org/en/latest/): installing Python tools.
 
 # Specific packages
 
 ## Python 2.7
 
-Your machine might come with an older version, upgrade fist. 
+Your machine might come with an older version, upgrade fist. Not everything is Python 3.x compatible yet so we're sticking with 2.7 for the time being.
 
 ## GDAL/OGR
 
