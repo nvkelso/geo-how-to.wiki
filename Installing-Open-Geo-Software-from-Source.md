@@ -18,9 +18,11 @@ Your machine might come with an older version, upgrade fist. Not everything is P
 
 This and it's dependencies, which are installed automatically, is the general workhorse for open source geo.
 
-Basic GDAL/OGR install:
+**Basic GDAL/OGR install:**
 
     brew install gdal
+
+**Advanced GDAL/OGR install:**
 
 If you want full awesomeness with FileGeoDB support and new cutting edge features:
 
