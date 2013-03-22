@@ -2,18 +2,45 @@
 
 Really this is a revised copy of the general software page stubbed out for Seth to finish!
 
-###General:
+#General
 
 * [Homebrew](http://mxcl.github.com/homebrew/) is good for installing general Unix software on the Mac.
 * [PIP](http://www.pip-installer.org/en/latest/) is good for installing Python tools.
 
-## OGR via GDAL with latest and FileGDB support:
+# Specific packages
+
+## Python 2.7
+
+Your machine might come with an older version, upgrade fist. 
+
+## GDAL/OGR
+
+This and it's dependencies, which are installed automatically, is the general workhorse for open source geo.
+
+Basic GDAL/OGR install:
+
+    brew install gdal
+
+If you want full awesomeness with FileGeoDB support and new cutting edge features:
 
 1. Download and install the [Esri FileGDB API](http://blog.burhum.com/post/34851795066/installing-gdal-ogr-with-filegdb-support-on-osx-with) as described by Ragi. Don't worry about the aliasing (soft links) bits.
 
 2. `brew install gdal --enable-unsupported -complete --with-postgres --HEAD` - HEAD gets you the development version which is pretty stable and has all the latest goodies. Postgres because it's for big geo data, enable unsupported for FileGDB, complete for more file formats.
 
-###Setting up your shell environment (bash assumed here):
+## Shapely
+
+Most basic operations (and a some super complex!) can be undertaken in Python using Shapely.
+
+    pip install Shapely
+
+## Fiona
+
+When OGR is better, but is ugly. A better python interface for OGR (see above).
+
+    pip install Fiona
+
+
+#Setting up your shell environment (bash assumed here):
 
 This file sets up your Terminal session settings:
 
