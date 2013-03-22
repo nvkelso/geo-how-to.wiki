@@ -2,6 +2,9 @@
 
 Really this is a revised copy of the general software page stubbed out for Seth to finish! Assumes Mac OS X.
 
+Reference more from here:
+http://www.axismaps.com/blog/2012/01/dont-panic-an-absolute-beginners-guide-to-building-a-map-server/
+
 #General
 
 * [XCode](https://developer.apple.com/xcode/): Compiling source code into binary applications. Once XCode is installed, make sure to also install the [command line tools](http://stackoverflow.com/questions/9329243/xcode-4-4-command-line-tools).
@@ -43,6 +46,14 @@ Most basic operations (and a some super complex!) can be undertaken in Python us
 When OGR is better, but is ugly. A better python interface for OGR (see above).
 
     pip install Fiona
+
+## Mapnik (version 2)
+
+Download and run the [Mac installer »](https://github.com/downloads/mapnik/mapnik/mapnik-v2.1.0.dmg)
+
+## TileStache
+
+tk tk tk 
 
 ## Postgres & PostGIS & PGAdmin3
 
