@@ -13,3 +13,63 @@ Really this is a revised copy of the general software page stubbed out for Seth 
 
 2. `brew install gdal --enable-unsupported -complete --with-postgres --HEAD` - HEAD gets you the development version which is pretty stable and has all the latest goodies. Postgres because it's for big geo data, enable unsupported for FileGDB, complete for more file formats.
 
+###Setting up your shell environment (bash assumed here):
+
+This file sets up your Terminal session settings:
+
+    /Users/your_username/.bash_profile
+    
+_Note: This file is invidible, so you'll need to find it or type `nano ~/.bash_profile` on the command line._
+
+Let's edit it!
+
+    #Only this one should be postfixed with :$PATH
+    export PATH=/usr/local/bin:/usr/local/sbin:$PATH
+
+Subsequent path exports should have the reverse structure, like:
+
+    export PATH=$PATH:/Library/Frameworks/GDAL.framework/Programs
+    export PATH=$PATH:/Library/Frameworks/Mapnik.framework/Programs
+
+If you get lost in VIM, try Nano for your default text editor:
+
+    export EDITOR=nano
+    export VISUAL=nano
+
+If you **GIT** on the command line, let's use pretty colors to improve legibility.
+
+First in the bash profile:
+
+    source /usr/local/etc/bash_completion
+    
+    function __git_status_flag {
+      git_status="$(git status 2> /dev/null)"
+      remote_pattern="^# Your branch is (.*) of"
+      diverge_pattern="# Your branch and (.*) have diverged"
+      if [[ ! ${git_status} =~ "nothing to commit" ]]; then
+        state="⚡"
+        spacer=" "
+      fi
+     
+      if [[ ${git_status} =~ ${remote_pattern} ]]; then
+        spacer=" "
+        if [[ ${BASH_REMATCH[1]} == "ahead" ]]; then
+          remote="↑"
+        else
+          remote="↓"
+        fi
+      fi
+     
+      if [[ ${git_status} =~ ${diverge_pattern} ]]; then
+        remote="↕"
+        spacer=" "
+      fi
+     
+      echo "${state}${remote}${spacer}"
+    }
+     
+    PS1='\[\e[32m\]\u@\[\e[1m\]\h\[\e[22m\]:\[\e[1;34m\]\w\[\e[22;35m\]$(__git_ps1 " [\[\e[33m\]$(__git_status_flag)\[\e[35m\]%s]")\[\e[33m\] \$ \[\e[0m\]'
+
+Second, we need to install `bash_completion`:
+
+    brew install bash-completion
