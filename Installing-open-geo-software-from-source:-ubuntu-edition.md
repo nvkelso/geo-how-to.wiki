@@ -1,3 +1,5 @@
+(back to [general Software](https://github.com/nvkelso/geo-how-to/wiki/Getting-started:-SOFTWARE) section)
+
 Assumes EC2 but run with it!
 
 #Setting Up Ubuntu 11.10 (Oneiric) EC2 Instance
