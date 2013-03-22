@@ -43,13 +43,13 @@ HEAD gets you the development version which is pretty stable and has all the lat
 
 tk tk tk. Right now brew is fucked, so KyngChaos for a while yet.
 
-## Shapely
+## [Shapely](http://toblerity.github.com/shapely/)
 
 Most basic operations (and a some super complex!) can be undertaken in Python using Shapely.
 
     pip install Shapely
 
-## Fiona
+## [Fiona](https://github.com/sgillies/Fiona)
 
 When OGR is better, but is ugly. A better python interface for OGR (see above).
 
