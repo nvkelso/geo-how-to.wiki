@@ -8,7 +8,7 @@ Looking instead for a general overview of charting, mapping, and other data viz 
 
 [Mac edition](https://github.com/nvkelso/geo-how-to/wiki/Installing-Open-Geo-Software-from-Source:-Mac-Edition) • [Ubuntu edition](https://github.com/nvkelso/geo-how-to/wiki/Installing-Open-Geo-Software-from-Source:-Ubuntu-Edition)
 
-But if you're just getting started...
+_But if you're just getting started..._
 
 If you don't have PostGIS or the rest of the open gis stack installed, check out [ultimate osx geo install guide](http://bit.ly/WLViWc) by @tokumine. For the Mac, you'll want to download most packages from [KingChaos](http://www.kyngchaos.com/software:frameworks).
 
