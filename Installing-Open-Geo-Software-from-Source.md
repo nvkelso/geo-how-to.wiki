@@ -21,7 +21,7 @@ After Python is updated, let's install developer tools:
 
     sudo easy_install python-dev
 
-## GDAL/OGR
+## GDAL/OGR/GEOS
 
 This and it's dependencies, which are installed automatically, is the general workhorse for open source geo.
 
