@@ -39,6 +39,10 @@ If you want full awesomeness with FileGeoDB support and new cutting edge feature
 
 HEAD gets you the development version which is pretty stable and has all the latest goodies. Postgres because it's for big geo data, enable unsupported for FileGDB, complete for more file formats.
 
+## QGIS
+
+tk tk tk. Right now brew is fucked, so KyngChaos for a while yet.
+
 ## Shapely
 
 Most basic operations (and a some super complex!) can be undertaken in Python using Shapely.
