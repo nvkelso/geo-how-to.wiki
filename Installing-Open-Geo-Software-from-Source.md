@@ -17,6 +17,10 @@ http://www.axismaps.com/blog/2012/01/dont-panic-an-absolute-beginners-guide-to-b
 
 Your machine might come with an older version, upgrade fist. Not everything is Python 3.x compatible yet so we're sticking with 2.7 for the time being.
 
+After Python is updated, let's install developer tools:
+
+    sudo easy_install python-dev
+
 ## GDAL/OGR
 
 This and it's dependencies, which are installed automatically, is the general workhorse for open source geo.
@@ -53,7 +57,19 @@ Download and run the [Mac installer »](https://github.com/downloads/mapnik/mapn
 
 ## TileStache
 
-tk tk tk 
+First some dependencies:
+
+    sudo pip install -U werkzeug
+    sudo pip install -U simplejson
+    sudo pip install -U modestmaps
+
+Optional dependencies:
+
+    sudo pip install -U pil
+
+Now the main application:
+
+    sudo easy_install tilestache
 
 ## Postgres & PostGIS & PGAdmin3
 
