@@ -1,8 +1,9 @@
 (back to [general Software](https://github.com/nvkelso/geo-how-to/wiki/Getting-started:-SOFTWARE) section)
 
-General:
+###General:
 
-Brew is good. PIP is good.
+* Brew is good. 
+* PIP is good.
 
 ## OGR via GDAL with latest and FileGDB support:
 
