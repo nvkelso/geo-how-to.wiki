@@ -4,7 +4,7 @@ Looking instead for a general overview of charting, mapping, and other data viz 
 
 ### Command line tools:
 
-[Installing Open Geo Software from Source »](https://github.com/nvkelso/geo-how-to/wiki/Installing-Open-Geo-Software-from-Source)
+[Installing Open Geo Software from Source is best »](https://github.com/nvkelso/geo-how-to/wiki/Installing-Open-Geo-Software-from-Source)
 
 But if you're just getting started...
 
