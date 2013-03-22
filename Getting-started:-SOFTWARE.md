@@ -16,6 +16,8 @@ See also: [Don’t Panic: An Absolute Beginner’s Guide to Building a Map Serve
 
 [Same for PostGIS 2.0 »](http://trac.osgeo.org/postgis/wiki/UsersWikiPostGIS20Ubuntu1204)
 
+or [Postgress.app for Mac](http://postgresapp.com/)
+
 * Python 2.6+ (might need to upgrade the default version that ships with Mac OS X)
 * PostGIS (a nasty install process, required to give TileStache a shapefile after “importing” it into PostGIS).
 * TileStache (has some dependencies)
