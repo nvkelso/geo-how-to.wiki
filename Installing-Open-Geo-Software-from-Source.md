@@ -101,7 +101,7 @@ Second, we need to install `bash_completion`:
 
     brew install bash-completion
 
-###Troubleshooting
+#Troubleshooting
 
 1. Bad / partial / aborted brew install * leaves won't let you finish install:
 
