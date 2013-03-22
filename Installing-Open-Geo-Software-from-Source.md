@@ -40,6 +40,54 @@ When OGR is better, but is ugly. A better python interface for OGR (see above).
 
     pip install Fiona
 
+## Postgres & PostGIS & PGAdmin3
+
+tk tk tk 
+
+Make sure your to add these locations to your home directory's bash profile path
+
+    cd ~
+
+    #Add postgres binary path to your bash profile
+    echo "export PATH=$PATH:/usr/local/pgsql/bin" >> .bash_profile
+    
+    #Add a postgres data directory variable to your environment
+    echo "export PGDATA=/usr/local/pgsql/data" >> .bash_profile
+
+### psycopg2
+
+For accessing Postgres from Python:
+
+    sudo easy_install psycopg2
+
+### CREATE SCRIPTS TO START AND STOP POSTGRES
+
+For some reason, it’s not clear how to stop and start postgres from OSX, and using the kyngchaos binaries doesn’t seem to properly start them (or at least it didn’t on my machine). I think this was due to the permissions not being set properly on the data directory.
+
+Go to your home directory
+
+    cd ~
+
+    #create scripts to start/stop postgres && set permissions on them
+    echo "sudo launchctl load /Library/LaunchDaemons/org.postgresql.postgres.plist" >> start_pg.sh
+
+    echo "sudo launchctl unload /Library/LaunchDaemons/org.postgresql.postgres.plist" >> stop_pg.sh
+    chmod 755 start_pg.sh
+    chmod 755 stop_pg.sh
+
+Finally, you should be able to start and stop postgres (check the activity monitor for postgres processes, making sure to view “all processes”) by running:
+
+    ./start_pg.sh
+
+    #and to stop:
+    ./stop_pg.sh</code
+
+from your home directory. If you can't see the postgres process in your activity monitor, let me know!)
+
+### INITIALISE DATABASE
+
+Ok, assuming we have postgres up and running and all the bindings sorted, we are ready to initialise our DB for our first project. At this point, I recommend following along from step 2 of the official [geoDjango guide](http://code.google.com/p/geodjango-basic-apps/wiki/GeographicAdminQuickStart).
+
 
 #Setting up your shell environment (bash assumed here):
 
@@ -58,6 +106,11 @@ Subsequent path exports should have the reverse structure, like:
 
     export PATH=$PATH:/Library/Frameworks/GDAL.framework/Programs
     export PATH=$PATH:/Library/Frameworks/Mapnik.framework/Programs
+
+If you installed Postgres above:
+
+    export PATH=$PATH:/usr/local/pgsql/bin
+    export PGDATA=/usr/local/pgsql/data
 
 If you get lost in VIM, try Nano for your default text editor:
 
