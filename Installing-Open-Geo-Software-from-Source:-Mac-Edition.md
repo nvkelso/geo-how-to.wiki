@@ -1,4 +1,4 @@
-(back to [general Software](https://github.com/nvkelso/geo-how-to/wiki/Getting-started:-SOFTWARE) section)
+(back to [general Software](https://github.com/nvkelso/geo-how-to/wiki/Getting-started:-SOFTWARE) section). [Switch to the Ubuntu version »](https://github.com/nvkelso/geo-how-to/wiki/Installing-Open-Geo-Software-from-Source%3A-Ubuntu-Edition/)
 
 Really this is a revised copy of the general software page stubbed out for Seth to finish! Assumes Mac OS X.
 
