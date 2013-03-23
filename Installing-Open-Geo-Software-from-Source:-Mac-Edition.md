@@ -33,7 +33,7 @@ This and it's dependencies, which are installed automatically, is the general wo
 
 If you want full awesomeness with FileGeoDB support and new cutting edge features:
 
-1. Download and install the [Esri FileGDB API](http://blog.burhum.com/post/34851795066/installing-gdal-ogr-with-filegdb-support-on-osx-with) as described by Ragi. Don't worry about the aliasing (soft links) bits.
+1. Download and install the [Esri FileGDB API](http://blog.burhum.com/post/34851795066/installing-gdal-ogr-with-filegdb-support-on-osx-with) as [described](http://blog.burhum.com/post/34851795066/installing-gdal-ogr-with-filegdb-support-on-osx-with) by Ragi. Don't worry about the aliasing (soft links) bits.
 
 2. `brew install gdal --enable-unsupported -complete --with-postgres --HEAD`
 
