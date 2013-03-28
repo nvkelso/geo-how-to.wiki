@@ -48,7 +48,7 @@ sudo add-apt-repository -y ppa:mapnik/v2.1.0 && sudo apt-get update
 sudo apt-get install -y libmapnik
 ```
 
-# Install Mapnik 2.2 (nightly builds with expanded raster support)
+# Or install Mapnik 2.2 (nightly builds with expanded raster support)
 
 ```bash
 sudo add-apt-repository -y ppa:mapnik/nightly-trunk && sudo apt-get update
