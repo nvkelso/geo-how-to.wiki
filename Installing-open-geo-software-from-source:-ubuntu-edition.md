@@ -34,6 +34,13 @@ Assumes EC2 but run with it!
 sudo apt-get install -y build-essential python-software-properties
 ```
 
+# Install GDAL 1.9.1 (stable)
+
+```bash
+sudo add-apt-repository -y ppa:ubuntugis/ppa && sudo apt-get update
+sudo apt-get install gdal-bin
+```
+
 # Install Mapnik 2.1 (stable)
 
 ```bash
@@ -41,11 +48,11 @@ sudo add-apt-repository -y ppa:mapnik/v2.1.0 && sudo apt-get update
 sudo apt-get install -y libmapnik
 ```
 
-# Install Mapnik 2.2 (nightly builds)
+# Install Mapnik 2.2 (nightly builds with expanded raster support)
 
 ```bash
 sudo add-apt-repository -y ppa:mapnik/nightly-trunk && sudo apt-get update
-sudo apt-get install libmapnik
+sudo apt-get install -y libmapnik
 ```
 
 # Install TileStache
