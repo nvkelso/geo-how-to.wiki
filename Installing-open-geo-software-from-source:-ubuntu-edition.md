@@ -59,9 +59,9 @@ sudo apt-get install -y libmapnik
 
 ```bash
 sudo apt-get install -y python-dev python-pip
-sudo apt-get install -y python-imaging gunicorn python-mapnik
+sudo apt-get install -y python-cssutils python-imaging gunicorn python-mapnik
 sudo apt-get install -y python-psycopg2 python-shapely
-sudo pip install tilestache cssutils cascadenik
+sudo pip install tilestache cascadenik
 ```
 
 # Installing And Setting Up A PostGIS-Enabled PostgreSQL Database
