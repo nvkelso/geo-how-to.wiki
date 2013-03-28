@@ -38,7 +38,7 @@ sudo apt-get install -y build-essential python-software-properties
 
 ```bash
 sudo add-apt-repository -y ppa:ubuntugis/ppa && sudo apt-get update
-sudo apt-get install gdal-bin
+sudo apt-get install -y gdal-bin
 ```
 
 # Install Mapnik 2.1 (stable)
