@@ -20,7 +20,7 @@ Assumes EC2 but run with it!
 
 #Configure The EC2 Instance
 
-8. Log into the server with `ssh -i your-keypair ubuntu@<public-dns` (Make sure your in the .ssh directory)
+8. Log into the server with `ssh -i /path/to/keypair ubuntu@<public-dns>`
 
 9. `sudo apt-get update`
 
