@@ -20,7 +20,7 @@ Assumes EC2 but run with it!
 
 #Configure The EC2 Instance
 
-8. Log into the server with `ssh -i your-keypair ubuntu@public-dns` (Make sure your in the .ssh directory)
+8. Log into the server with `ssh -i your-keypair ubuntu@<public-dns` (Make sure your in the .ssh directory)
 
 9. `sudo apt-get update`
 
@@ -28,33 +28,28 @@ Assumes EC2 but run with it!
 
 11. `sudo apt-get install git --fix-missing`
 
-12. Get package tools: `sudo apt-get install python-pip`
+# Install Prerequisites
 
-#Installing Mapnik
+1. `sudo apt-get install -y build-essential python-software-properties`
 
-15. `sudo apt-get update`
+# Install Mapnik 2.1 (stable)
 
-18. Go to [https://github.com/mapnik/mapnik/wiki/UbuntuInstallation](https://github.com/mapnik/mapnik/wiki/UbuntuInstallation)
+1. `sudo add-apt-repository -y ppa:mapnik/v2.1.0 && sudo apt-get update`
+2. `sudo apt-get install -y libmapnik`
 
-    To install the stable version of Mapnik 2.x:
-	
-	    sudo add-apt-repository ppa:mapnik/nightly-2.1
-		sudo apt-get update
-		sudo apt-get install libmapnik mapnik-utils python-mapnik
+# Install Mapnik 2.2 (nightly builds)
 
-#Installing TileStache
+1. `sudo add-apt-repository -y ppa:mapnik/nightly-trunk && sudo apt-get update`
+2. `sudo apt-get install libmapnik`
 
-19. Get TileStache set up:
-		
-		sudo easy_install -U gunicorn		
-		sudo apt-get install python-imaging
-		sudo pip install -U modestmaps
-		sudo pip install -U tilestache
-		sudo pip install -U cssutils
-		sudo pip install -U cascadenik
-		sudo apt-get install python-psycopg2 python-shapely
-		
-#Installing And Setting Up A Postgis-Enabled Postgres Database
+# Install TileStache
+
+1. `sudo apt-get install -y python-dev python-pip`
+2. `sudo apt-get install -y python-imaging gunicorn python-mapnik`
+3. `sudo apt-get install -y python-psycopg2 python-shapely`
+3. `sudo pip install tilestache cssutils cascadenik`
+
+# Installing And Setting Up A PostGIS-Enabled PostgreSQL Database
 	
 20.	`sudo apt-get install postgresql-9.1 postgresql-server-dev-9.1 postgresql-contrib-9.1 postgresql-9.1-postgis`
 
