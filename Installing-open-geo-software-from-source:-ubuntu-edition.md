@@ -30,24 +30,32 @@ Assumes EC2 but run with it!
 
 # Install Prerequisites
 
-1. `sudo apt-get install -y build-essential python-software-properties`
+```bash
+sudo apt-get install -y build-essential python-software-properties
+```
 
 # Install Mapnik 2.1 (stable)
 
-1. `sudo add-apt-repository -y ppa:mapnik/v2.1.0 && sudo apt-get update`
-2. `sudo apt-get install -y libmapnik`
+```bash
+sudo add-apt-repository -y ppa:mapnik/v2.1.0 && sudo apt-get update
+sudo apt-get install -y libmapnik
+```
 
 # Install Mapnik 2.2 (nightly builds)
 
-1. `sudo add-apt-repository -y ppa:mapnik/nightly-trunk && sudo apt-get update`
-2. `sudo apt-get install libmapnik`
+```bash
+sudo add-apt-repository -y ppa:mapnik/nightly-trunk && sudo apt-get update
+sudo apt-get install libmapnik
+```
 
 # Install TileStache
 
-1. `sudo apt-get install -y python-dev python-pip`
-2. `sudo apt-get install -y python-imaging gunicorn python-mapnik`
-3. `sudo apt-get install -y python-psycopg2 python-shapely`
-3. `sudo pip install tilestache cssutils cascadenik`
+```bash
+sudo apt-get install -y python-dev python-pip
+sudo apt-get install -y python-imaging gunicorn python-mapnik
+sudo apt-get install -y python-psycopg2 python-shapely
+sudo pip install tilestache cssutils cascadenik
+```
 
 # Installing And Setting Up A PostGIS-Enabled PostgreSQL Database
 	
