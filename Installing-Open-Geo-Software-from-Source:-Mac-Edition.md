@@ -3,9 +3,9 @@
 Really this is a revised copy of the general software page stubbed out for Seth to finish! Assumes Mac OS X.
 
 Reference more from here:
-http://www.axismaps.com/blog/2012/01/dont-panic-an-absolute-beginners-guide-to-building-a-map-server/
+http://www.axismaps.com/blog/2012/01/dont-panic-an-absolute-beginners-guide-to-building-a-map-server/ and http://mojodna.net/2009/12/05/the-os-x-spatial-stack.html
 
-#General
+# General
 
 * [XCode](https://developer.apple.com/xcode/): Compiling source code into binary applications. Once XCode is installed, make sure to also install the [command line tools](http://stackoverflow.com/questions/9329243/xcode-4-4-command-line-tools).
 * [Homebrew](http://mxcl.github.com/homebrew/): installing general Unix software on the Mac.
@@ -100,6 +100,11 @@ Make sure your to add these locations to your home directory's bash profile path
 For accessing Postgres from Python:
 
     sudo easy_install psycopg2
+
+## Misc
+
+* avce00
+* pgdbf
 
 ### CREATE SCRIPTS TO START AND STOP POSTGRES
 
