@@ -77,7 +77,7 @@ sudo pip install tilestache cascadenik
 	Background reading:
 	    [https://help.ubuntu.com/11.10/serverguide/C/postgresql.html](https://help.ubuntu.com/11.10/serverguide/C/postgresql.html)
 
-	Confirm the following settings by edit the access permissions (or pico):
+	Confirm the following settings by editing the access permissions (or pico):
 
 		sudo vim /etc/postgresql/9.1/main/pg_hba.conf 
 	
@@ -94,9 +94,9 @@ sudo pip install tilestache cascadenik
         host    all             all             127.0.0.1/32            trust
         # IPv6 local connections:
         host    all             all             ::1/128                 trust
-        # Allow replication connections from localhost, by a user with the
+        # Allow replication connections from localhost, by a user with the replication privilege.
     
-    Then restart Postgrest so that takes effect, if neccesary:
+    Then restart Postgres so that takes effect, if necessary:
 
         sudo /etc/init.d/postgresql restart
 
