@@ -172,7 +172,7 @@ Note: 4326 is geographic. 900913 is web mercator. This the the input (existing) 
 
 _Useful for sharing the results of your analysis with non-PostGIS users, or visualizing results in another application._
 
-    pgsql2shp -U user_name -f path_to_shapefile_to_export.shp source_database_name source_table_name
+    pgsql2shp -u user_name -f path_to_shapefile_to_export.shp source_database_name source_table_name
 
 ###Dumping entire databases
 
@@ -201,7 +201,7 @@ _Paired with dumping, see above._
 
     psql -U <user_name> -d <db_name> < db_table_dump.sql
 
-This is confusing. I think you can just pipe the dump back in, as shown in the code snippit above. pgRestore seems to be something else beyond this.
+This is confusing. I think you can just pipe the dump back in, as shown in the code snippet above. pgRestore seems to be something else beyond this.
 
 **pgrestore HINTS** | [Further reading »](http://www.postgresql.org/docs/8.1/static/app-pgrestore.html)
 
@@ -215,7 +215,7 @@ _Helpful when your project's psql user is different than your unix account user 
 
 -U Connect to the database as the user username instead of the default.
 
-### Connecting to a specifc database
+### Connecting to a specific database
 
 -d Specifies the name of the database to connect to. This is equivalent to specifying dbname as the first non-option argument on the command line.
 
