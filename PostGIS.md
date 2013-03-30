@@ -10,6 +10,12 @@ To initially set up PostGIS we need to create a database called: `template_postg
 
 ##To create new PostGIS databases:
 
+###PostGIS 2.x
+
+    psql -d [yourdatabase] -c "CREATE EXTENSION postgis;"
+
+###PostGIS 1.x
+
 _Schuyler says: Follow Dane's setup below once, then:_
 
     createdb -U postgres -O <user_name> -T template_postgis <my_new_postgis_db_name>
@@ -21,6 +27,8 @@ _From Dane. Assumes Linux and Mac OS X, for Windows see SOURCE link below._
 
 _Instructions: Run all these on the command line, even the ones that don't look like commands. Copy, paste is your friend._
 
+###PostGIS 2.x and 1.x
+
 1. First, become the postgres user:
 
 	    sudo su - postgres
@@ -31,6 +39,8 @@ _Instructions: Run all these on the command line, even the ones that don't look 
 	    createuser osm                                              # or your project specific username
 	    # prompt: "Shall the new role be a superuser? (y/n)" y
    
+###PostGIS 1.x only
+
 3. Then create the template_postgis:
 
 	    # For PostGIS 1.5:
@@ -63,9 +73,9 @@ _Instructions: Run all these on the command line, even the ones that don't look 
     TROUBLESHOOTING: If you still are getting permission errors around table ownerships (eg: using Imposm), try this:
 
 	    psql -U postgres [databasename]
-	    smugmug=# alter table geometry_columns owner to [projectuser];
+	    # alter table geometry_columns owner to [projectuser];
 	    ALTER TABLE
-	    smugmug=# alter table spatial_ref_sys owner to [projectuser];
+	    # alter table spatial_ref_sys owner to [projectuser];
 	    ALTER TABLE
 	    \q
 
