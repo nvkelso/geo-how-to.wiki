@@ -266,4 +266,30 @@ Fiona is a better python interface for OGR (see above).
 sudo ARCHFLAGS='-arch x86_64' pip install Fiona
 ```
 
+## [TileStache](http://tilestache.org/)
+
+This will install TileStache and its dependencies (not including `werkzeug`?)
+
+```bash
+sudo pip install tilestache
+```
+
+## Mapnik
+
+First, install [XQuartz](http://xquartz.macosforge.org/landing/).  You can log out later.
+
+Next, install Mapnik.  If you need bleeding edge features, include `--HEAD`.
+
+```bash
+brew install mapnik --with-cairo --with-gdal --with-geos
+```
+
+## Miscellany
+
+`avce00` will convert E00s to binary coverages, which OGR is happier dealing with.  `pgdbf` will load DBFs into Postgres.
+
+```bash
+brew install avce00 pgdbf
+```
+
 ## QGIS
