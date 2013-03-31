@@ -225,7 +225,7 @@ These steps are known to work on 10.8 (Mountain Lion) and presumed to work on 10
 sudo easy_install pip
 ```
 
-## GDAL/OGR
+## [GDAL/OGR](http://gdal.org/)
 
 * (optional) Install the esri File Geodatabase API to enable GDAL support for FileGDBs (created with ArcGIS >= 10.x).  h/t [Ragi](http://blog.burhum.com/post/34851795066/installing-gdal-ogr-with-filegdb-support-on-osx-with)
   * Download the [esri File Geodatabase API for Mac](http://resources.arcgis.com/content/geodatabases/10.0/file-gdb-download) (you'll need an esri account).
@@ -274,7 +274,7 @@ This will install TileStache and its dependencies (not including `werkzeug`?)
 sudo pip install tilestache
 ```
 
-## Mapnik
+## [Mapnik](http://mapnik.org/)
 
 First, install [XQuartz](http://xquartz.macosforge.org/landing/).  You can log out later.
 
