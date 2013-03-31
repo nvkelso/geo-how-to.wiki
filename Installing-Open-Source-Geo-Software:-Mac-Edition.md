@@ -219,12 +219,10 @@ These steps are known to work on 10.8 (Mountain Lion) and presumed to work on 10
 * Install [Xcode](http://itunes.apple.com/us/app/xcode/id497799835?ls=1&mt=12) from the Mac App Store.
 * Install the Xcode Command Line Tools by opening Xcode, Xcode → Preferences → Downloads → Components → "Install" button to the right of "Command Line Tools".
 * Install [Homebrew](http://mxcl.github.com/homebrew/) by following the directions at that link.
-* Override the system-installed Python by installing it from Homebrew (this seems to be necessary in order for Shapely and Fiona to link properly):
+* Install `pip`:
 
 ```bash
-brew install python --framework --universal
-pip install --upgrade distribute
-pip install --upgrade pip
+sudo easy_install pip
 ```
 
 ## GDAL/OGR
