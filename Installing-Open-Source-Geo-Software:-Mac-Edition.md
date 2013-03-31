@@ -255,7 +255,7 @@ echo 'export PYTHONPATH=$PYTHONPATH:/usr/local/lib/python2.7/site-packages' >> ~
 Most basic operations (and a some super complex!) can be undertaken in Python using Shapely.
 
 ```bash
-sudo pip install Shapely
+sudo ARCHFLAGS='-arch x86_64' pip install Shapely
 ``
 
 ## [Fiona](https://github.com/sgillies/Fiona)
@@ -263,7 +263,7 @@ sudo pip install Shapely
 Fiona is a better python interface for OGR (see above).
 
 ```bash
-sudo pip install Fiona
+sudo ARCHFLAGS='-arch x86_64' pip install Fiona
 ```
 
 ## QGIS
