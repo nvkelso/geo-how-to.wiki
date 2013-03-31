@@ -242,7 +242,7 @@ brew install gdal --complete --enable-unsupported --with-postgres
 * Add `/usr/local/lib/python2.7/site-packages` to your `PYTHONPATH`.  This is but one way to achieve this:
 
 ```bash
-echo "export PYTHONPATH=$PYTHONPATH:/usr/local/lib/python2.7/site-packages" >> ~/.bash_profile
+echo 'export PYTHONPATH=$PYTHONPATH:/usr/local/lib/python2.7/site-packages' >> ~/.bash_profile
 ```
 
 ## QGIS
