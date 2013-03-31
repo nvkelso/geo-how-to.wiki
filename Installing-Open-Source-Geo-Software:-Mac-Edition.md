@@ -223,8 +223,8 @@ These steps are known to work on 10.8 (Mountain Lion) and presumed to work on 10
 ## GDAL/OGR
 
 1. (optional) Install the esri File Geodatabase API to enable GDAL support for FileGDBs (created with ArcGIS >= 10.x).  h/t [Ragi](http://blog.burhum.com/post/34851795066/installing-gdal-ogr-with-filegdb-support-on-osx-with)
-1a. Download the [esri File Geodatabase API for Mac](http://resources.arcgis.com/content/geodatabases/10.0/file-gdb-download) (you'll need an esri account).
-1b. Copy it to `/usr/local`:
+  1. Download the [esri File Geodatabase API for Mac](http://resources.arcgis.com/content/geodatabases/10.0/file-gdb-download) (you'll need an esri account).
+  2. Copy it to `/usr/local`:
 
 ```bash
 cd /tmp
@@ -239,7 +239,7 @@ cp -R /tmp/FileGDB_API/lib/* /usr/local/lib/
 brew install gdal --complete --enable-unsupported --with-postgres
 ```
 
-2a. Add `/usr/local/lib/python2.7/site-packages` to your `PYTHONPATH`.  This is but one way to achieve this:
+  1. Add `/usr/local/lib/python2.7/site-packages` to your `PYTHONPATH`.  This is but one way to achieve this:
 
 ```bash
 echo "export PYTHONPATH=$PYTHONPATH:/usr/local/lib/python2.7/site-packages" >> ~/.bash_profile
