@@ -284,6 +284,17 @@ Next, install Mapnik.  If you need bleeding edge features, include `--HEAD`.
 brew install mapnik --with-cairo --with-gdal --with-geos
 ```
 
+## Quantum QGIS
+
+```bash
+brew tap homebrew/science
+brew install pyqt
+brew install qgis --with-grass --with-postgis
+brew linkapps
+mkdir -p ~/.MacOSX
+defaults write ~/.MacOSX/environment.plist PYTHONPATH -string "/usr/local/lib/python2.7/site-packages"
+```
+
 ## Miscellany
 
 `avce00` will convert E00s to binary coverages, which OGR is happier dealing with.  `pgdbf` will load DBFs into Postgres.
@@ -291,5 +302,3 @@ brew install mapnik --with-cairo --with-gdal --with-geos
 ```bash
 brew install avce00 pgdbf
 ```
-
-## QGIS
