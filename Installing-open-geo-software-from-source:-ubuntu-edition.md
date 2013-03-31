@@ -70,6 +70,22 @@ sudo apt-get install -y python-psycopg2 python-shapely
 sudo pip install tilestache cascadenik
 ```
 
+#Shapely
+
+Most basic operations (and a some super complex!) can be undertaken in Python using Shapely.
+
+```bash
+pip install Shapely
+```
+
+#Fiona
+
+When OGR is better, but is ugly. A better python interface for OGR (see above).
+
+```bash
+pip install Fiona
+```
+
 # Installing And Setting Up A PostGIS-Enabled PostgreSQL Database
 	
 20.	`sudo apt-get install postgresql-9.1 postgresql-server-dev-9.1 postgresql-contrib-9.1 postgresql-9.1-postgis`
