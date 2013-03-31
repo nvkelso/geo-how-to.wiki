@@ -216,15 +216,15 @@ These steps are known to work on 10.8 (Mountain Lion) and presumed to work on 10
 
 ## Prerequisites
 
-1. Install [Xcode](http://itunes.apple.com/us/app/xcode/id497799835?ls=1&mt=12) from the Mac App Store.
-2. Install the Xcode Command Line Tools by opening Xcode, Xcode → Preferences → Downloads → Components → "Install" button to the right of "Command Line Tools".
-3. Install [Homebrew](http://mxcl.github.com/homebrew/) by following the directions at that link.
+* Install [Xcode](http://itunes.apple.com/us/app/xcode/id497799835?ls=1&mt=12) from the Mac App Store.
+* Install the Xcode Command Line Tools by opening Xcode, Xcode → Preferences → Downloads → Components → "Install" button to the right of "Command Line Tools".
+* Install [Homebrew](http://mxcl.github.com/homebrew/) by following the directions at that link.
 
 ## GDAL/OGR
 
-1. (optional) Install the esri File Geodatabase API to enable GDAL support for FileGDBs (created with ArcGIS >= 10.x).  h/t [Ragi](http://blog.burhum.com/post/34851795066/installing-gdal-ogr-with-filegdb-support-on-osx-with)
-  1. Download the [esri File Geodatabase API for Mac](http://resources.arcgis.com/content/geodatabases/10.0/file-gdb-download) (you'll need an esri account).
-  2. Copy it to `/usr/local`:
+* (optional) Install the esri File Geodatabase API to enable GDAL support for FileGDBs (created with ArcGIS >= 10.x).  h/t [Ragi](http://blog.burhum.com/post/34851795066/installing-gdal-ogr-with-filegdb-support-on-osx-with)
+  * Download the [esri File Geodatabase API for Mac](http://resources.arcgis.com/content/geodatabases/10.0/file-gdb-download) (you'll need an esri account).
+  * Copy it to `/usr/local`:
 
 ```bash
 cd /tmp
@@ -233,13 +233,13 @@ cp -R /tmp/FileGDB_API/include/* /usr/local/include/
 cp -R /tmp/FileGDB_API/lib/* /usr/local/lib/
 ```
 
-2. Install GDAL/OGR.  `--complete` may be omitted if you have simple needs (it installs the kitchen sink to work with a wide variety of formats).  `--enable-unsupported` may be omitted if you did not install the FileGDB API (and do not have other proprietary libraries for `gdal` to try linking to).  If you'd like the current development version, add `--HEAD`.  `--with-postgres` will install PostgreSQL.  This will take a while, especially if `--complete` was included.
+* Install GDAL/OGR.  `--complete` may be omitted if you have simple needs (it installs the kitchen sink to work with a wide variety of formats).  `--enable-unsupported` may be omitted if you did not install the FileGDB API (and do not have other proprietary libraries for `gdal` to try linking to).  If you'd like the current development version, add `--HEAD`.  `--with-postgres` will install PostgreSQL.  This will take a while, especially if `--complete` was included.
 
 ```bash
 brew install gdal --complete --enable-unsupported --with-postgres
 ```
 
-  1. Add `/usr/local/lib/python2.7/site-packages` to your `PYTHONPATH`.  This is but one way to achieve this:
+* Add `/usr/local/lib/python2.7/site-packages` to your `PYTHONPATH`.  This is but one way to achieve this:
 
 ```bash
 echo "export PYTHONPATH=$PYTHONPATH:/usr/local/lib/python2.7/site-packages" >> ~/.bash_profile
