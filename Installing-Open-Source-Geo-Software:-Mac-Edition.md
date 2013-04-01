@@ -284,7 +284,7 @@ Next, install Mapnik.  If you need bleeding edge features, include `--HEAD`.
 brew install mapnik --with-cairo --with-gdal --with-geos
 ```
 
-## Quantum QGIS
+## Quantum GIS
 
 ```bash
 brew tap homebrew/science
