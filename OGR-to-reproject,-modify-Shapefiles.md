@@ -207,5 +207,7 @@ JOINs
 
 OGR SQL supports a limited form of one to one JOIN. This allows records from a secondary table to be looked up based on a shared key between it and the primary table being queried. For instance, a table of city locations might include a nation_id column that can be used as a reference into a secondary nation table to fetch a nation name. A joined query might look like:
 
+```
 SELECT city.*, nation.name FROM city 
      LEFT JOIN nation ON city.nation_id = nation.id
+```
