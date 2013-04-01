@@ -297,8 +297,8 @@ defaults write ~/.MacOSX/environment.plist PYTHONPATH -string "/usr/local/lib/py
 
 ## Miscellany
 
-`avce00` will convert E00s to binary coverages, which OGR is happier dealing with.  `pgdbf` will load DBFs into Postgres.
+`avce00` will convert E00s to binary coverages, which OGR is happier dealing with.  `pgdbf` will load DBFs into Postgres.  `shapelib` includes some DBF and Shapefile utilities.
 
 ```bash
-brew install avce00 pgdbf
+brew install avce00 pgdbf shapelib
 ```
