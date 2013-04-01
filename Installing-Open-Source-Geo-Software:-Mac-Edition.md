@@ -256,7 +256,7 @@ Most basic operations (and a some super complex!) can be undertaken in Python us
 
 ```bash
 sudo ARCHFLAGS='-arch x86_64' pip install Shapely
-``
+```
 
 ## [Fiona](https://github.com/sgillies/Fiona)
 
