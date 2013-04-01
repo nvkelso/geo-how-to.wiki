@@ -101,6 +101,13 @@ For accessing Postgres from Python:
 
     sudo easy_install psycopg2
 
+### Making Postgres fast
+
+The defaults live in 1990s land. Upgrade your computer's gray matter!
+
+* Give Postgres [more system memory, lots!](http://www.postgresql.org/docs/9.2/static/kernel-resources.html) - More is better here, set to the total RAM on your machine.
+* TK: Postgres config file: set the shared ram for each worker to ~2 to 4 gigs, depending on your setup. More (4 gb) is better unless you're running multiple concurrent sessions and need to play nice (2 gb).
+
 ## Misc
 
 * avce00
