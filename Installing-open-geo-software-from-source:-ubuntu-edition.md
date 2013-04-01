@@ -1,4 +1,4 @@
-(back to [general Software](https://github.com/nvkelso/geo-how-to/wiki/Getting-started:-SOFTWARE) section). [Switch to the Mac version »](https://github.com/nvkelso/geo-how-to/wiki/Installing-Open-Geo-Software-from-Source%3A-Mac-Edition/)
+(back to [general Software](https://github.com/nvkelso/geo-how-to/wiki/Getting-started:-SOFTWARE) section). [Switch to the Mac version »](https://github.com/nvkelso/geo-how-to/wiki/Installing-Open-Source-Geo-Software:-Mac-Edition)
 
 Assumes EC2 but run with it!
 
