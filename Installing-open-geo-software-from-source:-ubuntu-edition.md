@@ -85,7 +85,7 @@ When OGR is better, but is ugly. A better python interface for OGR (see above).
 
 ```bash
 sudo apt-get install libgdal-dev
-pip install Fiona
+sudo pip install Fiona
 ```
 
 # Installing And Setting Up A PostGIS-Enabled PostgreSQL Database
