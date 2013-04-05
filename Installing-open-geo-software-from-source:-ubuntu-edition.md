@@ -96,6 +96,10 @@ sudo pip install Fiona
 	
 20.	`sudo apt-get install -y postgresql-contrib-9.1 postgresql-9.1-postgis`
 
+Make yourself a privileged user:
+
+21. `sudo -u postgres createuser -s -d -r $USER`
+
 21. Configure the postgres database
 	
 	Test you can log in to the database with:
