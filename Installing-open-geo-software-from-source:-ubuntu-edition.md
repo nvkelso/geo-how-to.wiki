@@ -31,7 +31,7 @@ Assumes EC2 but run with it!
 # Install Prerequisites
 
 ```bash
-sudo apt-get install -y build-essential python-software-properties
+sudo apt-get install -y build-essential python-software-properties software-properties-common
 ```
 
 # Install GDAL 1.9.1 (stable)
