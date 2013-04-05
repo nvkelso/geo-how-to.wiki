@@ -76,14 +76,15 @@ sudo pip install cascadenik
 Most basic operations (and a some super complex!) can be undertaken in Python using Shapely.
 
 ```bash
-pip install Shapely
+sudo apt-get install python-shapely
 ```
 
-#Fiona
+# Fiona
 
 When OGR is better, but is ugly. A better python interface for OGR (see above).
 
 ```bash
+sudo apt-get install libgdal-dev
 pip install Fiona
 ```
 
