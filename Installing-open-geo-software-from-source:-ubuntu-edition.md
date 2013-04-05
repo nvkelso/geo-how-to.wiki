@@ -67,7 +67,8 @@ sudo apt-get install -y libmapnik
 sudo apt-get install -y python-dev python-pip
 sudo apt-get install -y python-cssutils python-imaging gunicorn python-mapnik
 sudo apt-get install -y python-psycopg2 python-shapely
-sudo pip install tilestache cascadenik
+sudo pip install tilestache
+sudo pip install cascadenik
 ```
 
 #Shapely
