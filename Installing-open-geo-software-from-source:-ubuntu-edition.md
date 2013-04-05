@@ -71,7 +71,7 @@ sudo pip install tilestache
 sudo pip install cascadenik
 ```
 
-#Shapely
+# Shapely
 
 Most basic operations (and a some super complex!) can be undertaken in Python using Shapely.
 
@@ -87,6 +87,10 @@ When OGR is better, but is ugly. A better python interface for OGR (see above).
 sudo apt-get install libgdal-dev
 sudo pip install Fiona
 ```
+
+# osm2pgsql
+
+`sudo apt-get install -y osm2pgsql`
 
 # Installing And Setting Up A PostGIS-Enabled PostgreSQL Database
 	
