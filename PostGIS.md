@@ -178,7 +178,17 @@ Note: 4326 is geographic. 900913 is web mercator. This the the input (existing) 
 
 ##Exporting data from PostGIS
 
+###OGR/GDAL
+
+If you want your resulting SHP to be UTF-8, you must use ogr2ogr as pgsql2shp will convert to Windows-1252. The -s_srs and -t_srs must be specified if you want a PRJ file, too.
+
+```bash
+ogr2ogr -f "ESRI Shapefile" -lco ENCODING="UTF-8" -s_srs EPSG:4326 -t_srs EPSG:4326 outfile.shp PG:"host=local user=username dbname=databasename" -sql "SELECT * FROM tablename"
+```
+
 ###pgsql2shp
+
+**WARNING: not UTF-8 compliant. Use ogr2ogr, above. *** 
 
 _Useful for sharing the results of your analysis with non-PostGIS users, or visualizing results in another application._
 
