@@ -94,7 +94,7 @@ sudo pip install Fiona
 
 # Installing And Setting Up A PostGIS-Enabled PostgreSQL Database
 	
-20.	`sudo apt-get install -y postgresql-contrib-9.1 postgresql-9.1-postgis`
+20.	`sudo apt-get install -y postgresql postgresql-contrib-9.1 postgresql-9.1-postgis`
 
 Make yourself a privileged user:
 
