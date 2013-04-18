@@ -167,3 +167,10 @@ To get someone else's changes:
 9. `git stash save && git svn fetch && git svn rebase && git stash pop`
 
 Now the everything should be back in sync. 
+
+10. Make sure you have a consistent Github personality across all machines:
+
+    git config --global user.name "First Lastname"
+    git config --global user.email "you@mail.com"
+
+confirm by `cat ~/.gitconfig`.
