@@ -71,6 +71,12 @@ sudo pip install tilestache
 sudo pip install cascadenik
 ```
 
+Gotcha: If you later upgrade tilestache, it'll bork python-imaging (PIL). To fix:
+
+```bash
+sudo pip uninstall PIL
+```
+
 # Shapely
 
 Most basic operations (and a some super complex!) can be undertaken in Python using Shapely.
