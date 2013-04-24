@@ -54,6 +54,12 @@ sudo add-apt-repository -y ppa:mapnik/v2.1.0 && sudo apt-get update
 sudo apt-get install -y libmapnik
 ```
 
+If you have large shapefiles (SHP) you'll also want to run [shapeindex](https://github.com/mapnik/mapnik/tree/master/utils/shapeindex) on them to significantly speed up map rendering:
+
+```bash
+sudo apt-get install mapnik-utils
+```
+
 # Or install Mapnik 2.2 (nightly builds with expanded raster support)
 
 ```bash
