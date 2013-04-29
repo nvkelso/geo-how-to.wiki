@@ -47,9 +47,7 @@ sudo killall -9 postgres
 
 **Screen**
 
-* [Manage Terminal sessions, between restarts](http://www.slac.stanford.edu/grp/cd/soft/epics/extensions/iocConsole/screen.1.html) - 
-
-<script src="https://gist.github.com/nvkelso/5485267.js"></script>
+* [Manage Terminal sessions, between restarts](http://www.slac.stanford.edu/grp/cd/soft/epics/extensions/iocConsole/screen.1.html) - Better defaults for Screen [https://gist.github.com/nvkelso/5485267](gist) from @mojodna.
 
 **Shell Scripts**
 
