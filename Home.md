@@ -100,9 +100,9 @@ _Looking for an overview of OSM instead? Check out the [Switch2osm](http://switc
 
 * [Makefiles](https://github.com/nvkelso/geo-how-to/wiki/Make-files) - Key to organizing your workflow and making it repeatable.
 
-* [Python](https://github.com/nvkelso/geo-how-to/wiki/Python) - tk tk tk
+* [Python](https://github.com/nvkelso/geo-how-to/wiki/Python) - Makes almost everything else possible.
 
-* [General Unix commands](https://github.com/nvkelso/geo-how-to/wiki/Unix-commands)
+* [General Unix commands](https://github.com/nvkelso/geo-how-to/wiki/Unix-commands) - Including screen.
 
 * [Download onto server using CURL](https://github.com/nvkelso/geo-how-to/wiki/Download-onto-server-using-CURL)
 
