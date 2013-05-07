@@ -15,6 +15,7 @@ The open source alternative to ArcMap, but not as industrial strength. It's a GU
 * [Running Scripts in the QGIS Python Console](http://spatialgalaxy.net/2012/01/27/qgis-running-scripts-in-the-python-console/comment-page-1/)
 * **Adding latitude and longitude columns** to point geometry files: Vector menu > Geometry tools > Export/add geometry columns. Choose the layer to process. Set the export path/filename. Press go.
 * [TopoColour plugin](http://www.maths.lancs.ac.uk/~rowlings/Qgis/Plugins/Documentation/topocolour/) - TopoColour uses graph theory to colour polygon layers. Furthermore it can save the adjacency as a DOT format file and create a layer showing the adjacencies.
+* [Color Brewer for QGIS](http://anitagraser.com/2012/12/21/new-qgis-symbol-packages/) - Directly color code polygons in GIS application using the Color Brewer colors.
 
 **Be aware:**
 _These are for version 1.7ish. Might be fixed in newer versions._
