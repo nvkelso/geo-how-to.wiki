@@ -176,3 +176,5 @@ git config --global user.email "you@mail.com"
 ```
 
 confirm by `cat ~/.gitconfig`.
+
+Then double check and make sure your Github account settings uses the same email.
