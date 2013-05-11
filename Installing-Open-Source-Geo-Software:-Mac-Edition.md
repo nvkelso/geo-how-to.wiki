@@ -1,133 +1,6 @@
 (back to [general Software](https://github.com/nvkelso/geo-how-to/wiki/Getting-started:-SOFTWARE) section). [Switch to the Ubuntu version »](https://github.com/nvkelso/geo-how-to/wiki/Installing-Open-Geo-Software-from-Source%3A-Ubuntu-Edition/)
 
-## Postgres & PostGIS & PGAdmin3
-
-tk tk tk 
-
-Make sure your to add these locations to your home directory's bash profile path
-
-    cd ~
-
-    #Add postgres binary path to your bash profile
-    echo "export PATH=$PATH:/usr/local/pgsql/bin" >> .bash_profile
-    
-    #Add a postgres data directory variable to your environment
-    echo "export PGDATA=/usr/local/pgsql/data" >> .bash_profile
-
-### psycopg2
-
-For accessing Postgres from Python:
-
-    sudo easy_install psycopg2
-
-### Making Postgres fast
-
-The defaults live in 1990s land. Upgrade your computer's gray matter!
-
-* Give Postgres [more system memory, lots!](http://www.postgresql.org/docs/9.2/static/kernel-resources.html) - More is better here, set to the total RAM on your machine.
-* [PGTune](https://github.com/gregs1104/pgtune): Postgres config file: set the shared ram for each worker to ~2 to 4 gigs, depending on your setup. More (4 gb) is better unless you're running multiple concurrent sessions and need to play nice (2 gb).
-
-### CREATE SCRIPTS TO START AND STOP POSTGRES
-
-For some reason, it’s not clear how to stop and start postgres from OSX, and using the kyngchaos binaries doesn’t seem to properly start them (or at least it didn’t on my machine). I think this was due to the permissions not being set properly on the data directory.
-
-Go to your home directory
-
-    cd ~
-
-    #create scripts to start/stop postgres && set permissions on them
-    echo "sudo launchctl load /Library/LaunchDaemons/org.postgresql.postgres.plist" >> start_pg.sh
-
-    echo "sudo launchctl unload /Library/LaunchDaemons/org.postgresql.postgres.plist" >> stop_pg.sh
-    chmod 755 start_pg.sh
-    chmod 755 stop_pg.sh
-
-Finally, you should be able to start and stop postgres (check the activity monitor for postgres processes, making sure to view “all processes”) by running:
-
-    ./start_pg.sh
-
-    #and to stop:
-    ./stop_pg.sh</code
-
-from your home directory. If you can't see the postgres process in your activity monitor, let me know!)
-
-### INITIALISE DATABASE
-
-Ok, assuming we have postgres up and running and all the bindings sorted, we are ready to initialise our DB for our first project. At this point, I recommend following along from step 2 of the official [geoDjango guide](http://code.google.com/p/geodjango-basic-apps/wiki/GeographicAdminQuickStart).
-
-
-#Setting up your shell environment (bash assumed here):
-
-This file sets up your Terminal session settings:
-
-    /Users/your_username/.bash_profile
-    
-_Note: This file is invidible, so you'll need to find it or type `nano ~/.bash_profile` on the command line._
-
-Let's edit it!
-
-    #Only this one should be postfixed with :$PATH
-    export PATH=/usr/local/bin:/usr/local/sbin:$PATH
-
-Subsequent path exports should have the reverse structure, like:
-
-    export PATH=$PATH:/Library/Frameworks/GDAL.framework/Programs
-    export PATH=$PATH:/Library/Frameworks/Mapnik.framework/Programs
-
-If you installed Postgres above:
-
-    export PATH=$PATH:/usr/local/pgsql/bin
-    export PGDATA=/usr/local/pgsql/data
-
-If you get lost in VIM, try Nano for your default text editor:
-
-    export EDITOR=nano
-    export VISUAL=nano
-
-If you **GIT** on the command line, let's use pretty colors to improve legibility.
-
-First in the bash profile:
-
-```bash
-# extracted from @mojodna's .bashrc, learned from the internet
-source /usr/local/etc/bash_completion
-
-function __git_status_flag {
-  git_status="$(git status 2> /dev/null)"
-  remote_pattern="^# Your branch is (.*) of"
-  diverge_pattern="# Your branch and (.*) have diverged"
-  if [[ ! ${git_status} =~ "nothing to commit" ]]; then
-    state="*"
-    spacer=" "
-  fi
- 
-  if [[ ${git_status} =~ ${remote_pattern} ]]; then
-    spacer=" "
-    if [[ ${BASH_REMATCH[1]} == "ahead" ]]; then
-      remote="↑"
-    else
-      remote="↓"
-    fi
-  fi
- 
-  if [[ ${git_status} =~ ${diverge_pattern} ]]; then
-    remote="↕"
-    spacer=" "
-  fi
- 
-  echo "${state}${remote}${spacer}"
-}
- 
-PS1='\[\e[32m\]\u@\[\e[1m\]\h\[\e[22m\]:\[\e[1;34m\]\w\[\e[22;35m\]$(__git_ps1 " [\[\e[33m\]$(__git_status_flag)\[\e[35m\]%s]")\[\e[33m\] \$ \[\e[0m\]'
-```
-
-Second, we need to install `bash_completion`:
-
-    brew install bash-completion
-
-
-
-# (WIP) Installation Steps
+# Installation Steps
 
 These steps are known to work on 10.8 (Mountain Lion) and presumed to work on 10.7.
 
@@ -240,7 +113,54 @@ npm install -g topojson
 
 ## PostgreSQL
 
+Install PostgreSQL using Homebrew (if it wasn't already installed as a dependency of any of the above):
+
+```bash
+brew install postgresql
+```
+
+Initialize a database (note: these directions differ slightly from `brew`'s recommendation in that the path includes the PostgreSQL version):
+
+```bash
+initdb /usr/local/var/postgres/9.2/main -E utf8
+```
+
+Add aliases to start and stop PostgreSQL.  The following will add `alias` lines to your `.bashrc` and re-`source` it to make them immediately available:
+
+```bash
+cat <<EOF >> $HOME/.bashrc
+alias start_pg='pg_ctl -D /usr/local/var/postgres/9.2/main -l /usr/local/var/postgres/9.2/main/server.log start'
+alias stop_pg='pg_ctl -D /usr/local/var/postgres/9.2/main stop -s -m fast'
+EOF
+source $HOME/.bashrc
+```
+
+To start PostgreSQL, run `start_pg`.  To stop, run `stop_pg`.
+
 ## PostGIS
+
+Install PostGIS 2.x using Homebrew (if it wasn't already installed as a dependency of any of the above):
+
+```bash
+brew install postgis
+```
+
+Restart PostgreSQL to load the newly installed libraries:
+
+```bash
+stop_pg && start_pg
+```
+
+### Database Initialization
+
+Ok, assuming we have postgres up and running and all the bindings sorted, we are ready to initialise our DB for our first project. At this point, I recommend following along from step 2 of the official [geoDjango guide](http://code.google.com/p/geodjango-basic-apps/wiki/GeographicAdminQuickStart).
+
+## Making PostgreSQL Fast
+
+The defaults live in 1990s land. Upgrade your computer's gray matter!
+
+* Give Postgres [more system memory, lots!](http://www.postgresql.org/docs/9.2/static/kernel-resources.html) - More is better here, set to the total RAM on your machine.
+* [PGTune](https://github.com/gregs1104/pgtune): Postgres config file: set the shared ram for each worker to ~2 to 4 gigs, depending on your setup. More (4 gb) is better unless you're running multiple concurrent sessions and need to play nice (2 gb).
 
 ## Accessing PostgreSQL from Python
 
@@ -268,6 +188,73 @@ rm $(brew --cache)/Formula/<software_name_like_gdal>.brewing
 
 Note: use * to remove all partially brewed recipes.
 
+## Shell Environment Configuration
+
+(This presumes `bash`, which is OS X's default shell.)
+
+`$HOME/.bash_profile` contains shell settings (affecting what you see in Terminal.app).
+    
+_Note: This file is invisible (due to the leading `.`, so you'll need to find it or type `nano ~/.bash_profile` on the command line._
+
+Let's edit it!  Add the following (you may have already added this on `brew`'s recommendation):
+
+```bash
+export PATH=/usr/local/bin:/usr/local/sbin:$PATH
+```
+
+If you get get lost by randomly dropping into VIM, set Nano as your default editor:
+
+```bash
+export EDITOR=nano
+export VISUAL=nano
+```
+
+If you use `git` on the command line, colors often improve legibility.  This will turn on colors for `git status`, `git diff`, etc.:
+
+```bash
+git config --global color.ui auto
+```
+
+This will display the active branch in your prompt, as well as whether you have any pending changes.  Add the following:
+
+```bash
+# extracted from @mojodna's dotfiles, learned from the internet
+source /usr/local/etc/bash_completion
+
+function __git_status_flag {
+  git_status="$(git status 2> /dev/null)"
+  remote_pattern="^# Your branch is (.*) of"
+  diverge_pattern="# Your branch and (.*) have diverged"
+  if [[ ! ${git_status} =~ "nothing to commit" ]]; then
+    state="*"
+    spacer=" "
+  fi
+ 
+  if [[ ${git_status} =~ ${remote_pattern} ]]; then
+    spacer=" "
+    if [[ ${BASH_REMATCH[1]} == "ahead" ]]; then
+      remote="↑"
+    else
+      remote="↓"
+    fi
+  fi
+ 
+  if [[ ${git_status} =~ ${diverge_pattern} ]]; then
+    remote="↕"
+    spacer=" "
+  fi
+ 
+  echo "${state}${remote}${spacer}"
+}
+ 
+PS1='\[\e[32m\]\u@\[\e[1m\]\h\[\e[22m\]:\[\e[1;34m\]\w\[\e[22;35m\]$(__git_ps1 " [\[\e[33m\]$(__git_status_flag)\[\e[35m\]%s]")\[\e[33m\] \$ \[\e[0m\]'
+```
+
+`bash_completion` is required for `__git_ps1`:
+
+```bash
+brew install bash-completion
+```
 
 ## Additional References
 
