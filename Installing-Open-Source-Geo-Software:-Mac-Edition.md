@@ -151,9 +151,7 @@ Restart PostgreSQL to load the newly installed libraries:
 stop_pg && start_pg
 ```
 
-## Database Initialization
-
-Ok, assuming we have postgres up and running and all the bindings sorted, we are ready to initialise our DB for our first project. At this point, I recommend following along from step 2 of the official [geoDjango guide](http://code.google.com/p/geodjango-basic-apps/wiki/GeographicAdminQuickStart).
+Follow the directions for PostGIS 2.x in the [PostGIS](https://github.com/nvkelso/geo-how-to/wiki/PostGIS) guide to set up a template and import some data.
 
 ## Making PostgreSQL Fast
 
