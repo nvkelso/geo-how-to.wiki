@@ -293,6 +293,8 @@ brew install mapnik --with-cairo --with-gdal --with-geos
 
 ## Quantum GIS
 
+If you don't mind running QGIS from the command link (`qgis`), install it with Homebrew.  Otherwise, install the [KyngChaos](http://www.kyngchaos.com/software/qgis) build.
+
 ```bash
 brew tap homebrew/science
 brew install pyqt
@@ -300,6 +302,24 @@ brew install qgis --with-grass --with-postgis
 brew linkapps
 mkdir -p ~/.MacOSX
 defaults write ~/.MacOSX/environment.plist PYTHONPATH -string "/usr/local/lib/python2.7/site-packages"
+```
+
+`brew linkapps` and setting `PYTHONPATH` in your global environment **should** allow you to run QGIS from `~/Applications`, but something is currently preventing QGIS from seeing the correct `PYTHONPATH`, so you'll need to run it from the command line in the meantime.
+
+## [TopoJSON](https://github.com/mbostock/topojson)
+
+TopoJSON requires [Node.js](http://nodejs.org), so you'll need that first.  Installing from Homebrew is the easiest way to stay up-to-date (although you'll want `/usr/local/share/npm/bin` in your `PATH`):
+
+```bash
+brew install node
+```
+
+The [official installer / binaries](http://nodejs.org/download/) are another option, as is [`nvm`](https://github.com/creationix/nvm), which is most appropriate if you're developing apps using Node and want/need to use multiple versions simultaneously.
+
+Once Node is installed, TopoJSON can be installed globally using NPM (the Node Package Manager):
+
+```bash
+npm install -g topojson
 ```
 
 ## Miscellany
