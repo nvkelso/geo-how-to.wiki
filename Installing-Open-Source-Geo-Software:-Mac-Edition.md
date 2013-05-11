@@ -125,13 +125,6 @@ Second, we need to install `bash_completion`:
 
     brew install bash-completion
 
-#Troubleshooting
-
-1. Bad / partial / aborted brew install * leaves won't let you finish install:
-
-    rm $(brew --cache)/Formula/software_name_like_gdal.brewing
-
-    Note: Where software_name_like_gdal is filled in by you, or use * to remove all partially brewed recipes.
 
 
 # (WIP) Installation Steps
@@ -264,6 +257,17 @@ sudo pip install psycopg2
 ```bash
 brew install avce00 pgdbf shapelib
 ```
+
+## Troubleshooting
+
+1. Bad / partial / aborted `brew install <whatever>` won't let you finish installing:
+
+```bash
+rm $(brew --cache)/Formula/<software_name_like_gdal>.brewing
+```
+
+Note: use * to remove all partially brewed recipes.
+
 
 ## Additional References
 
