@@ -1,86 +1,5 @@
 (back to [general Software](https://github.com/nvkelso/geo-how-to/wiki/Getting-started:-SOFTWARE) section). [Switch to the Ubuntu version »](https://github.com/nvkelso/geo-how-to/wiki/Installing-Open-Geo-Software-from-Source%3A-Ubuntu-Edition/)
 
-Really this is a revised copy of the general software page stubbed out for Seth to finish! Assumes Mac OS X.
-
-Reference more from here:
-http://www.axismaps.com/blog/2012/01/dont-panic-an-absolute-beginners-guide-to-building-a-map-server/ and http://mojodna.net/2009/12/05/the-os-x-spatial-stack.html
-
-# General
-
-* [XCode](https://developer.apple.com/xcode/): Compiling source code into binary applications. Once XCode is installed, make sure to also install the [command line tools](http://stackoverflow.com/questions/9329243/xcode-4-4-command-line-tools).
-* [Homebrew](http://mxcl.github.com/homebrew/): installing general Unix software on the Mac.
-* [PIP](http://www.pip-installer.org/en/latest/): installing Python tools.
-
-# Specific packages
-
-## Python 2.7
-
-Your machine might come with an older version, upgrade fist. Not everything is Python 3.x compatible yet so we're sticking with 2.7 for the time being.
-
-After Python is updated, let's install developer tools:
-
-    sudo easy_install python-dev
-
-## GDAL/OGR/GEOS
-
-This and it's dependencies, which are installed automatically, is the general workhorse for open source geo.
-
-**Basic GDAL/OGR install:**
-
-    brew install gdal
-
-**Advanced GDAL/OGR install:**
-
-If you want full awesomeness with FileGeoDB support and new cutting edge features:
-
-1. Download and install the [Esri FileGDB API](http://blog.burhum.com/post/34851795066/installing-gdal-ogr-with-filegdb-support-on-osx-with) as [described](http://blog.burhum.com/post/34851795066/installing-gdal-ogr-with-filegdb-support-on-osx-with) by Ragi. Don't worry about the aliasing (soft links) bits.
-
-2. `brew install gdal --enable-unsupported -complete --with-postgres --HEAD`
-
-HEAD gets you the development version which is pretty stable and has all the latest goodies. Postgres because it's for big geo data, enable unsupported for FileGDB, complete for more file formats.
-
-## QGIS
-
-tk tk tk. Right now brew is fucked, so KyngChaos for a while yet.
-
-## [Shapely](http://toblerity.github.com/shapely/)
-
-Most basic operations (and a some super complex!) can be undertaken in Python using Shapely.
-
-    pip install Shapely
-
-## [Fiona](https://github.com/sgillies/Fiona)
-
-When OGR is better, but is ugly. A better python interface for OGR (see above).
-
-    pip install Fiona
-
-## Mapnik (version 2)
-
-Download and run the [Mac installer »](https://github.com/downloads/mapnik/mapnik/mapnik-v2.1.0.dmg)
-
-## TopoJSON
-
-Requires [Node](), too.
-
-tk tk tk
-
-## TileStache
-
-First some dependencies:
-
-    sudo pip install -U werkzeug
-    sudo pip install -U simplejson
-    sudo pip install -U modestmaps
-
-Optional dependencies:
-
-    sudo pip install -U pil
-
-Now the main application:
-
-    sudo easy_install tilestache
-
 ## Postgres & PostGIS & PGAdmin3
 
 tk tk tk 
@@ -107,11 +26,6 @@ The defaults live in 1990s land. Upgrade your computer's gray matter!
 
 * Give Postgres [more system memory, lots!](http://www.postgresql.org/docs/9.2/static/kernel-resources.html) - More is better here, set to the total RAM on your machine.
 * [PGTune](https://github.com/gregs1104/pgtune): Postgres config file: set the shared ram for each worker to ~2 to 4 gigs, depending on your setup. More (4 gb) is better unless you're running multiple concurrent sessions and need to play nice (2 gb).
-
-## Misc
-
-* avce00
-* pgdbf
 
 ### CREATE SCRIPTS TO START AND STOP POSTGRES
 
@@ -174,35 +88,38 @@ If you **GIT** on the command line, let's use pretty colors to improve legibilit
 
 First in the bash profile:
 
-    source /usr/local/etc/bash_completion
-    
-    function __git_status_flag {
-      git_status="$(git status 2> /dev/null)"
-      remote_pattern="^# Your branch is (.*) of"
-      diverge_pattern="# Your branch and (.*) have diverged"
-      if [[ ! ${git_status} =~ "nothing to commit" ]]; then
-        state="⚡"
-        spacer=" "
-      fi
-     
-      if [[ ${git_status} =~ ${remote_pattern} ]]; then
-        spacer=" "
-        if [[ ${BASH_REMATCH[1]} == "ahead" ]]; then
-          remote="↑"
-        else
-          remote="↓"
-        fi
-      fi
-     
-      if [[ ${git_status} =~ ${diverge_pattern} ]]; then
-        remote="↕"
-        spacer=" "
-      fi
-     
-      echo "${state}${remote}${spacer}"
-    }
-     
-    PS1='\[\e[32m\]\u@\[\e[1m\]\h\[\e[22m\]:\[\e[1;34m\]\w\[\e[22;35m\]$(__git_ps1 " [\[\e[33m\]$(__git_status_flag)\[\e[35m\]%s]")\[\e[33m\] \$ \[\e[0m\]'
+```bash
+# extracted from @mojodna's .bashrc, learned from the internet
+source /usr/local/etc/bash_completion
+
+function __git_status_flag {
+  git_status="$(git status 2> /dev/null)"
+  remote_pattern="^# Your branch is (.*) of"
+  diverge_pattern="# Your branch and (.*) have diverged"
+  if [[ ! ${git_status} =~ "nothing to commit" ]]; then
+    state="*"
+    spacer=" "
+  fi
+ 
+  if [[ ${git_status} =~ ${remote_pattern} ]]; then
+    spacer=" "
+    if [[ ${BASH_REMATCH[1]} == "ahead" ]]; then
+      remote="↑"
+    else
+      remote="↓"
+    fi
+  fi
+ 
+  if [[ ${git_status} =~ ${diverge_pattern} ]]; then
+    remote="↕"
+    spacer=" "
+  fi
+ 
+  echo "${state}${remote}${spacer}"
+}
+ 
+PS1='\[\e[32m\]\u@\[\e[1m\]\h\[\e[22m\]:\[\e[1;34m\]\w\[\e[22;35m\]$(__git_ps1 " [\[\e[33m\]$(__git_status_flag)\[\e[35m\]%s]")\[\e[33m\] \$ \[\e[0m\]'
+```
 
 Second, we need to install `bash_completion`:
 
@@ -275,10 +192,16 @@ sudo ARCHFLAGS='-arch x86_64' pip install Fiona
 
 ## [TileStache](http://tilestache.org/)
 
-This will install TileStache and its dependencies (not including `werkzeug`?)
+This will install TileStache and its core dependencies:
 
 ```bash
 sudo pip install tilestache
+```
+
+To install additional dependencies (for compositing and testing):
+
+```bash
+sudo pip install PIL werkzeug
 ```
 
 ## [Mapnik](http://mapnik.org/)
@@ -322,6 +245,18 @@ Once Node is installed, TopoJSON can be installed globally using NPM (the Node P
 npm install -g topojson
 ```
 
+## PostgreSQL
+
+## PostGIS
+
+## Accessing PostgreSQL from Python
+
+[`psycopg2`](http://initd.org/psycopg/) is one option:
+
+```bash
+sudo pip install psycopg2
+```
+
 ## Miscellany
 
 `avce00` will convert E00s to binary coverages, which OGR is happier dealing with.  `pgdbf` will load DBFs into Postgres.  `shapelib` includes some DBF and Shapefile utilities.
@@ -329,3 +264,8 @@ npm install -g topojson
 ```bash
 brew install avce00 pgdbf shapelib
 ```
+
+## Additional References
+
+* [Don’t Panic: An Absolute Beginner’s Guide to Building a Map Server](http://www.axismaps.com/blog/2012/01/dont-panic-an-absolute-beginners-guide-to-building-a-map-server/) (2012)
+* [The OS X Spatial Stack](http://mojodna.net/2009/12/05/the-os-x-spatial-stack.html) (2009)
