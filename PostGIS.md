@@ -229,6 +229,8 @@ This is confusing. I think you can just pipe the dump back in, as shown in the c
 
 [Further reading »](http://www.postgresql.org/docs/8.1/static/app-psql.html)
 
+[Inner and outer join Venn diagrams »](http://www.codinghorror.com/blog/2007/10/a-visual-explanation-of-sql-joins.html)
+
 ### Connecting as a user
 
 _Helpful when your project's psql user is different than your unix account user name._
