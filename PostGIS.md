@@ -365,6 +365,8 @@ or:
 In that case, we'll want to edit our configuration file:
 
     sudo pico /var/lib/pgsql/data/pg_hba.conf
+
+_The configuration file for 9.1 is at : /etc/postgresql/9.1/main/pg_hba.conf_
     
 This file controls:
 
