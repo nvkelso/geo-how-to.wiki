@@ -14,7 +14,10 @@ These steps are known to work on 10.8 (Mountain Lion) and presumed to work on 10
 ```bash
 sudo easy_install pip
 ```
-
+* Install `numpy`:
+```bash
+pip install numpy
+```
 ## [GDAL/OGR](http://gdal.org/)
 
 * (optional) Install the esri File Geodatabase API to enable GDAL support for FileGDBs (created with ArcGIS >= 10.x).  h/t [Ragi](http://blog.burhum.com/post/34851795066/installing-gdal-ogr-with-filegdb-support-on-osx-with)
