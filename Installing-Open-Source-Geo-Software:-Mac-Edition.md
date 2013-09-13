@@ -138,7 +138,7 @@ Add aliases to start and stop PostgreSQL.  The following will add `alias` lines 
 
 ```bash
 cat <<EOF >> $HOME/.bashrc
-alias start_pg='pg_ctl -D /usr/local/var/postgres/9.2/main -l /usr/local/var/postgres/9.2/main/server.log start'
+alias start_pg='pg_ctl -D /usr/local/var/postgres/9.2/main start -l /usr/local/var/postgres/9.2/main/server.log'
 alias stop_pg='pg_ctl -D /usr/local/var/postgres/9.2/main stop -s -m fast'
 EOF
 source $HOME/.bashrc
