@@ -16,6 +16,7 @@ sudo easy_install pip
 ```
 
 OR, install latest Python via Homebrew. (includes pip)
+
 ```bash
 brew install python
 ```
