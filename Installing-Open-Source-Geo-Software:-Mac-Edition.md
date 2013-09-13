@@ -13,6 +13,7 @@ These steps are known to work on 10.8 (Mountain Lion) and presumed to work on 10
 
 ```bash
 sudo easy_install pip
+```
 
 OR, install latest Python via Homebrew. (includes pip)
 ```bash
