@@ -4,6 +4,8 @@
 
 These steps are known to work on 10.8 (Mountain Lion) and presumed to work on 10.7.
 
+A shell script that will execute many of these steps is [here](https://gist.github.com/smnorris/6556665)
+
 ## Prerequisites
 
 * Install [Xcode](http://itunes.apple.com/us/app/xcode/id497799835?ls=1&mt=12) from the Mac App Store.
