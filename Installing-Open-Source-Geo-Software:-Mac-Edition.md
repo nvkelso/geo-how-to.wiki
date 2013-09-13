@@ -9,19 +9,18 @@ These steps are known to work on 10.8 (Mountain Lion) and presumed to work on 10
 * Install [Xcode](http://itunes.apple.com/us/app/xcode/id497799835?ls=1&mt=12) from the Mac App Store.
 * Install the Xcode Command Line Tools by opening Xcode, Xcode → Preferences → Downloads → Components → "Install" button to the right of "Command Line Tools".
 * Install [Homebrew](http://mxcl.github.com/homebrew/) by following the directions at that link.
-* Install `pip`:
+* Install `pip` (OR, install latest Python via Homebrew. (includes pip)):
 
 ```bash
 sudo easy_install pip
 ```
-
-OR, install latest Python via Homebrew. (includes pip)
 
 ```bash
 brew install python
 ```
 
 * Install `numpy` (required by gdal if using --complete):
+
 ```bash
 pip install numpy
 ```
