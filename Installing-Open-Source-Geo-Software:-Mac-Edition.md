@@ -19,7 +19,7 @@ OR, install latest Python via Homebrew. (includes pip)
 ```bash
 brew install python
 ```
-```
+
 * Install `numpy` (required by gdal if using --complete):
 ```bash
 pip install numpy
