@@ -38,6 +38,7 @@ unzip ~/Downloads/FileGDB_API_1_2-64.zip
 cp -R /tmp/FileGDB_API/include/* /usr/local/include/
 cp -R /tmp/FileGDB_API/lib/* /usr/local/lib/
 ```
+  * NOTE - this doesn't work with OS X 10.9 Mavericks. http://forums.arcgis.com/threads/95958-OS-X-Mavericks
 
 * Install GDAL/OGR.  `--complete` may be omitted if you have simple needs (it installs the kitchen sink to work with a wide variety of formats).  `--enable-unsupported` may be omitted if you did not install the FileGDB API (and do not have other proprietary libraries for `gdal` to try linking to).  If you'd like the current development version, add `--HEAD`.  `--with-postgres` will install PostgreSQL.  This will take a while, especially if `--complete` was included.
 
