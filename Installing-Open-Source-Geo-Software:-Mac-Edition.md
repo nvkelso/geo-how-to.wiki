@@ -28,7 +28,7 @@ pip install numpy
 ```
 ## [GDAL/OGR](http://gdal.org/)
 
-* (optional) Install the esri File Geodatabase API to enable GDAL support for FileGDBs (created with ArcGIS >= 10.x).  h/t [Ragi](http://blog.burhum.com/post/34851795066/installing-gdal-ogr-with-filegdb-support-on-osx-with)
+* (optional) Install the esri File Geodatabase API to enable GDAL support for FileGDBs (created with ArcGIS >= 10.x).  h/t [Ragi](http://blog.burhum.com/post/34851795066/installing-gdal-ogr-with-filegdb-support-on-osx-with) (note that this doesn't work at the moment for OS X Mavericks - see [solution](http://forums.arcgis.com/threads/95958-OS-X-Mavericks)
   * Download the [esri File Geodatabase API for Mac](http://www.esri.com/apps/products/download/), version 1.2 (you'll need an esri account). (using version 1.3 of the fgdb api doesn't currently work with the homebrew gdal installation method below (Sept 2013))
   * Copy it to `/usr/local`:
 
@@ -38,8 +38,7 @@ unzip ~/Downloads/FileGDB_API_1_2-64.zip
 cp -R /tmp/FileGDB_API/include/* /usr/local/include/
 cp -R /tmp/FileGDB_API/lib/* /usr/local/lib/
 ```
-  * NOTE - this doesn't work with OS X 10.9 Mavericks. http://forums.arcgis.com/threads/95958-OS-X-Mavericks
-
+  
 * Install GDAL/OGR.  `--complete` may be omitted if you have simple needs (it installs the kitchen sink to work with a wide variety of formats).  `--enable-unsupported` may be omitted if you did not install the FileGDB API (and do not have other proprietary libraries for `gdal` to try linking to).  If you'd like the current development version, add `--HEAD`.  `--with-postgres` will install PostgreSQL.  This will take a while, especially if `--complete` was included.
 
 ```bash
