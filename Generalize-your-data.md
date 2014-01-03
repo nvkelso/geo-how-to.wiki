@@ -45,7 +45,7 @@ The generalization tools available in Adobe Illustrator have both strengths and 
 
 #Densify your linework
 
-When you're map is in Robinson or some other NOT in a cylindrical (Geographic and web Mercator are both cylindrical) projection, you may want to add intermediate points so your long straight-aways curve.
+When your map is in Robinson or some other NOT in a cylindrical (Geographic and web Mercator are both cylindrical) projection, you may want to add intermediate points so your long straight-aways curve.
 
 _Note: Uses the units of your data store, here 0.5 degrees assuming Geographic._
 
