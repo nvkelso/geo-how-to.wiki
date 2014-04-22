@@ -95,7 +95,7 @@ brew install mapnik --with-cairo --with-gdal --with-geos
 
 If you don't mind running QGIS from the command link (`qgis`), install it with Homebrew.  Otherwise, install the [KyngChaos](http://www.kyngchaos.com/software/qgis) build.
 
-**_Note:** If you opt for the KyngChaos build and run into issues with GDAL compatibility, you may need to `brew remove gdal` and try using KyngChaos' [GDAL build](http://www.kyngchaos.com/software/frameworks#gdal)._
+_**Note:** If you opt for the KyngChaos build and run into issues with GDAL compatibility, you may need to `brew remove gdal` and try using KyngChaos' [GDAL build](http://www.kyngchaos.com/software/frameworks#gdal)._
 
 ```bash
 brew tap homebrew/science
