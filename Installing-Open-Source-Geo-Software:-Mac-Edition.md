@@ -78,7 +78,7 @@ sudo pip install tilestache
 To install additional dependencies (for compositing and testing):
 
 ```bash
-sudo pip install PIL werkzeug
+sudo pip install Pillow werkzeug
 ```
 
 ## [Mapnik](http://mapnik.org/)
