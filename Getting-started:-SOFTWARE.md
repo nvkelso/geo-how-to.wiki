@@ -1,6 +1,6 @@
 Looking instead for a general overview of charting, mapping, and other data viz toolkits? Check out [datavisualization.ch](http://selection.datavisualization.ch/).
 
-##Install software
+## Install software
 
 ### Command line tools:
 
@@ -39,6 +39,6 @@ See also: [Don’t Panic: An Absolute Beginner’s Guide to Building a Map Serve
 
 * [ArcGIS-OGR plugin](https://github.com/RBURHUM/arcgis-ogr) - The GDAL/OGR Plugin for ArcMap adds read support to any of the vector formats supported by GDAL/OGR.
 
-###Tutorials:
+### Tutorials:
 
 * [http://www.bostongis.com/pgsql2shp_shp2pgsql_quickguide.bqg](http://www.bostongis.com/pgsql2shp_shp2pgsql_quickguide.bqg)
