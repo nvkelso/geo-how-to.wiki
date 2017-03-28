@@ -1,8 +1,8 @@
-##Before you begin
+## Before you begin
 
 * [Setup your PostGIS database](https://github.com/nvkelso/geo-how-to/wiki/Import-OSM-into-PostGIS)
 
-###Sources of Data
+### Sources of Data
 
 * Detailed neighborhood streets, highways, rail, paths, and points-of-interest (POI) data comes from OpenStreetMap.
 * General world and regional scale map data such as countries or states comes from Natural Earth.
@@ -14,7 +14,7 @@ The first three are global in scope, the last two are mostly US-only, alternativ
 
 Often data is pre-process to prepare it for rendering. Sometimes to make it look a certain way, other times to make it run faster.
 
-###Considerations
+### Considerations
 
 * Does your basemap need to reflect the latest edits? 
 * Do you cover a rapidly expanding urban area where the roads change all the time and you're users will notice? 
@@ -23,7 +23,7 @@ Often data is pre-process to prepare it for rendering. Sometimes to make it look
 
 ## Open Street Map 
 
-###Small areas
+### Small areas
 
 * **[Metro Extracts](http://metro.teczno.com/)** - Get OSM data extracts for big cities world wide in small chunks (mb instead of gb). Formats include XML, PBF, and osm2pgsql + imposm shapefiles. Includes coastline shapefile option. Updated monthly.  
 
@@ -31,7 +31,7 @@ Often data is pre-process to prepare it for rendering. Sometimes to make it look
 
 * **[WeoGeo OSM Extracts](http://market.weogeo.com/datasets/osm-openstreetmap-planet.html)** - Free download from their marketplace. Data from the WeoGeo OSM listing can currently be output as FGDB, KML, DWG, FFS, and CSV (no geo info is included). Their developers are working on SHP and TAB support.
 
-###Full OSM Planet
+### Full OSM Planet
 
 * The big kahuna. You'll need a beefy machine. Updated daily.
 
@@ -41,7 +41,7 @@ Often data is pre-process to prepare it for rendering. Sometimes to make it look
 
 * Note: OSM redaction started in July 2012. Once it is complete, OSM will be ready to distribute data under the ODbL and they’ll advise of that with a separate announcement. The final pre-redaction dataset available under CC-BY-SA has now been generated at [http://planet.openstreetmap.org/planet-120704.osm.bz2](http://planet.openstreetmap.org/planet-120704.osm.bz2).
 
-###Importing OSM
+### Importing OSM
 
 * [Osmosis](https://github.com/nvkelso/geo-how-to/wiki/Osmosis) - Parsing and merging large Planet or other XML and binary OpenStreetMap data files.
 
@@ -59,7 +59,7 @@ Another:
 
 * [High Road](https://github.com/nvkelso/HighRoad) - Add views into the data, grouping ways into large, medium, and small roads per zoom. 
 
-###OSM Data Dictionary
+### OSM Data Dictionary
 
 * https://github.com/nvkelso/geo-how-to/wiki/OpenStreetMap - Links to general how-tos for OSM.
 
@@ -67,7 +67,7 @@ Another:
 
 * [High Road](https://github.com/nvkelso/HighRoad) - Important to drop and then readd this on each OSM import. Details on the High Road page.
 
-##Natural Earth
+## Natural Earth
 
 * [NaturalEarthData.com](http://naturalearthdata.com) - For making generalized world maps from zooms 0 to 8.
 
@@ -89,12 +89,12 @@ _Use http://trac.osgeo.org/gdal/wiki/ConfigOptions#OGR_ENABLE_PARTIAL_REPROJECTI
         -clipsrc -180 -85.05112878 180 85.05112878 -segmentize 1 -skipfailures \
         outfile.shp infile.shp
 
-##Other data
+## Other data
 
 * Often you can get GIS map data from your local or state government.
 * [From PDF data to map »](http://sproke.blogspot.com/2012/07/from-pdf-to-map.html?spref=tw)
 
-##Data conversion between formats
+## Data conversion between formats
 
 * [OGR/GDAL](http://www.gdal.org/ogr/) is your friend. [Installing](https://github.com/nvkelso/geo-how-to/wiki/Getting-started:-SOFTWARE) tips, [usage](https://github.com/nvkelso/geo-how-to/wiki/OGR-to-reproject,-modify-Shapefiles) tips.
 * [liberating e00 coverages](http://avce00.maptools.org/) - avce00.maptools.org is good.
