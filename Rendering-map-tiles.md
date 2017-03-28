@@ -7,7 +7,7 @@ You'll have 10s of thousands of tiny image files, hundreds and thousands of mega
 
 * [Publishing tiles](https://github.com/nvkelso/geo-how-to/wiki/Hosting%20tiles) to a public server or host them with a service.
 
-###Tools
+### Tools
 
 * [Estimate number of tiles in bbox](https://gist.github.com/1953554) - Given a WGS84 bounding box and an OSM tile zoom range calculates a total number of tiles and your estimated Amazon cloud costs [(orig gist)](https://gist.github.com/1675606).
 
@@ -21,7 +21,7 @@ You'll have 10s of thousands of tiny image files, hundreds and thousands of mega
 
 * [Mapnik](https://github.com/nvkelso/geo-how-to/wiki/Mapnik) - Mapnik powers most of the web maps you encounter day to day. Mapnik is a Free Toolkit for developing mapping applications. Above all Mapnik is about making beautiful maps. It is easily extensible and suitable for both desktop and web development.
 
-###Tips
+### Tips
 
 * [Palette files](http://tilestache.org/doc/#layers) - Provide your TileStache config file an ACT color table file (generate in Adobe Photoshop) and reduce your file size even more (works for PNG tiles).
 
