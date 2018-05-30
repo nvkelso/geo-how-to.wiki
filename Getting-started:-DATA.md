@@ -12,13 +12,13 @@
 
 The first three are global in scope, the last two are mostly US-only, alternatives exist on a per-country basis.
 
-Often data is pre-process to prepare it for rendering. Sometimes to make it look a certain way, other times to make it run faster.
+Often data is pre-processed to prepare it for rendering. Sometimes this is to make it look a certain way, other times to make it run faster.
 
 ### Considerations
 
 * Does your basemap need to reflect the latest edits? 
-* Do you cover a rapidly expanding urban area where the roads change all the time and you're users will notice? 
-* Will you re-render your basemap on a never, yearly, monthly, weekly, daily, frequency? 
+* Do you cover a rapidly expanding urban area where the roads change all the time and your users will notice? 
+* Will you re-render your basemap on a never, yearly, monthly, weekly, daily frequency? 
 * World up to a certain zoom then just your local geography?
 
 ## Open Street Map 
