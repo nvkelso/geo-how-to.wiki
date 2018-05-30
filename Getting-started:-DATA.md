@@ -65,7 +65,7 @@ Another:
 
 ### Gotcha's
 
-* [High Road](https://github.com/nvkelso/HighRoad) - Important to drop and then readd this on each OSM import. Details on the High Road page.
+* [High Road](https://github.com/nvkelso/HighRoad) - Important to drop and then read this on each OSM import. Details on the High Road page.
 
 ## Natural Earth
 
